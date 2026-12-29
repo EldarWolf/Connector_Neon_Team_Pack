@@ -1,0 +1,1200 @@
+{
+  "groups": {
+    "Орлы": [
+      "edelgard",
+      "hubert",
+      "bernadetta",
+      "dorothea",
+      "caspar",
+      "linhardt",
+      "monica",
+      "petra",
+      "ferdinand",
+      "shez"
+    ],
+    "Львы": [
+      "dimitri",
+      "dedue",
+      "felix",
+      "sylvain",
+      "ingrid",
+      "mercedes",
+      "annette",
+      "ashe"
+    ],
+    "Олени": [
+      "claude",
+      "hilda",
+      "lorenz",
+      "raphael",
+      "ignatz",
+      "marianne",
+      "lysithea",
+      "leonie"
+    ],
+    "Пепельные": [
+      "yuri",
+      "constance",
+      "hapi",
+      "balthus"
+    ],
+    "Офицеры": [
+      "aiden",
+      "lyra",
+      "eiri",
+      "zander",
+      "kerra",
+      "corvin",
+      "lily",
+      "mireille"
+    ],
+    "Кадеты": [
+      "edelgard",
+      "hubert",
+      "bernadetta",
+      "dorothea",
+      "caspar",
+      "linhardt",
+      "monica",
+      "petra",
+      "ferdinand",
+      "shez",
+      "dimitri",
+      "dedue",
+      "felix",
+      "sylvain",
+      "ingrid",
+      "mercedes",
+      "annette",
+      "ashe",
+      "claude",
+      "hilda",
+      "lorenz",
+      "raphael",
+      "ignatz",
+      "marianne",
+      "lysithea",
+      "leonie",
+      "yuri",
+      "constance",
+      "hapi",
+      "balthus"
+    ],
+    "Преподаватели": [
+      "byleth",
+      "manuela",
+      "hanneman",
+      "aiden",
+      "eiri",
+      "jeritza"
+    ],
+    "Служба монастыря": [
+      "rhea",
+      "seteth",
+      "catherine",
+      "shamir",
+      "alois",
+      "jeralt",
+      "gilbert",
+      "hanneman",
+      "manuela",
+      "byleth",
+      "cyril",
+      "tomas",
+      "gatekeeper",
+      "emmerich"
+    ]
+  },
+  "rules": [
+    {
+      "from": "@Кадеты",
+      "to": "rhea",
+      "known": true,
+      "role": "архиепископ"
+    },
+    {
+      "from": "@Кадеты",
+      "to": "seteth",
+      "known": true,
+      "role": "советник архиепископа"
+    },
+    {
+      "from": "@Кадеты",
+      "to": "edelgard",
+      "known": true,
+      "role": "староста Чёрных Орлов"
+    },
+    {
+      "from": "@Кадеты",
+      "to": "dimitri",
+      "known": true,
+      "role": "староста Синих Львов"
+    },
+    {
+      "from": "@Кадеты",
+      "to": "claude",
+      "known": true,
+      "role": "староста Золотых Оленей"
+    },
+    {
+      "from": "@Служба монастыря",
+      "to": "rhea",
+      "known": true,
+      "role": "архиепископ"
+    },
+    {
+      "from": "@Служба монастыря",
+      "to": "seteth",
+      "known": true,
+      "role": "советник архиепископа"
+    },
+    {
+      "from": "@Служба монастыря",
+      "to": "edelgard",
+      "known": true,
+      "role": "староста Чёрных Орлов"
+    },
+    {
+      "from": "@Служба монастыря",
+      "to": "dimitri",
+      "known": true,
+      "role": "староста Синих Львов"
+    },
+    {
+      "from": "@Служба монастыря",
+      "to": "claude",
+      "known": true,
+      "role": "староста Золотых Оленей"
+    },
+    {
+      "from": "@Служба монастыря",
+      "to": "hanneman",
+      "known": true,
+      "role": "профессор"
+    },
+    {
+      "from": "@Служба монастыря",
+      "to": "manuela",
+      "known": true,
+      "role": "профессор и врач академии"
+    },
+    {
+      "from": "@Служба монастыря",
+      "to": "byleth",
+      "known": true,
+      "role": "профессор"
+    },
+    {
+      "from": "@Служба монастыря",
+      "to": "tomas",
+      "known": true,
+      "role": "библиотекарь"
+    },
+    {
+      "from": "@Служба монастыря",
+      "to": "emmerich",
+      "known": true,
+      "role": "старший повар"
+    },
+    {
+      "from": "@Служба монастыря",
+      "to": "alois",
+      "known": true,
+      "role": "рыцарь Сейроса"
+    },
+    {
+      "from": "@Служба монастыря",
+      "to": "shamir",
+      "known": true,
+      "role": "рыцарь Сейроса"
+    },
+    {
+      "from": "@Служба монастыря",
+      "to": "catherine",
+      "known": true,
+      "role": "рыцарь Сейроса"
+    },
+    {
+      "from": "@Кадеты",
+      "to": "@Кадеты",
+      "known": true
+    },
+    {
+      "from": "@Кадеты",
+      "to": "byleth",
+      "known": true,
+      "role": "профессор"
+    },
+    {
+      "from": "@Кадеты",
+      "to": "manuela",
+      "known": true,
+      "role": "профессор"
+    },
+    {
+      "from": "@Кадеты",
+      "to": "hanneman",
+      "known": true,
+      "role": "профессор"
+    },
+    {
+      "from": "@Кадеты",
+      "to": "aiden",
+      "known": true,
+      "role": "наставник по тактике",
+      "since": "1180-04-26"
+    },
+    {
+      "from": "@Кадеты",
+      "to": "eiri",
+      "known": true,
+      "role": "наставник магии",
+      "since": "1180-05-14T19:22"
+    },
+    {
+      "from": "@Кадеты",
+      "to": "jeritza",
+      "known": true,
+      "role": "преподаватель фехтования",
+      "since": "1180-05-20T11:43"
+    },
+    {
+      "from": "@Орлы",
+      "to": "edelgard",
+      "known": true,
+      "role": "староста"
+    },
+    {
+      "from": "@Львы",
+      "to": "dimitri",
+      "known": true,
+      "role": "староста"
+    },
+    {
+      "from": "@Олени",
+      "to": "claude",
+      "known": true,
+      "role": "староста"
+    },
+    {
+      "from": "@Пепельные",
+      "to": "yuri",
+      "known": true,
+      "role": "староста"
+    },
+    {
+      "from": "@Офицеры",
+      "to": "@Офицеры",
+      "known": true,
+      "met": true
+    },
+    {
+      "from": "@Офицеры",
+      "to": "aiden",
+      "role": "капитан первой роты"
+    },
+    {
+      "from": "@Офицеры",
+      "to": "lyra",
+      "role": "капитан второй роты"
+    },
+    {
+      "from": "@Офицеры",
+      "to": "eiri",
+      "role": "капитан третьей роты"
+    },
+    {
+      "from": "@Офицеры",
+      "to": "zander",
+      "role": "старший офицер по боевой подготовке"
+    },
+    {
+      "from": "@Офицеры",
+      "to": "kerra",
+      "role": "первый заместитель капитана"
+    },
+    {
+      "from": "@Офицеры",
+      "to": "lily",
+      "role": "старший офицер магической поддержки"
+    },
+    {
+      "from": "@Офицеры",
+      "to": "corvin",
+      "role": "начальник полевой разведки"
+    },
+    {
+      "from": "@Офицеры",
+      "to": "mireille",
+      "role": "старший медицинский офицер первой роты"
+    },
+    {
+      "from": "shez",
+      "to": "aiden",
+      "formal": "Кот",
+      "informal": "Кот"
+    },
+    {
+      "from": "leonie",
+      "to": "aiden",
+      "formal": "Кот",
+      "informal": "Кот"
+    },
+    {
+      "from": "felix",
+      "to": "dimitri",
+      "formal": "кабан",
+      "informal": "кабан"
+    },
+    {
+      "from": "ingrid",
+      "to": "aiden",
+      "formal": "наставник, наставник Айден",
+      "informal": "Айден, Кот"
+    },
+    {
+      "from": "byleth",
+      "to": "jeralt",
+      "known": true,
+      "met": true,
+      "role": "отец"
+    },
+    {
+      "from": "jeralt",
+      "to": "byleth",
+      "known": true,
+      "met": true,
+      "role": "дочь"
+    },
+    {
+      "from": "edelgard",
+      "to": "ionius",
+      "known": true,
+      "met": true,
+      "role": "отец"
+    },
+    {
+      "from": "ionius",
+      "to": "edelgard",
+      "known": true,
+      "met": true,
+      "role": "дочь"
+    },
+    {
+      "from": "felix",
+      "to": "rodrigue",
+      "known": true,
+      "met": true,
+      "role": "отец"
+    },
+    {
+      "from": "rodrigue",
+      "to": "felix",
+      "known": true,
+      "met": true,
+      "role": "сын"
+    },
+    {
+      "from": "annette",
+      "to": "gilbert",
+      "known": true,
+      "met": true,
+      "role": "отец"
+    },
+    {
+      "from": "gilbert",
+      "to": "annette",
+      "known": true,
+      "met": true,
+      "role": "дочь"
+    },
+    {
+      "from": "ferdinand",
+      "to": "duke_aegir",
+      "known": true,
+      "met": true,
+      "role": "отец"
+    },
+    {
+      "from": "duke_aegir",
+      "to": "ferdinand",
+      "known": true,
+      "met": true,
+      "role": "сын"
+    },
+    {
+      "from": "dimitri",
+      "to": "lambert",
+      "known": true,
+      "met": true,
+      "role": "отец"
+    },
+    {
+      "from": "lambert",
+      "to": "dimitri",
+      "known": true,
+      "met": true,
+      "role": "сын"
+    },
+    {
+      "from": "sylvain",
+      "to": "miklan",
+      "known": true,
+      "met": true,
+      "role": "старший брат"
+    },
+    {
+      "from": "miklan",
+      "to": "sylvain",
+      "known": true,
+      "met": true,
+      "role": "младший брат"
+    },
+    {
+      "from": "fleche",
+      "to": "randolph",
+      "known": true,
+      "met": true,
+      "role": "старший брат"
+    },
+    {
+      "from": "randolph",
+      "to": "fleche",
+      "known": true,
+      "met": true,
+      "role": "младшая сестра"
+    },
+    {
+      "from": "ashe",
+      "to": "lonato",
+      "known": true,
+      "met": true,
+      "role": "приёмный отец"
+    },
+    {
+      "from": "lonato",
+      "to": "ashe",
+      "known": true,
+      "met": true,
+      "role": "приёмный сын"
+    },
+    {
+      "from": "jeralt",
+      "to": "rhea",
+      "known": true,
+      "met": true
+    },
+    {
+      "from": "rhea",
+      "to": "jeralt",
+      "known": true,
+      "met": true
+    },
+    {
+      "from": "seteth",
+      "to": "rhea",
+      "known": true,
+      "met": true
+    },
+    {
+      "from": "rhea",
+      "to": "seteth",
+      "known": true,
+      "met": true
+    },
+    {
+      "from": "shamir",
+      "to": "catherine",
+      "known": true,
+      "met": true
+    },
+    {
+      "from": "catherine",
+      "to": "shamir",
+      "known": true,
+      "met": true
+    },
+    {
+      "from": "dorothea",
+      "to": "manuela",
+      "known": true,
+      "met": true
+    },
+    {
+      "from": "manuela",
+      "to": "dorothea",
+      "known": true,
+      "met": true
+    },
+    {
+      "from": "leonie",
+      "to": "jeralt",
+      "known": true,
+      "met": true
+    },
+    {
+      "from": "jeralt",
+      "to": "leonie",
+      "known": true,
+      "met": true
+    },
+    {
+      "from": "alois",
+      "to": "jeralt",
+      "known": true,
+      "met": true
+    },
+    {
+      "from": "jeralt",
+      "to": "alois",
+      "known": true,
+      "met": true
+    },
+    {
+      "from": "cyril",
+      "to": "shamir",
+      "known": true,
+      "met": true
+    },
+    {
+      "from": "shamir",
+      "to": "cyril",
+      "known": true,
+      "met": true
+    },
+    {
+      "from": "cyril",
+      "to": "seteth",
+      "known": true,
+      "met": true
+    },
+    {
+      "from": "seteth",
+      "to": "cyril",
+      "known": true,
+      "met": true
+    },
+    {
+      "from": "cyril",
+      "to": "rhea",
+      "known": true,
+      "met": true
+    },
+    {
+      "from": "rhea",
+      "to": "cyril",
+      "known": true,
+      "met": true
+    },
+    {
+      "from": "flayn",
+      "to": "seteth",
+      "known": true,
+      "met": true
+    },
+    {
+      "from": "seteth",
+      "to": "flayn",
+      "known": true,
+      "met": true
+    },
+    {
+      "from": "flayn",
+      "to": "rhea",
+      "known": true,
+      "met": true
+    },
+    {
+      "from": "rhea",
+      "to": "flayn",
+      "known": true,
+      "met": true
+    },
+    {
+      "from": "dedue",
+      "to": "dimitri",
+      "known": true,
+      "met": true
+    },
+    {
+      "from": "dimitri",
+      "to": "dedue",
+      "known": true,
+      "met": true
+    },
+    {
+      "from": "dimitri",
+      "to": "rodrigue",
+      "known": true,
+      "met": true
+    },
+    {
+      "from": "rodrigue",
+      "to": "dimitri",
+      "known": true,
+      "met": true
+    },
+    {
+      "from": "dimitri",
+      "to": "gilbert",
+      "known": true,
+      "met": true
+    },
+    {
+      "from": "gilbert",
+      "to": "dimitri",
+      "known": true,
+      "met": true
+    },
+    {
+      "from": "edelgard",
+      "to": "arundel",
+      "known": true,
+      "met": true
+    },
+    {
+      "from": "arundel",
+      "to": "edelgard",
+      "known": true,
+      "met": true
+    },
+    {
+      "from": "claude",
+      "to": "judith",
+      "known": true,
+      "met": true
+    },
+    {
+      "from": "judith",
+      "to": "claude",
+      "known": true,
+      "met": true
+    },
+    {
+      "from": "claude",
+      "to": "nader",
+      "known": true,
+      "met": true
+    },
+    {
+      "from": "nader",
+      "to": "claude",
+      "known": true,
+      "met": true
+    },
+    {
+      "from": "hilda",
+      "to": "balthus",
+      "known": true,
+      "met": true
+    },
+    {
+      "from": "balthus",
+      "to": "hilda",
+      "known": true,
+      "met": true
+    },
+    {
+      "from": "seteth",
+      "to": "hanneman",
+      "known": true,
+      "met": true
+    },
+    {
+      "from": "hanneman",
+      "to": "seteth",
+      "known": true,
+      "met": true
+    },
+    {
+      "from": "seteth",
+      "to": "manuela",
+      "known": true,
+      "met": true
+    },
+    {
+      "from": "manuela",
+      "to": "seteth",
+      "known": true,
+      "met": true
+    },
+    {
+      "from": "hanneman",
+      "to": "manuela",
+      "known": true,
+      "met": true
+    },
+    {
+      "from": "manuela",
+      "to": "hanneman",
+      "known": true,
+      "met": true
+    },
+    {
+      "from": "shez",
+      "to": "arval",
+      "known": true
+    },
+    {
+      "from": "arval",
+      "to": "shez",
+      "known": true
+    },
+    {
+      "from": "byleth",
+      "to": "sothis",
+      "known": true
+    },
+    {
+      "from": "sothis",
+      "to": "byleth",
+      "known": true
+    },
+    {
+      "from": "cyril",
+      "to": "shamir",
+      "role": "наставница по стрельбе"
+    },
+    {
+      "from": "alois",
+      "to": "jeralt",
+      "role": "наставник"
+    },
+    {
+      "from": "leonie",
+      "to": "jeralt",
+      "role": "наставник"
+    },
+    {
+      "from": "balthus",
+      "to": "hapi",
+      "known": true
+    },
+    {
+      "from": "balthus",
+      "to": "constance",
+      "known": true
+    },
+    {
+      "from": "yuri",
+      "to": "balthus",
+      "known": true
+    },
+    {
+      "from": "yuri",
+      "to": "constance",
+      "known": true
+    },
+    {
+      "from": "constance",
+      "to": "yuri",
+      "known": true
+    },
+    {
+      "from": "constance",
+      "to": "balthus",
+      "known": true
+    },
+    {
+      "from": "hapi",
+      "to": "balthus",
+      "known": true
+    },
+    {
+      "from": "rhea",
+      "to": "shamir",
+      "known": true
+    },
+    {
+      "from": "catherine",
+      "to": "rhea",
+      "known": true
+    },
+    {
+      "from": "shamir",
+      "to": "rhea",
+      "known": true
+    },
+    {
+      "from": "alois",
+      "to": "byleth",
+      "known": true
+    },
+    {
+      "from": "felix",
+      "to": "ingrid",
+      "known": true,
+      "role": "подруга детства"
+    },
+    {
+      "from": "felix",
+      "to": "sylvain",
+      "known": true,
+      "role": "друг детства"
+    },
+    {
+      "from": "dimitri",
+      "to": "dedue",
+      "known": true,
+      "role": "верный вассал"
+    },
+    {
+      "from": "dedue",
+      "to": "dimitri",
+      "known": true,
+      "role": "принц Фаргуса"
+    },
+    {
+      "from": "edelgard",
+      "to": "hubert",
+      "known": true,
+      "role": "личный вассал"
+    },
+    {
+      "from": "hubert",
+      "to": "edelgard",
+      "known": true,
+      "role": "староста"
+    },
+    {
+      "from": "dorothea",
+      "to": "manuela",
+      "known": true,
+      "role": "певица Миттельфранкской оперы и наставница"
+    },
+    {
+      "from": "jeralt",
+      "to": "alois",
+      "known": true,
+      "role": "бывший оруженосец"
+    },
+    {
+      "from": "shamir",
+      "to": "cyril",
+      "known": true,
+      "role": "ученик"
+    },
+    {
+      "from": "byleth",
+      "to": "sothis",
+      "known": true,
+      "role": "внутренний собеседник"
+    },
+    {
+      "from": "shez",
+      "to": "arval",
+      "known": true,
+      "role": "внутренний собеседник"
+    },
+    {
+      "from": "flayn",
+      "to": "seteth",
+      "known": true,
+      "role": "отец",
+      "public_role": "старший брат"
+    },
+    {
+      "from": "seteth",
+      "to": "flayn",
+      "known": true,
+      "role": "дочь",
+      "public_role": "младшая сестра"
+    },
+    {
+      "from": "jeritza",
+      "to": "mercedes",
+      "known": true,
+      "role": "старшая сестра",
+      "public_role": ""
+    },
+    {
+      "from": "hapi",
+      "to": "byleth",
+      "informal": "Болтушка"
+    },
+    {
+      "from": "hapi",
+      "to": "yuri",
+      "informal": "Птичка Юри"
+    },
+    {
+      "from": "hapi",
+      "to": "constance",
+      "informal": "Коко"
+    },
+    {
+      "from": "hapi",
+      "to": "balthus",
+      "informal": "Би"
+    },
+    {
+      "from": "hapi",
+      "to": "edelgard",
+      "informal": "Эдди"
+    },
+    {
+      "from": "hapi",
+      "to": "hubert",
+      "informal": "Берт"
+    },
+    {
+      "from": "hapi",
+      "to": "bernadetta",
+      "informal": "Берни-Пчёлка"
+    },
+    {
+      "from": "hapi",
+      "to": "linhardt",
+      "informal": "Линни"
+    },
+    {
+      "from": "hapi",
+      "to": "claude",
+      "informal": "Клодстер"
+    },
+    {
+      "from": "hapi",
+      "to": "ignatz",
+      "informal": "Игги"
+    },
+    {
+      "from": "hapi",
+      "to": "lysithea",
+      "informal": "Лис"
+    },
+    {
+      "from": "hapi",
+      "to": "aiden",
+      "informal": "Айди",
+      "since": "1180-04-28T21:25"
+    },
+    {
+      "from": "hapi",
+      "to": "dimitri",
+      "informal": "Диди"
+    },
+    {
+      "from": "hapi",
+      "to": "ashe",
+      "informal": "Веснушка"
+    },
+    {
+      "from": "hapi",
+      "to": "alois",
+      "informal": "Ал"
+    },
+    {
+      "from": "hapi",
+      "to": "catherine",
+      "informal": "Кэти"
+    },
+    {
+      "from": "hapi",
+      "to": "shamir",
+      "informal": "Шамми"
+    },
+    {
+      "from": "hapi",
+      "to": "judith",
+      "informal": "Джуди"
+    },
+    {
+      "from": "hapi",
+      "to": "aelfric",
+      "informal": "Элфи"
+    },
+    {
+      "from": "hapi",
+      "to": "shez",
+      "informal": "Подруга"
+    },
+    {
+      "from": "dorothea",
+      "to": "edelgard",
+      "informal": "Эди"
+    },
+    {
+      "from": "dorothea",
+      "to": "bernadetta",
+      "informal": "Берни"
+    },
+    {
+      "from": "dorothea",
+      "to": "ferdinand",
+      "informal": "Ферди"
+    },
+    {
+      "from": "claude",
+      "to": "byleth",
+      "informal": "Учитель"
+    },
+    {
+      "from": "claude",
+      "to": "aiden",
+      "informal": "Тренер",
+      "since": "1180-05-02T21:08"
+    },
+    {
+      "from": "lyra",
+      "to": "aiden",
+      "informal": "котёнок"
+    },
+    {
+      "from": "eiri",
+      "to": "aiden",
+      "informal": "Айд, братик, Кот"
+    }
+  ],
+  "relationship_file": "student-relationships.json",
+  "meetings": [
+    {
+      "group": "Пепельные",
+      "note": "Четверо Пепельных Волков жили и действовали вместе в Бездне."
+    },
+    {
+      "people": [
+        "dimitri",
+        "ingrid",
+        "sylvain",
+        "felix"
+      ],
+      "note": "Друзья детства из Фаэргуса."
+    },
+    {
+      "people": [
+        "dedue",
+        "felix",
+        "ingrid"
+      ],
+      "note": "Личные столкновения и разговоры в отношениях Синих Львов."
+    },
+    {
+      "people": [
+        "mercedes",
+        "annette",
+        "dedue"
+      ],
+      "note": "Давняя дружба девушек и личное общение с Деду."
+    },
+    {
+      "people": [
+        "ashe",
+        "dedue"
+      ],
+      "note": "Общаются лично, в том числе о готовке."
+    },
+    {
+      "people": [
+        "caspar",
+        "linhardt"
+      ],
+      "note": "Друзья детства."
+    },
+    {
+      "people": [
+        "edelgard",
+        "ferdinand",
+        "hubert"
+      ],
+      "note": "Соперничество наследников и служба Хьюберта."
+    },
+    {
+      "people": [
+        "edelgard",
+        "dimitri"
+      ],
+      "note": "Встречались в детстве."
+    },
+    {
+      "people": [
+        "dorothea",
+        "ferdinand",
+        "edelgard"
+      ],
+      "note": "Лично общаются в академии."
+    },
+    {
+      "people": [
+        "dorothea",
+        "bernadetta",
+        "edelgard"
+      ],
+      "note": "Доротея опекает Бернадетту, обе лично общаются с Эдельгард."
+    },
+    {
+      "people": [
+        "bernadetta",
+        "hubert"
+      ],
+      "note": "Личная история Бернадетты в доме Орлов."
+    },
+    {
+      "people": [
+        "petra",
+        "caspar"
+      ],
+      "note": "Знакомы и общаются как товарищи по дому."
+    },
+    {
+      "people": [
+        "dorothea",
+        "sylvain"
+      ],
+      "note": "Ухаживания Сильвена."
+    },
+    {
+      "people": [
+        "claude",
+        "lorenz",
+        "hilda"
+      ],
+      "note": "Личные споры, дружба и ухаживания в доме Оленей."
+    },
+    {
+      "people": [
+        "marianne",
+        "hilda"
+      ],
+      "note": "Хильда заботится о подруге."
+    },
+    {
+      "people": [
+        "lysithea",
+        "claude"
+      ],
+      "note": "Спорят, Клод дразнит Лиситию."
+    },
+    {
+      "people": [
+        "raphael",
+        "ignatz"
+      ],
+      "note": "Давние друзья."
+    },
+    {
+      "people": [
+        "leonie",
+        "lorenz"
+      ],
+      "note": "Уверенно ставит его на место при личном общении."
+    },
+    {
+      "people": [
+        "rhea",
+        "shamir",
+        "catherine"
+      ],
+      "note": "Рея спасла Шамир, Катрин служит Рее лично."
+    },
+    {
+      "people": [
+        "aelfric",
+        "yuri",
+        "balthus",
+        "constance",
+        "hapi"
+      ],
+      "note": "Наставник общины в Бездне и Пепельные Волки."
+    }
+  ]
+}

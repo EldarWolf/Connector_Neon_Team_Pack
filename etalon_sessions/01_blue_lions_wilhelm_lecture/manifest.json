@@ -1,0 +1,307 @@
+{
+  "title": "Эталон-сессия 1: Лекция у Синих Львов (основание Империи и Вильгельм I)",
+  "sfw_sanitized": true,
+  "session_ids": [
+    "scene_ba6fadb88c"
+  ],
+  "active_turns_count": 59,
+  "seq_start": 38687,
+  "seq_end": 38750,
+  "time_start_utc": "2026-12-20T21:21:14Z",
+  "time_end_utc": "2026-12-21T11:53:21Z",
+  "skipped_branches": [
+    {
+      "seq": 38701,
+      "call_id": "call_4d6f5aec63b84c44",
+      "parent_call_id": "call_c2bc8fd1837c4da8",
+      "created_at": "2026-12-20T22:30:54Z",
+      "status": "ok"
+    },
+    {
+      "seq": 38704,
+      "call_id": "call_d1a18ff5a59442e9",
+      "parent_call_id": "call_23513c6d77f64fa7",
+      "created_at": "2026-12-20T23:02:28Z",
+      "status": "ok"
+    },
+    {
+      "seq": 38724,
+      "call_id": "call_822813935206435c",
+      "parent_call_id": "call_9b0c2648cfbc4f00",
+      "created_at": "2026-12-21T02:26:19Z",
+      "status": "ok"
+    },
+    {
+      "seq": 38727,
+      "call_id": "call_5ed223cb9b9b44a9",
+      "parent_call_id": "call_c5f926bfc80e4c8d",
+      "created_at": "2026-12-21T02:39:36Z",
+      "status": "ok"
+    },
+    {
+      "seq": 38747,
+      "call_id": "call_4eb13fa2176c4ca1",
+      "parent_call_id": "call_89ccfefc198c462c",
+      "created_at": "2026-12-21T11:24:57Z",
+      "status": "ok"
+    }
+  ],
+  "dispatch_counts_matched_to_turns": {
+    "selector": 59,
+    "arbiter": 54,
+    "writer": 59,
+    "clerk": 59,
+    "corrector": 64,
+    "utility": 61
+  },
+  "background_counts_total": {
+    "corrector": 64,
+    "review": 9,
+    "utility": 179
+  },
+  "tokens_and_cost_matched_to_turns": {
+    "prompt_tokens": 6575764,
+    "completion_tokens": 623784,
+    "total_cost_usd": 1.86643,
+    "dispatches_missing_cost": 0
+  },
+  "files_count": 59,
+  "files": [
+    {
+      "path": "turns/turn_01_seq38687.json",
+      "bytes": 691650
+    },
+    {
+      "path": "turns/turn_02_seq38688.json",
+      "bytes": 839411
+    },
+    {
+      "path": "turns/turn_03_seq38689.json",
+      "bytes": 831830
+    },
+    {
+      "path": "turns/turn_04_seq38690.json",
+      "bytes": 933352
+    },
+    {
+      "path": "turns/turn_05_seq38691.json",
+      "bytes": 1011141
+    },
+    {
+      "path": "turns/turn_06_seq38692.json",
+      "bytes": 1067070
+    },
+    {
+      "path": "turns/turn_07_seq38693.json",
+      "bytes": 1011350
+    },
+    {
+      "path": "turns/turn_08_seq38694.json",
+      "bytes": 1024635
+    },
+    {
+      "path": "turns/turn_09_seq38695.json",
+      "bytes": 1091348
+    },
+    {
+      "path": "turns/turn_10_seq38696.json",
+      "bytes": 1097800
+    },
+    {
+      "path": "turns/turn_11_seq38697.json",
+      "bytes": 1072160
+    },
+    {
+      "path": "turns/turn_12_seq38698.json",
+      "bytes": 1142800
+    },
+    {
+      "path": "turns/turn_13_seq38699.json",
+      "bytes": 1108723
+    },
+    {
+      "path": "turns/turn_14_seq38700.json",
+      "bytes": 1260241
+    },
+    {
+      "path": "turns/turn_15_seq38702.json",
+      "bytes": 1192639
+    },
+    {
+      "path": "turns/turn_16_seq38703.json",
+      "bytes": 1381864
+    },
+    {
+      "path": "turns/turn_17_seq38705.json",
+      "bytes": 1214562
+    },
+    {
+      "path": "turns/turn_18_seq38706.json",
+      "bytes": 1211298
+    },
+    {
+      "path": "turns/turn_19_seq38707.json",
+      "bytes": 1230561
+    },
+    {
+      "path": "turns/turn_20_seq38708.json",
+      "bytes": 1270177
+    },
+    {
+      "path": "turns/turn_21_seq38709.json",
+      "bytes": 1280078
+    },
+    {
+      "path": "turns/turn_22_seq38710.json",
+      "bytes": 1269138
+    },
+    {
+      "path": "turns/turn_23_seq38711.json",
+      "bytes": 1339556
+    },
+    {
+      "path": "turns/turn_24_seq38712.json",
+      "bytes": 1293563
+    },
+    {
+      "path": "turns/turn_25_seq38713.json",
+      "bytes": 1355063
+    },
+    {
+      "path": "turns/turn_26_seq38714.json",
+      "bytes": 1316068
+    },
+    {
+      "path": "turns/turn_27_seq38715.json",
+      "bytes": 1349476
+    },
+    {
+      "path": "turns/turn_28_seq38716.json",
+      "bytes": 1365097
+    },
+    {
+      "path": "turns/turn_29_seq38717.json",
+      "bytes": 1388897
+    },
+    {
+      "path": "turns/turn_30_seq38718.json",
+      "bytes": 1389685
+    },
+    {
+      "path": "turns/turn_31_seq38719.json",
+      "bytes": 1370458
+    },
+    {
+      "path": "turns/turn_32_seq38720.json",
+      "bytes": 1337819
+    },
+    {
+      "path": "turns/turn_33_seq38721.json",
+      "bytes": 1455278
+    },
+    {
+      "path": "turns/turn_34_seq38722.json",
+      "bytes": 1423715
+    },
+    {
+      "path": "turns/turn_35_seq38723.json",
+      "bytes": 1516507
+    },
+    {
+      "path": "turns/turn_36_seq38725.json",
+      "bytes": 1456545
+    },
+    {
+      "path": "turns/turn_37_seq38726.json",
+      "bytes": 1625673
+    },
+    {
+      "path": "turns/turn_38_seq38728.json",
+      "bytes": 1433785
+    },
+    {
+      "path": "turns/turn_39_seq38729.json",
+      "bytes": 1435623
+    },
+    {
+      "path": "turns/turn_40_seq38730.json",
+      "bytes": 1455439
+    },
+    {
+      "path": "turns/turn_41_seq38731.json",
+      "bytes": 1393436
+    },
+    {
+      "path": "turns/turn_42_seq38732.json",
+      "bytes": 1412199
+    },
+    {
+      "path": "turns/turn_43_seq38733.json",
+      "bytes": 1407131
+    },
+    {
+      "path": "turns/turn_44_seq38734.json",
+      "bytes": 1359063
+    },
+    {
+      "path": "turns/turn_45_seq38735.json",
+      "bytes": 1416025
+    },
+    {
+      "path": "turns/turn_46_seq38736.json",
+      "bytes": 1401993
+    },
+    {
+      "path": "turns/turn_47_seq38737.json",
+      "bytes": 1383439
+    },
+    {
+      "path": "turns/turn_48_seq38738.json",
+      "bytes": 1398009
+    },
+    {
+      "path": "turns/turn_49_seq38739.json",
+      "bytes": 1446949
+    },
+    {
+      "path": "turns/turn_50_seq38740.json",
+      "bytes": 1313007
+    },
+    {
+      "path": "turns/turn_51_seq38741.json",
+      "bytes": 1377140
+    },
+    {
+      "path": "turns/turn_52_seq38742.json",
+      "bytes": 1364572
+    },
+    {
+      "path": "turns/turn_53_seq38743.json",
+      "bytes": 1328959
+    },
+    {
+      "path": "turns/turn_54_seq38744.json",
+      "bytes": 1356947
+    },
+    {
+      "path": "turns/turn_55_seq38745.json",
+      "bytes": 1427907
+    },
+    {
+      "path": "turns/turn_56_seq38746.json",
+      "bytes": 1582675
+    },
+    {
+      "path": "turns/turn_57_seq38748.json",
+      "bytes": 1394258
+    },
+    {
+      "path": "turns/turn_58_seq38749.json",
+      "bytes": 1377525
+    },
+    {
+      "path": "turns/turn_59_seq38750.json",
+      "bytes": 1362865
+    }
+  ]
+}

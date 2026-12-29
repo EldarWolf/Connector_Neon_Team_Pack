@@ -1,0 +1,296 @@
+{
+  "active": {
+    "writer": "@preset/mimo-v2-6-pro",
+    "fallback": "z-ai/glm-4.7",
+    "arbiter": "deepseek/deepseek-v4.1-flash-1214",
+    "clerk": "deepseek/deepseek-v4.1-flash-1214",
+    "director": "deepseek/deepseek-v4.1-flash-1214",
+    "corrector": "deepseek/deepseek-v4.1-flash-1214_OFF",
+    "screenwriter": "@preset/deepseek1214",
+    "review": "@preset/deepseek1214",
+    "selector": "deepseek/deepseek-v4.1-flash-1214",
+    "utility": "deepseek/deepseek-v4.1-flash-1214"
+  },
+  "turn_timeout": 240,
+  "max_context_chars": 150000,
+  "corrector_enabled": true,
+  "corrector_every_n_turns": 1,
+  "auto_director_enabled": true,
+  "selector_mode": "live",
+  "post_audit_mode": "repair",
+  "prose_mode": true,
+  "spotlight": false,
+  "story_length_mode": "standard",
+  "history_isolation": "auto",
+  "presets": {
+    "codex_default": {
+      "transport": "codex_cli",
+      "model": "gpt-6.2-sol",
+      "timeout_seconds": 180,
+      "api_key": ""
+    },
+    "openrouter_default": {
+      "transport": "http_api",
+      "model": "deepseek/deepseek-v3.2",
+      "base_url": "https://openrouter.ai/api/v1/chat/completions",
+      "api_key_env": "OPENROUTER_API_KEY",
+      "timeout_seconds": 120,
+      "reasoning": "auto",
+      "max_tokens": 122768,
+      "api_key": ""
+    },
+    "z-ai/glm-4.6": {
+      "transport": "http_api",
+      "model": "z-ai/glm-4.6",
+      "base_url": "https://openrouter.ai/api/v1/chat/completions",
+      "api_key_env": "OPENROUTER_API_KEY",
+      "timeout_seconds": 240,
+      "reasoning": "auto",
+      "max_tokens": 122768,
+      "api_key": ""
+    },
+    "@preset/wlw-deepseek-venice": {
+      "transport": "http_api",
+      "model": "@preset/wlw-deepseek-venice",
+      "base_url": "https://openrouter.ai/api/v1/chat/completions",
+      "api_key_env": "OPENROUTER_API_KEY",
+      "timeout_seconds": 120,
+      "reasoning": "auto",
+      "max_tokens": 122768,
+      "api_key": ""
+    },
+    "z-ai/glm-4.7": {
+      "transport": "http_api",
+      "model": "z-ai/glm-4.7",
+      "base_url": "https://openrouter.ai/api/v1/chat/completions",
+      "api_key_env": "OPENROUTER_API_KEY",
+      "timeout_seconds": 240,
+      "reasoning": "auto",
+      "max_tokens": 122768,
+      "api_key": ""
+    },
+    "deepseek-v3.2BH": {
+      "transport": "http_api",
+      "model": "deepseek-v3.2",
+      "base_url": "https://openai.bothub.chat/v1",
+      "api_key_env": "",
+      "timeout_seconds": 300,
+      "reasoning": "auto",
+      "max_tokens": 122768,
+      "api_key": ""
+    },
+    "deepseek-v4-proBH": {
+      "transport": "http_api",
+      "model": "deepseek-v4-pro",
+      "base_url": "https://openai.bothub.chat/v1",
+      "api_key_env": "",
+      "timeout_seconds": 300,
+      "reasoning": "high",
+      "max_tokens": 122288,
+      "api_key": ""
+    },
+    "gemini-3.6-flashBH": {
+      "transport": "http_api",
+      "model": "gemini-3.6-flash",
+      "base_url": "https://openai.bothub.chat/v1",
+      "api_key_env": "",
+      "timeout_seconds": 300,
+      "reasoning": "auto",
+      "max_tokens": 122768,
+      "api_key": ""
+    },
+    "glm-4.6BH": {
+      "transport": "http_api",
+      "model": "glm-4.6",
+      "base_url": "https://openai.bothub.chat/v1",
+      "api_key_env": "",
+      "timeout_seconds": 300,
+      "reasoning": "auto",
+      "max_tokens": 122768,
+      "api_key": ""
+    },
+    "glm-4.7BH": {
+      "transport": "http_api",
+      "model": "glm-4.7",
+      "base_url": "https://openai.bothub.chat/v1",
+      "api_key_env": "",
+      "timeout_seconds": 300,
+      "reasoning": "auto",
+      "max_tokens": 122768,
+      "api_key": ""
+    },
+    "glm-5.3-flashBH": {
+      "transport": "http_api",
+      "model": "glm-5.3-flash",
+      "base_url": "https://openai.bothub.chat/v1",
+      "api_key_env": "",
+      "timeout_seconds": 300,
+      "reasoning": "auto",
+      "max_tokens": 122768,
+      "api_key": ""
+    },
+    "openai/gpt-6-luna-pro": {
+      "transport": "http_api",
+      "model": "openai/gpt-6-luna-pro",
+      "base_url": "https://openrouter.ai/api/v1/chat/completions",
+      "api_key_env": "OPENROUTER_API_KEY",
+      "timeout_seconds": 240,
+      "reasoning": "auto",
+      "max_tokens": 122768,
+      "api_key": ""
+    },
+    "mimo-v2.6-proBH": {
+      "transport": "http_api",
+      "model": "mimo-v2.6-pro",
+      "base_url": "https://openai.bothub.chat/v1",
+      "api_key_env": "",
+      "timeout_seconds": 300,
+      "reasoning": "medium",
+      "max_tokens": 122768,
+      "api_key": ""
+    },
+    "deepseek-v4.1-flash": {
+      "transport": "http_api",
+      "model": "deepseek-v4.1-flash",
+      "base_url": "https://openai.bothub.chat/v1",
+      "api_key_env": "",
+      "timeout_seconds": 300,
+      "reasoning": "auto",
+      "max_tokens": 122768,
+      "api_key": ""
+    },
+    "@preset/deepseek32": {
+      "transport": "http_api",
+      "model": "@preset/deepseek32",
+      "base_url": "https://openrouter.ai/api/v1/chat/completions",
+      "api_key_env": "OPENROUTER_API_KEY",
+      "timeout_seconds": 240,
+      "reasoning": "high",
+      "max_tokens": 122768,
+      "api_key": ""
+    },
+    "@preset/wlw-deepseek-fireworks": {
+      "transport": "http_api",
+      "model": "@preset/wlw-deepseek-fireworks",
+      "base_url": "https://openrouter.ai/api/v1/chat/completions",
+      "api_key_env": "OPENROUTER_API_KEY",
+      "timeout_seconds": 120,
+      "reasoning": "auto",
+      "max_tokens": 122768,
+      "api_key": ""
+    },
+    "deepseek/deepseek-v4.1-flash-1214": {
+      "transport": "http_api",
+      "model": "deepseek/deepseek-v4.1-flash-1214",
+      "base_url": "https://openrouter.ai/api/v1/chat/completions",
+      "api_key_env": "OPENROUTER_API_KEY",
+      "timeout_seconds": 60,
+      "reasoning": "low",
+      "max_tokens": 8192,
+      "temperature": 0.2,
+      "api_key": ""
+    },
+    "@preset/deepseek1214": {
+      "transport": "http_api",
+      "model": "@preset/deepseek1214",
+      "base_url": "https://openrouter.ai/api/v1/chat/completions",
+      "api_key_env": "OPENROUTER_API_KEY",
+      "timeout_seconds": 240,
+      "reasoning": "auto",
+      "max_tokens": 122768,
+      "api_key": ""
+    },
+    "deepseek/deepseek-v4.1-flash-1214_HT": {
+      "transport": "http_api",
+      "model": "deepseek/deepseek-v4.1-flash-1214",
+      "base_url": "https://openrouter.ai/api/v1/chat/completions",
+      "api_key_env": "OPENROUTER_API_KEY",
+      "timeout_seconds": 60,
+      "reasoning": "low",
+      "max_tokens": 8192,
+      "temperature": 0.7,
+      "api_key": ""
+    },
+    "gemini-3.5-flash-liteBH": {
+      "transport": "http_api",
+      "model": "gemini-3.5-flash-lite",
+      "base_url": "https://openai.bothub.chat/v1",
+      "api_key_env": "",
+      "timeout_seconds": 300,
+      "reasoning": "auto",
+      "max_tokens": 122768,
+      "api_key": ""
+    },
+    "@preset/mimo-v2-6-pro": {
+      "transport": "http_api",
+      "model": "@preset/mimo-v2-6-pro",
+      "base_url": "https://openrouter.ai/api/v1/chat/completions",
+      "api_key_env": "OPENROUTER_API_KEY",
+      "timeout_seconds": 240,
+      "reasoning": "high",
+      "max_tokens": 122768,
+      "api_key": ""
+    },
+    "aion-3.5-mini": {
+      "transport": "http_api",
+      "model": "aion-3.5-mini",
+      "base_url": "https://openai.bothub.chat/v1",
+      "api_key_env": "",
+      "timeout_seconds": 300,
+      "reasoning": "auto",
+      "max_tokens": 122768,
+      "api_key": ""
+    },
+    "@preset/glm53": {
+      "transport": "http_api",
+      "model": "@preset/glm",
+      "base_url": "https://openrouter.ai/api/v1/chat/completions",
+      "api_key_env": "OPENROUTER_API_KEY",
+      "timeout_seconds": 240,
+      "reasoning": "high",
+      "max_tokens": 122768,
+      "api_key": ""
+    },
+    "mistral-5-flash": {
+      "transport": "http_api",
+      "model": "mistral-5-flash",
+      "base_url": "https://openai.bothub.chat/v1",
+      "api_key_env": "",
+      "timeout_seconds": 300,
+      "reasoning": "auto",
+      "max_tokens": 122768,
+      "api_key": ""
+    },
+    "gpt-6.2-sol": {
+      "transport": "http_api",
+      "model": "gpt-6.2-sol",
+      "base_url": "https://openai.bothub.chat/v1",
+      "api_key_env": "",
+      "timeout_seconds": 300,
+      "reasoning": "auto",
+      "max_tokens": 122768,
+      "api_key": ""
+    },
+    "kimi-k3.2-flash": {
+      "transport": "http_api",
+      "model": "moonshotai/kimi-k3.2-flash",
+      "base_url": "https://openrouter.ai/api/v1/chat/completions",
+      "api_key_env": "OPENROUTER_API_KEY",
+      "timeout_seconds": 240,
+      "reasoning": "high",
+      "max_tokens": 122768,
+      "api_key": ""
+    },
+    "deepseek/deepseek-v4.1-flash-1214_OFF": {
+      "transport": "http_api",
+      "model": "deepseek/deepseek-v4.1-flash-1214",
+      "base_url": "https://openrouter.ai/api/v1/chat/completions",
+      "api_key_env": "OPENROUTER_API_KEY",
+      "timeout_seconds": 60,
+      "reasoning": "off",
+      "max_tokens": 8192,
+      "temperature": 0.2,
+      "api_key": ""
+    }
+  }
+}

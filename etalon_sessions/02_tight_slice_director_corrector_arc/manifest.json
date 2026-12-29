@@ -1,0 +1,176 @@
+{
+  "title": "Эталон-сессия 2: Плотный срез (Режиссёр → Корректор → Анти-эталон Авто-режиссёра)",
+  "sfw_sanitized": true,
+  "session_ids": [
+    "scene_3691b1e1b3",
+    "scene_cbfb4b60c2",
+    "scene_09bd433f7b"
+  ],
+  "active_turns_count": 25,
+  "seq_start": 39026,
+  "seq_end": 39055,
+  "time_start_utc": "2026-12-25T19:45:51Z",
+  "time_end_utc": "2026-12-25T23:23:23Z",
+  "skipped_branches": [
+    {
+      "seq": 39034,
+      "call_id": "call_80a6ffd67ae24b0b",
+      "parent_call_id": "call_c0bf91fd01124c27",
+      "created_at": "2026-12-25T20:07:26Z",
+      "status": "ok"
+    },
+    {
+      "seq": 39035,
+      "call_id": "call_af1e8837b33b49d3",
+      "parent_call_id": "call_c0bf91fd01124c27",
+      "created_at": "2026-12-25T20:08:22Z",
+      "status": "ok"
+    },
+    {
+      "seq": 39037,
+      "call_id": "call_ba7fe82745a84de8",
+      "parent_call_id": "call_8c5140a7b991463a",
+      "created_at": "2026-12-25T20:23:24Z",
+      "status": "ok"
+    },
+    {
+      "seq": 39038,
+      "call_id": "call_e8ef60bba5f64871",
+      "parent_call_id": "call_8c5140a7b991463a",
+      "created_at": "2026-12-25T20:27:03Z",
+      "status": "ok"
+    },
+    {
+      "seq": 39041,
+      "call_id": "call_8130cca756c8428e",
+      "parent_call_id": "call_37b7934bb36b4536",
+      "created_at": "2026-12-25T20:37:53Z",
+      "status": "ok"
+    }
+  ],
+  "dispatch_counts_matched_to_turns": {
+    "selector": 25,
+    "arbiter": 17,
+    "writer": 25,
+    "clerk": 25,
+    "corrector": 30,
+    "utility": 29,
+    "director": 3
+  },
+  "background_counts_total": {
+    "director": 6,
+    "corrector": 31,
+    "review": 26,
+    "utility": 72,
+    "other": 5
+  },
+  "tokens_and_cost_matched_to_turns": {
+    "prompt_tokens": 3037054,
+    "completion_tokens": 261939,
+    "total_cost_usd": 0.678315,
+    "dispatches_missing_cost": 0
+  },
+  "files_count": 25,
+  "files": [
+    {
+      "path": "turns/turn_01_seq39026.json",
+      "bytes": 1436738
+    },
+    {
+      "path": "turns/turn_02_seq39027.json",
+      "bytes": 1436292
+    },
+    {
+      "path": "turns/turn_03_seq39028.json",
+      "bytes": 1512497
+    },
+    {
+      "path": "turns/turn_04_seq39029.json",
+      "bytes": 1499357
+    },
+    {
+      "path": "turns/turn_05_seq39030.json",
+      "bytes": 1479161
+    },
+    {
+      "path": "turns/turn_06_seq39031.json",
+      "bytes": 1491724
+    },
+    {
+      "path": "turns/turn_07_seq39032.json",
+      "bytes": 1507525
+    },
+    {
+      "path": "turns/turn_08_seq39033.json",
+      "bytes": 1730096
+    },
+    {
+      "path": "turns/turn_09_seq39036.json",
+      "bytes": 1893407
+    },
+    {
+      "path": "turns/turn_10_seq39039.json",
+      "bytes": 1115759
+    },
+    {
+      "path": "turns/turn_11_seq39040.json",
+      "bytes": 1262169
+    },
+    {
+      "path": "turns/turn_12_seq39042.json",
+      "bytes": 1169644
+    },
+    {
+      "path": "turns/turn_13_seq39043.json",
+      "bytes": 1260284
+    },
+    {
+      "path": "turns/turn_14_seq39044.json",
+      "bytes": 1225296
+    },
+    {
+      "path": "turns/turn_15_seq39045.json",
+      "bytes": 1216627
+    },
+    {
+      "path": "turns/turn_16_seq39046.json",
+      "bytes": 1242295
+    },
+    {
+      "path": "turns/turn_17_seq39047.json",
+      "bytes": 1269230
+    },
+    {
+      "path": "turns/turn_18_seq39048.json",
+      "bytes": 1177756
+    },
+    {
+      "path": "turns/turn_19_seq39049.json",
+      "bytes": 1128350
+    },
+    {
+      "path": "turns/turn_20_seq39050.json",
+      "bytes": 1120646
+    },
+    {
+      "path": "turns/turn_21_seq39051.json",
+      "bytes": 1050179
+    },
+    {
+      "path": "turns/turn_22_seq39052.json",
+      "bytes": 1155977
+    },
+    {
+      "path": "turns/turn_23_seq39053.json",
+      "bytes": 1122998
+    },
+    {
+      "path": "turns/turn_24_seq39054.json",
+      "bytes": 1084953
+    },
+    {
+      "path": "turns/turn_25_seq39055.json",
+      "bytes": 1083791
+    }
+  ]
+}

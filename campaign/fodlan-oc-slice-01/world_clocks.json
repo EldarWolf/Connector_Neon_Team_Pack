@@ -1,0 +1,83 @@
+{
+  "campaign_id": "fodlan-oc-slice-01",
+  "protagonist_id": "aiden",
+  "day": "1180-06-01",
+  "items": [
+    {
+      "id": "clk_gaspard",
+      "title": "Напряжение в Гаспаре",
+      "description": "Джеральт предупредил Айдена о возможном сборе ополчения. Клод и Хильда пообещали Айдену не говорить Эшу о возможном конфликте. Не приписывай эти сведения другим NPC.",
+      "category": "politics",
+      "segments": 5,
+      "filled": 1,
+      "step_days": 4,
+      "status": "active",
+      "visible_to_writer": true,
+      "milestones": [
+        {
+          "at": 1,
+          "note": "Идёт подготовка к переговорам."
+        }
+      ],
+      "on_complete": {
+        "arm_node_id": "lonato_01_briefing",
+        "note": "Сверь дату, обстановку на дорогах и исход переговоров. Приказ Реи разыгрывается отдельно."
+      },
+      "source_events": [
+        1502,
+        1543,
+        1580
+      ]
+    },
+    {
+      "id": "clk_hubert_chain",
+      "title": "Хьюберт · цепь и староадрестийский",
+      "description": "Хьюберт сопоставил песню с цепью на запястье Айдена. Связь с древней империей остаётся его предположением.",
+      "category": "mystery",
+      "segments": 4,
+      "filled": 1,
+      "step_days": 5,
+      "status": "active",
+      "visible_to_writer": false,
+      "milestones": [
+        {
+          "at": 1,
+          "note": "Хьюберт узнал язык и посмотрел на запястье."
+        }
+      ],
+      "on_complete": {
+        "note": "Проверь, появились ли у Хьюберта новые улики. Само течение времени догадку не подтверждает."
+      },
+      "source_events": [
+        1432
+      ],
+      "source_beliefs": {
+        "hubert": "hub_002"
+      }
+    },
+    {
+      "id": "clk_gloucester",
+      "title": "Манфорд Глостер · подлог в хрониках",
+      "description": "Лисития обнаружила подгонку дат. После находки переписки Айден закрыл вопрос до разрешения архиепископа.",
+      "category": "mystery",
+      "segments": 4,
+      "filled": 1,
+      "step_days": 5,
+      "status": "paused",
+      "visible_to_writer": false,
+      "milestones": [
+        {
+          "at": 1,
+          "note": "Лоренц узнал о подлоге."
+        }
+      ],
+      "on_complete": {
+        "note": "Проверь, дошли ли сведения до дома Глостер и кто может на них отреагировать."
+      },
+      "source_events": [
+        1657,
+        1661
+      ]
+    }
+  ]
+}

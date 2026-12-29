@@ -1,0 +1,5474 @@
+[
+  {
+    "id": 9180,
+    "call_id": null,
+    "role": "utility",
+    "purpose": "Служебный запрос AIR (генерация игры)",
+    "route_name": "deepseek/deepseek-v4.1-flash-1214",
+    "transport": "http_api",
+    "model": "deepseek/deepseek-v4.1-flash-1214",
+    "status": "ok",
+    "http_status": 200,
+    "error": null,
+    "elapsed_seconds": 0.937,
+    "prompt_tokens": 846,
+    "completion_tokens": 55,
+    "cost_usd": 0.0001066,
+    "created_at": "2026-12-25T19:40:52Z",
+    "request": {
+      "messages": [
+        {
+          "role": "system",
+          "content": "You answer questions or complete text succinctly and without preamble, for a fictional story/game. Do not include extraneous markdown. If request includes headers/keys or predefined flag strings such as yes or no, keep these in **English**. Generated content e.g. entity names, descriptions, summaries, and freeform text must be purely **Russian**."
+        },
+        {
+          "role": "user",
+          "content": "[Фрагмент опущен в публичной копии]"
+        }
+      ],
+      "temperature": 0.01,
+      "max_tokens": 3000,
+      "model": "connector"
+    },
+    "response": {
+      "id": "gen-1798227650-Q0uPz5u3pHn9Q9GOV6hm",
+      "object": "chat.completion",
+      "created": 1798227650,
+      "model": "deepseek/deepseek-v4.1-flash-1214",
+      "provider": "Makora",
+      "service_tier": null,
+      "choices": [
+        {
+          "index": 0,
+          "logprobs": null,
+          "finish_reason": "stop",
+          "native_finish_reason": "stop",
+          "message": {
+            "role": "assistant",
+            "content": "Эдельгард",
+            "refusal": null
+          }
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 846,
+        "completion_tokens": 55,
+        "total_tokens": 901,
+        "cost": 0.0001066,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.0001066,
+          "upstream_inference_prompt_cost": 8.46e-05,
+          "upstream_inference_completions_cost": 2.2e-05
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 53,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": 9181,
+    "call_id": null,
+    "role": "utility",
+    "purpose": "Служебный запрос AIR (генерация игры)",
+    "route_name": "deepseek/deepseek-v4.1-flash-1214",
+    "transport": "http_api",
+    "model": "deepseek/deepseek-v4.1-flash-1214",
+    "status": "ok",
+    "http_status": 200,
+    "error": null,
+    "elapsed_seconds": 1.313,
+    "prompt_tokens": 862,
+    "completion_tokens": 177,
+    "cost_usd": 0.00016485,
+    "created_at": "2026-12-25T19:40:53Z",
+    "request": {
+      "messages": [
+        {
+          "role": "system",
+          "content": "You answer questions or complete text succinctly and without preamble, for a fictional story/game. Do not include extraneous markdown. If request includes headers/keys or predefined flag strings such as yes or no, keep these in **English**. Generated content e.g. entity names, descriptions, summaries, and freeform text must be purely **Russian**."
+        },
+        {
+          "role": "user",
+          "content": "[Фрагмент опущен в публичной копии]"
+        }
+      ],
+      "temperature": 0.01,
+      "max_tokens": 3000,
+      "model": "connector"
+    },
+    "response": {
+      "id": "gen-1798227651-WiTxceYPaAkxDrGHaqIw",
+      "object": "chat.completion",
+      "created": 1798227651,
+      "model": "deepseek/deepseek-v4.1-flash-1214",
+      "provider": "Perplexity",
+      "service_tier": "auto",
+      "choices": [
+        {
+          "index": 0,
+          "logprobs": null,
+          "finish_reason": "stop",
+          "native_finish_reason": "stop",
+          "message": {
+            "role": "assistant",
+            "content": "Attribute: Cunning\nSkill: Внимательность\nPerk: Скользящая тень",
+            "refusal": null
+          }
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 862,
+        "completion_tokens": 177,
+        "total_tokens": 1039,
+        "cost": 0.00016485,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.00016485,
+          "upstream_inference_prompt_cost": 9.051e-05,
+          "upstream_inference_completions_cost": 7.434e-05
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 157,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": 9192,
+    "call_id": null,
+    "role": "utility",
+    "purpose": "Служебный запрос AIR (генерация игры)",
+    "route_name": "deepseek/deepseek-v4.1-flash-1214",
+    "transport": "http_api",
+    "model": "deepseek/deepseek-v4.1-flash-1214",
+    "status": "ok",
+    "http_status": 200,
+    "error": null,
+    "elapsed_seconds": 0.875,
+    "prompt_tokens": 846,
+    "completion_tokens": 95,
+    "cost_usd": 0.00012873,
+    "created_at": "2026-12-25T19:45:31Z",
+    "request": {
+      "messages": [
+        {
+          "role": "system",
+          "content": "You answer questions or complete text succinctly and without preamble, for a fictional story/game. Do not include extraneous markdown. If request includes headers/keys or predefined flag strings such as yes or no, keep these in **English**. Generated content e.g. entity names, descriptions, summaries, and freeform text must be purely **Russian**."
+        },
+        {
+          "role": "user",
+          "content": "[Фрагмент опущен в публичной копии]"
+        }
+      ],
+      "temperature": 0.01,
+      "max_tokens": 3000,
+      "model": "connector"
+    },
+    "response": {
+      "id": "gen-1798227929-gZsPNhnJvGWnyoU4LeTr",
+      "object": "chat.completion",
+      "created": 1798227929,
+      "model": "deepseek/deepseek-v4.1-flash-1214",
+      "provider": "Perplexity",
+      "service_tier": "auto",
+      "choices": [
+        {
+          "index": 0,
+          "logprobs": null,
+          "finish_reason": "stop",
+          "native_finish_reason": "stop",
+          "message": {
+            "role": "assistant",
+            "content": "Эдельгард",
+            "refusal": null
+          }
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 846,
+        "completion_tokens": 95,
+        "total_tokens": 941,
+        "cost": 0.00012873,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.00012873,
+          "upstream_inference_prompt_cost": 8.883e-05,
+          "upstream_inference_completions_cost": 3.99e-05
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 90,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": 9193,
+    "call_id": null,
+    "role": "utility",
+    "purpose": "Служебный запрос AIR (генерация игры)",
+    "route_name": "deepseek/deepseek-v4.1-flash-1214",
+    "transport": "http_api",
+    "model": "deepseek/deepseek-v4.1-flash-1214",
+    "status": "ok",
+    "http_status": 200,
+    "error": null,
+    "elapsed_seconds": 1.359,
+    "prompt_tokens": 862,
+    "completion_tokens": 146,
+    "cost_usd": 0.0001528,
+    "created_at": "2026-12-25T19:45:32Z",
+    "request": {
+      "messages": [
+        {
+          "role": "system",
+          "content": "You answer questions or complete text succinctly and without preamble, for a fictional story/game. Do not include extraneous markdown. If request includes headers/keys or predefined flag strings such as yes or no, keep these in **English**. Generated content e.g. entity names, descriptions, summaries, and freeform text must be purely **Russian**."
+        },
+        {
+          "role": "user",
+          "content": "[Фрагмент опущен в публичной копии]"
+        }
+      ],
+      "temperature": 0.01,
+      "max_tokens": 3000,
+      "model": "connector"
+    },
+    "response": {
+      "id": "gen-1798227930-mx3HKNiZQOtRe8t2nsLX",
+      "object": "chat.completion",
+      "created": 1798227930,
+      "model": "deepseek/deepseek-v4.1-flash-1214",
+      "provider": "InferenceNet",
+      "service_tier": null,
+      "choices": [
+        {
+          "index": 0,
+          "logprobs": null,
+          "finish_reason": "stop",
+          "native_finish_reason": "stop",
+          "message": {
+            "role": "assistant",
+            "content": "Attribute: Cunning\nSkill: Внимательность\nPerk: Скользящая тень",
+            "refusal": null
+          }
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 862,
+        "completion_tokens": 146,
+        "total_tokens": 1008,
+        "cost": 0.0001528,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.0001528,
+          "upstream_inference_prompt_cost": 0.00012068,
+          "upstream_inference_completions_cost": 3.212e-05
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 124,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": 9198,
+    "call_id": null,
+    "role": "utility",
+    "purpose": "Промпт для иллюстрации AIR (живой контекст)",
+    "route_name": "deepseek/deepseek-v4.1-flash-1214",
+    "transport": "http_api",
+    "model": "deepseek/deepseek-v4.1-flash-1214",
+    "status": "ok",
+    "http_status": 200,
+    "error": null,
+    "elapsed_seconds": 5.734,
+    "prompt_tokens": 7515,
+    "completion_tokens": 1169,
+    "cost_usd": 0.00030227,
+    "created_at": "2026-12-25T19:46:20Z",
+    "request": {
+      "messages": [
+        {
+          "role": "system",
+          "content": "You answer questions or complete text succinctly and without preamble, for a fictional story/game. Do not include extraneous markdown."
+        },
+        {
+          "role": "user",
+          "content": "[Фрагмент опущен в публичной копии]"
+        }
+      ],
+      "temperature": 0.7,
+      "max_tokens": 3000,
+      "model": "connector"
+    },
+    "response": {
+      "id": "gen-1798227973-njNMHQz4bQVEmjBkIfS7",
+      "object": "chat.completion",
+      "created": 1798227973,
+      "model": "deepseek/deepseek-v4.1-flash-1214",
+      "provider": "Relace",
+      "service_tier": "priority",
+      "choices": [
+        {
+          "index": 0,
+          "logprobs": null,
+          "finish_reason": "stop",
+          "native_finish_reason": "stop",
+          "message": {
+            "role": "assistant",
+            "content": "anime illustration, wide shot of a vaulted stone hall at dusk, a stoic teal-haired woman in a cream tunic dress with a dagger enters and stands before a table facing cadets: a short cyan-haired boy perched on a bench, a sleepy green-haired youth slumped in a corner with a book, a tall red-haired youth by a pillar, a platinum-haired girl at a pointed window, and a lavender-eyed girl shrinking as a dark-haired woman adjusts her collar; warm lamp light, cool shadows, black-gold uniforms.",
+            "refusal": null
+          }
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 7515,
+        "completion_tokens": 1169,
+        "total_tokens": 8684,
+        "cost": 0.00030227,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.00030227,
+          "upstream_inference_prompt_cost": 0.0001503,
+          "upstream_inference_completions_cost": 0.00015197
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 1169,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": 9203,
+    "call_id": null,
+    "role": "utility",
+    "purpose": "Промпт для иллюстрации AIR (живой контекст)",
+    "route_name": "deepseek/deepseek-v4.1-flash-1214",
+    "transport": "http_api",
+    "model": "deepseek/deepseek-v4.1-flash-1214",
+    "status": "ok",
+    "http_status": 200,
+    "error": null,
+    "elapsed_seconds": 7.391,
+    "prompt_tokens": 7512,
+    "completion_tokens": 1748,
+    "cost_usd": 0.00143624,
+    "created_at": "2026-12-25T19:48:14Z",
+    "request": {
+      "messages": [
+        {
+          "role": "system",
+          "content": "You answer questions or complete text succinctly and without preamble, for a fictional story/game. Do not include extraneous markdown."
+        },
+        {
+          "role": "user",
+          "content": "[Фрагмент опущен в публичной копии]"
+        }
+      ],
+      "temperature": 0.7,
+      "max_tokens": 3000,
+      "model": "connector"
+    },
+    "response": {
+      "id": "gen-1798228085-aT2SlZIqkINoQa6Ltulu",
+      "object": "chat.completion",
+      "created": 1798228085,
+      "model": "deepseek/deepseek-v4.1-flash-1214",
+      "provider": "InferenceNet",
+      "service_tier": null,
+      "choices": [
+        {
+          "index": 0,
+          "logprobs": null,
+          "finish_reason": "stop",
+          "native_finish_reason": "stop",
+          "message": {
+            "role": "assistant",
+            "content": "anime illustration, wide shot in a vaulted sandstone corridor at dusk, warm lamps and tall pointed windows. A short cyan-haired cadet in training clothes, bandaged fists tense by a bench; a tall green-haired youth sits with a closed book. A tiny lavender-eyed girl in a black jacket clings to a dark-haired woman in black cap and open academy jacket, patting her shoulder. At a pillar a red-haired youth in burgundy coat raises a hand; a purple-haired woman in orange scarf stands arms crossed in the corner.",
+            "refusal": null
+          }
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 7512,
+        "completion_tokens": 1748,
+        "total_tokens": 9260,
+        "cost": 0.00143624,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.00143624,
+          "upstream_inference_prompt_cost": 0.00105168,
+          "upstream_inference_completions_cost": 0.00038456
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 1637,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": 9208,
+    "call_id": null,
+    "role": "utility",
+    "purpose": "Промпт для иллюстрации AIR (живой контекст)",
+    "route_name": "deepseek/deepseek-v4.1-flash-1214",
+    "transport": "http_api",
+    "model": "deepseek/deepseek-v4.1-flash-1214",
+    "status": "ok",
+    "http_status": 200,
+    "error": null,
+    "elapsed_seconds": 7.046,
+    "prompt_tokens": 8294,
+    "completion_tokens": 2048,
+    "cost_usd": 0.001398505,
+    "created_at": "2026-12-25T19:52:09Z",
+    "request": {
+      "messages": [
+        {
+          "role": "system",
+          "content": "You answer questions or complete text succinctly and without preamble, for a fictional story/game. Do not include extraneous markdown."
+        },
+        {
+          "role": "user",
+          "content": "[Фрагмент опущен в публичной копии]"
+        }
+      ],
+      "temperature": 0.7,
+      "max_tokens": 3000,
+      "model": "connector"
+    },
+    "response": {
+      "id": "gen-1798228321-yJAw4XtENZnGozp7eXzm",
+      "object": "chat.completion",
+      "created": 1798228321,
+      "model": "deepseek/deepseek-v4.1-flash-1214",
+      "provider": "Particle AI",
+      "service_tier": "default",
+      "choices": [
+        {
+          "index": 0,
+          "logprobs": null,
+          "finish_reason": "stop",
+          "native_finish_reason": "stop",
+          "message": {
+            "role": "assistant",
+            "content": "anime illustration, vaulted sandstone monastery dormitory corridor at dusk, warm lamps and tall pointed windows. A stoic teal-haired woman in a cream tunic dress stands center, one hand raised; a flushed red-haired youth in a burgundy-and-cream coat lowers his hand. A short cyan-haired boy in training clothes sits on a bench while a tall green-haired youth in a loose cream shirt rests a book on his shoulder. A red-haired girl in a burgundy dress steps forward; a purple-haired woman in black uniform with orange scarf leans by the wall.",
+            "refusal": null
+          }
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 8294,
+        "completion_tokens": 2048,
+        "total_tokens": 10342,
+        "cost": 0.001398505,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.001398505,
+          "upstream_inference_prompt_cost": 0.000476905,
+          "upstream_inference_completions_cost": 0.0009216
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 1932,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": 9213,
+    "call_id": null,
+    "role": "utility",
+    "purpose": "Промпт для иллюстрации AIR (живой контекст)",
+    "route_name": "deepseek/deepseek-v4.1-flash-1214",
+    "transport": "http_api",
+    "model": "deepseek/deepseek-v4.1-flash-1214",
+    "status": "ok",
+    "http_status": 200,
+    "error": null,
+    "elapsed_seconds": 6.625,
+    "prompt_tokens": 8315,
+    "completion_tokens": 1339,
+    "cost_usd": 0.001047032,
+    "created_at": "2026-12-25T19:55:25Z",
+    "request": {
+      "messages": [
+        {
+          "role": "system",
+          "content": "You answer questions or complete text succinctly and without preamble, for a fictional story/game. Do not include extraneous markdown."
+        },
+        {
+          "role": "user",
+          "content": "[Фрагмент опущен в публичной копии]"
+        }
+      ],
+      "temperature": 0.7,
+      "max_tokens": 3000,
+      "model": "connector"
+    },
+    "response": {
+      "id": "gen-1798228517-SK7plcPITqNOcb9TH8Qh",
+      "object": "chat.completion",
+      "created": 1798228517,
+      "model": "deepseek/deepseek-v4.1-flash-1214",
+      "provider": "InferenceNet",
+      "service_tier": null,
+      "choices": [
+        {
+          "index": 0,
+          "logprobs": null,
+          "finish_reason": "stop",
+          "native_finish_reason": "stop",
+          "message": {
+            "role": "assistant",
+            "content": "anime illustration, medium-wide shot of a sandstone vaulted dormitory corridor at dusk, warm lamplight. A teal-haired woman in a cream tunic steps back from a table; a short cyan-haired boy crouches by a bench; a tall green-haired youth in loose loungewear holds a book. At an arched window a red-haired girl in burgundy whispers to a platinum-haired girl in black-red uniform and alabaster half-cape. Near the entrance a purple-haired mercenary in black uniform and orange scarf watches, while a dark-haired woman steadies a tiny lavender-eyed girl.",
+            "refusal": null
+          }
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 8315,
+        "completion_tokens": 1339,
+        "total_tokens": 9654,
+        "cost": 0.001047032,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 3072,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.001047032,
+          "upstream_inference_prompt_cost": 0.000752452,
+          "upstream_inference_completions_cost": 0.00029458
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 1214,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": 9218,
+    "call_id": null,
+    "role": "utility",
+    "purpose": "Промпт для иллюстрации AIR (живой контекст)",
+    "route_name": "deepseek/deepseek-v4.1-flash-1214",
+    "transport": "http_api",
+    "model": "deepseek/deepseek-v4.1-flash-1214",
+    "status": "ok",
+    "http_status": 200,
+    "error": null,
+    "elapsed_seconds": 9.094,
+    "prompt_tokens": 8002,
+    "completion_tokens": 2175,
+    "cost_usd": 0.00125265,
+    "created_at": "2026-12-25T19:57:59Z",
+    "request": {
+      "messages": [
+        {
+          "role": "system",
+          "content": "You answer questions or complete text succinctly and without preamble, for a fictional story/game. Do not include extraneous markdown."
+        },
+        {
+          "role": "user",
+          "content": "[Фрагмент опущен в публичной копии]"
+        }
+      ],
+      "temperature": 0.7,
+      "max_tokens": 3000,
+      "model": "connector"
+    },
+    "response": {
+      "id": "gen-1798228669-MLJcL9CcvYDZCGoqRMue",
+      "object": "chat.completion",
+      "created": 1798228669,
+      "model": "deepseek/deepseek-v4.1-flash-1214",
+      "provider": "Parasail",
+      "service_tier": null,
+      "choices": [
+        {
+          "index": 0,
+          "logprobs": null,
+          "finish_reason": "stop",
+          "native_finish_reason": "stop",
+          "message": {
+            "role": "assistant",
+            "content": "anime illustration, vaulted sandstone monastery corridor at dusk, warm lamp glow, tall pointed windows. A tall dark-haired woman in a black academy jacket and cap stands by the wall, hand on the shoulder of a tiny pale girl in a black jacket, blue capelet and skirt clutching a pincushion. Opposite, a stoic teal-haired woman in a cream wool tunic dress with a dagger turns from a table. A tan magenta-braided hunter pauses at the stairs; a purple-haired swordswoman leans near the entrance, arms crossed. Muted black, cream, teal, orange palette.",
+            "refusal": null
+          }
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 8002,
+        "completion_tokens": 2175,
+        "total_tokens": 10177,
+        "cost": 0.00125265,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.00125265,
+          "upstream_inference_prompt_cost": 0.00060015,
+          "upstream_inference_completions_cost": 0.0006525
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 2048,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": 9223,
+    "call_id": null,
+    "role": "utility",
+    "purpose": "Промпт для иллюстрации AIR (живой контекст)",
+    "route_name": "deepseek/deepseek-v4.1-flash-1214",
+    "transport": "http_api",
+    "model": "deepseek/deepseek-v4.1-flash-1214",
+    "status": "ok",
+    "http_status": 200,
+    "error": null,
+    "elapsed_seconds": 2.5,
+    "prompt_tokens": 7764,
+    "completion_tokens": 370,
+    "cost_usd": 0.000467508,
+    "created_at": "2026-12-25T20:01:40Z",
+    "request": {
+      "messages": [
+        {
+          "role": "system",
+          "content": "You answer questions or complete text succinctly and without preamble, for a fictional story/game. Do not include extraneous markdown."
+        },
+        {
+          "role": "user",
+          "content": "[Фрагмент опущен в публичной копии]"
+        }
+      ],
+      "temperature": 0.7,
+      "max_tokens": 3000,
+      "model": "connector"
+    },
+    "response": {
+      "id": "gen-1798228897-Yh1wqC09jiY98LbBLA43",
+      "object": "chat.completion",
+      "created": 1798228897,
+      "model": "deepseek/deepseek-v4.1-flash-1214",
+      "provider": "Parasail",
+      "service_tier": null,
+      "choices": [
+        {
+          "index": 0,
+          "logprobs": null,
+          "finish_reason": "stop",
+          "native_finish_reason": "stop",
+          "message": {
+            "role": "assistant",
+            "content": "anime illustration, medium-wide shot of a stone monastery dormitory corridor at dusk, vaulted sandstone ceiling and tall arched windows glowing with warm evening light. In the foreground a tiny frightened girl with short dark-purple hair and a dark blue capelet clutches a pincushion to her chest while a tall woman in a black jacket with beige lapels steadies her shoulders. Facing them, a tan girl with magenta braids and a purple cheek tattoo stands firm, beside a platinum-haired girl in a red-and-black uniform with a crimson half-cape. A woman in a cream wool tunic dress with teal hair stands calmly between them, warm lamplight and deep shadows.",
+            "refusal": null
+          }
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 7764,
+        "completion_tokens": 370,
+        "total_tokens": 8134,
+        "cost": 0.000467508,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 3072,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.000467508,
+          "upstream_inference_prompt_cost": 0.000356508,
+          "upstream_inference_completions_cost": 0.000111
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 227,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": 9228,
+    "call_id": null,
+    "role": "utility",
+    "purpose": "Промпт для иллюстрации AIR (живой контекст)",
+    "route_name": "deepseek/deepseek-v4.1-flash-1214",
+    "transport": "http_api",
+    "model": "deepseek/deepseek-v4.1-flash-1214",
+    "status": "ok",
+    "http_status": 200,
+    "error": null,
+    "elapsed_seconds": 4.516,
+    "prompt_tokens": 8259,
+    "completion_tokens": 386,
+    "cost_usd": 0.00056612325,
+    "created_at": "2026-12-25T20:03:18Z",
+    "request": {
+      "messages": [
+        {
+          "role": "system",
+          "content": "You answer questions or complete text succinctly and without preamble, for a fictional story/game. Do not include extraneous markdown."
+        },
+        {
+          "role": "user",
+          "content": "[Фрагмент опущен в публичной копии]"
+        }
+      ],
+      "temperature": 0.7,
+      "max_tokens": 3000,
+      "model": "connector"
+    },
+    "response": {
+      "id": "gen-1798228992-2LX5O1iYxGCC2KrI9RE9",
+      "object": "chat.completion",
+      "created": 1798228992,
+      "model": "deepseek/deepseek-v4.1-flash-1214",
+      "provider": "Hyperbolic",
+      "service_tier": null,
+      "choices": [
+        {
+          "index": 0,
+          "logprobs": null,
+          "finish_reason": "stop",
+          "native_finish_reason": "stop",
+          "message": {
+            "role": "assistant",
+            "content": "anime illustration, medium-wide shot in a vaulted sandstone corridor at dusk, warm lamp glow through tall arched windows. A tall, stoic woman with dark teal hair in a cream wool tunic stands calmly facing a group. A tall, pale young man in a black-and-gold uniform speaks quietly; a red-haired youth in a dark noble coat gestures heatedly; a small platinum-haired girl in a black-and-red uniform stands firm; a sleepy green-haired boy leans by the wall. Muted stone, gold trim, and warm shadows.",
+            "refusal": null
+          }
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 8259,
+        "completion_tokens": 386,
+        "total_tokens": 8645,
+        "cost": 0.00056612325,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.00056612325,
+          "upstream_inference_prompt_cost": 0.00047695725,
+          "upstream_inference_completions_cost": 8.9166e-05
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 273,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": 9233,
+    "call_id": null,
+    "role": "utility",
+    "purpose": "Промпт для иллюстрации AIR (живой контекст)",
+    "route_name": "deepseek/deepseek-v4.1-flash-1214",
+    "transport": "http_api",
+    "model": "deepseek/deepseek-v4.1-flash-1214",
+    "status": "ok",
+    "http_status": 200,
+    "error": null,
+    "elapsed_seconds": 3.078,
+    "prompt_tokens": 7974,
+    "completion_tokens": 626,
+    "cost_usd": 0.0008679,
+    "created_at": "2026-12-25T20:05:13Z",
+    "request": {
+      "messages": [
+        {
+          "role": "system",
+          "content": "You answer questions or complete text succinctly and without preamble, for a fictional story/game. Do not include extraneous markdown."
+        },
+        {
+          "role": "user",
+          "content": "[Фрагмент опущен в публичной копии]"
+        }
+      ],
+      "temperature": 0.7,
+      "max_tokens": 3000,
+      "model": "connector"
+    },
+    "response": {
+      "id": "gen-1798229109-MUKLBrRetnNay2W5wnF1",
+      "object": "chat.completion",
+      "created": 1798229109,
+      "model": "deepseek/deepseek-v4.1-flash-1214",
+      "provider": "Sail Research",
+      "service_tier": "asap",
+      "choices": [
+        {
+          "index": 0,
+          "logprobs": null,
+          "finish_reason": "stop",
+          "native_finish_reason": "stop",
+          "message": {
+            "role": "assistant",
+            "content": "anime illustration, medium two-shot in a vaulted sandstone monastery corridor at dusk, a petite platinum-haired young woman in a black-and-crimson academy uniform with gold trim and short red half-cape stands facing a taller teal-haired woman in a cream wool tunic dress with a small dagger at her belt; they hold a serious, steady gaze near a tall pointed window, warm torchlight and fading blue evening light, departing cadets blurred in the background, muted gold, crimson, cream, and teal palette.",
+            "refusal": null
+          }
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 7974,
+        "completion_tokens": 626,
+        "total_tokens": 8600,
+        "cost": 0.0008679,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.0008679,
+          "upstream_inference_prompt_cost": 0.00071766,
+          "upstream_inference_completions_cost": 0.00015024
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 519,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": 9242,
+    "call_id": null,
+    "role": "utility",
+    "purpose": "Промпт для иллюстрации AIR (живой контекст)",
+    "route_name": "deepseek/deepseek-v4.1-flash-1214",
+    "transport": "http_api",
+    "model": "deepseek/deepseek-v4.1-flash-1214",
+    "status": "ok",
+    "http_status": 200,
+    "error": null,
+    "elapsed_seconds": 2.562,
+    "prompt_tokens": 5346,
+    "completion_tokens": 373,
+    "cost_usd": 0.00051285,
+    "created_at": "2026-12-25T20:08:48Z",
+    "request": {
+      "messages": [
+        {
+          "role": "system",
+          "content": "You answer questions or complete text succinctly and without preamble, for a fictional story/game. Do not include extraneous markdown."
+        },
+        {
+          "role": "user",
+          "content": "[Фрагмент опущен в публичной копии]"
+        }
+      ],
+      "temperature": 0.7,
+      "max_tokens": 3000,
+      "model": "connector"
+    },
+    "response": {
+      "id": "gen-1798229324-2t5JdiJ0qNtF8yd8VOii",
+      "object": "chat.completion",
+      "created": 1798229324,
+      "model": "deepseek/deepseek-v4.1-flash-1214",
+      "provider": "Parasail",
+      "service_tier": null,
+      "choices": [
+        {
+          "index": 0,
+          "logprobs": null,
+          "finish_reason": "stop",
+          "native_finish_reason": "stop",
+          "message": {
+            "role": "assistant",
+            "content": "anime illustration, medium-wide shot of two young women in a dim stone chamber of a monastery residential wing at dusk: a petite platinum-haired girl with twin braids and white bows, in a black-gold jacket, crimson corset, white jabot and red half-cape, pauses at the door in profile with a faint smirk; behind her, a tall athletic teal-haired woman in a cream wool tunic dress and black lace stockings stands calmly beside a chair, dagger at her waist. Warm torchlight, sandstone arches, violet and crimson accents.",
+            "refusal": null
+          }
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 5346,
+        "completion_tokens": 373,
+        "total_tokens": 5719,
+        "cost": 0.00051285,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.00051285,
+          "upstream_inference_prompt_cost": 0.00040095,
+          "upstream_inference_completions_cost": 0.0001119
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 258,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": 9247,
+    "call_id": null,
+    "role": "utility",
+    "purpose": "Промпт для иллюстрации AIR (живой контекст)",
+    "route_name": "deepseek/deepseek-v4.1-flash-1214",
+    "transport": "http_api",
+    "model": "deepseek/deepseek-v4.1-flash-1214",
+    "status": "ok",
+    "http_status": 200,
+    "error": null,
+    "elapsed_seconds": 4.016,
+    "prompt_tokens": 5418,
+    "completion_tokens": 479,
+    "cost_usd": 0.00053254,
+    "created_at": "2026-12-25T20:10:59Z",
+    "request": {
+      "messages": [
+        {
+          "role": "system",
+          "content": "You answer questions or complete text succinctly and without preamble, for a fictional story/game. Do not include extraneous markdown."
+        },
+        {
+          "role": "user",
+          "content": "[Фрагмент опущен в публичной копии]"
+        }
+      ],
+      "temperature": 0.7,
+      "max_tokens": 3000,
+      "model": "connector"
+    },
+    "response": {
+      "id": "gen-1798229455-WhW6drtd729G5s0rHXp3",
+      "object": "chat.completion",
+      "created": 1798229455,
+      "model": "deepseek/deepseek-v4.1-flash-1214",
+      "provider": "Doubleword",
+      "service_tier": null,
+      "choices": [
+        {
+          "index": 0,
+          "logprobs": null,
+          "finish_reason": "stop",
+          "native_finish_reason": "stop",
+          "message": {
+            "role": "assistant",
+            "content": "anime illustration, medium shot of a calm young woman with dark teal wavy hair and blue-green eyes seated alone at a wooden table in a vaulted stone hall, wearing a cream wool tunic dress with a braided belt and a sheathed lilac dagger, writing with a quill on parchment beside a stack of sheets and flickering candles; tall pointed windows admit dusk light, carved oak door closed, sandstone floor, warm amber and teal palette.",
+            "refusal": null
+          }
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 5418,
+        "completion_tokens": 479,
+        "total_tokens": 5897,
+        "cost": 0.00053254,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.00053254,
+          "upstream_inference_prompt_cost": 0.00037926,
+          "upstream_inference_completions_cost": 0.00015328
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 479,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": 9249,
+    "call_id": null,
+    "role": "utility",
+    "purpose": "Служебный запрос AIR (генерация игры)",
+    "route_name": "deepseek/deepseek-v4.1-flash-1214",
+    "transport": "http_api",
+    "model": "deepseek/deepseek-v4.1-flash-1214",
+    "status": "ok",
+    "http_status": 200,
+    "error": null,
+    "elapsed_seconds": 2.453,
+    "prompt_tokens": 1628,
+    "completion_tokens": 229,
+    "cost_usd": 0.000167883,
+    "created_at": "2026-12-25T20:21:37Z",
+    "request": {
+      "messages": [
+        {
+          "role": "system",
+          "content": "You answer questions or complete text succinctly and without preamble, for a fictional story/game. Do not include extraneous markdown. If request includes headers/keys or predefined flag strings such as yes or no, keep these in **English**. Generated content e.g. entity names, descriptions, summaries, and freeform text must be purely **Russian**."
+        },
+        {
+          "role": "user",
+          "content": "[Фрагмент опущен в публичной копии]"
+        }
+      ],
+      "temperature": 0.01,
+      "max_tokens": 3000,
+      "model": "connector"
+    },
+    "response": {
+      "id": "gen-1798230094-oVOXzQnNcB14H2Cusw1b",
+      "object": "chat.completion",
+      "created": 1798230094,
+      "model": "deepseek/deepseek-v4.1-flash-1214",
+      "provider": "Morph",
+      "service_tier": null,
+      "choices": [
+        {
+          "index": 0,
+          "logprobs": null,
+          "finish_reason": "stop",
+          "native_finish_reason": "stop",
+          "message": {
+            "role": "assistant",
+            "content": "{\"new_description\": null, \"entities_to_remove\": [], \"entities_to_add\": []}",
+            "refusal": null
+          }
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1628,
+        "completion_tokens": 229,
+        "total_tokens": 1857,
+        "cost": 0.000167883,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.000167883,
+          "upstream_inference_prompt_cost": 9.1168e-05,
+          "upstream_inference_completions_cost": 7.6715e-05
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 205,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": 9250,
+    "call_id": null,
+    "role": "utility",
+    "purpose": "Служебный запрос AIR (генерация игры)",
+    "route_name": "deepseek/deepseek-v4.1-flash-1214",
+    "transport": "http_api",
+    "model": "deepseek/deepseek-v4.1-flash-1214",
+    "status": "ok",
+    "http_status": 200,
+    "error": null,
+    "elapsed_seconds": 2.094,
+    "prompt_tokens": 801,
+    "completion_tokens": 178,
+    "cost_usd": 0.00010591,
+    "created_at": "2026-12-25T20:23:04Z",
+    "request": {
+      "messages": [
+        {
+          "role": "system",
+          "content": "You answer questions or complete text succinctly and without preamble, for a fictional story/game. Do not include extraneous markdown. If request includes headers/keys or predefined flag strings such as yes or no, keep these in **English**. Generated content e.g. entity names, descriptions, summaries, and freeform text must be purely **Russian**."
+        },
+        {
+          "role": "user",
+          "content": "[Фрагмент опущен в публичной копии]"
+        }
+      ],
+      "temperature": 0.01,
+      "max_tokens": 3000,
+      "model": "connector"
+    },
+    "response": {
+      "id": "gen-1798230182-TlHowjjSH0dnlkExZ2Mc",
+      "object": "chat.completion",
+      "created": 1798230182,
+      "model": "deepseek/deepseek-v4.1-flash-1214",
+      "provider": "Ionstream",
+      "service_tier": null,
+      "choices": [
+        {
+          "index": 0,
+          "logprobs": null,
+          "finish_reason": "stop",
+          "native_finish_reason": "stop",
+          "message": {
+            "role": "assistant",
+            "content": "Эдельгард",
+            "refusal": null
+          }
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 801,
+        "completion_tokens": 178,
+        "total_tokens": 979,
+        "cost": 0.00010591,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.00010591,
+          "upstream_inference_prompt_cost": 8.811e-05,
+          "upstream_inference_completions_cost": 1.78e-05
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 172,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": 9251,
+    "call_id": null,
+    "role": "utility",
+    "purpose": "Служебный запрос AIR (генерация игры)",
+    "route_name": "deepseek/deepseek-v4.1-flash-1214",
+    "transport": "http_api",
+    "model": "deepseek/deepseek-v4.1-flash-1214",
+    "status": "ok",
+    "http_status": 200,
+    "error": null,
+    "elapsed_seconds": 2.296,
+    "prompt_tokens": 858,
+    "completion_tokens": 236,
+    "cost_usd": 0.00013515,
+    "created_at": "2026-12-25T20:23:07Z",
+    "request": {
+      "messages": [
+        {
+          "role": "system",
+          "content": "You answer questions or complete text succinctly and without preamble, for a fictional story/game. Do not include extraneous markdown. If request includes headers/keys or predefined flag strings such as yes or no, keep these in **English**. Generated content e.g. entity names, descriptions, summaries, and freeform text must be purely **Russian**."
+        },
+        {
+          "role": "user",
+          "content": "[Фрагмент опущен в публичной копии]"
+        }
+      ],
+      "temperature": 0.01,
+      "max_tokens": 3000,
+      "model": "connector"
+    },
+    "response": {
+      "id": "gen-1798230184-hj498F5nSOPOTX82xkXB",
+      "object": "chat.completion",
+      "created": 1798230184,
+      "model": "deepseek/deepseek-v4.1-flash-1214",
+      "provider": "SiliconFlow",
+      "service_tier": null,
+      "choices": [
+        {
+          "index": 0,
+          "logprobs": null,
+          "finish_reason": "stop",
+          "native_finish_reason": "stop",
+          "message": {
+            "role": "assistant",
+            "content": "Attribute: Cunning\nSkill: Внимательность\nPerk: Скользящая тень",
+            "refusal": null
+          }
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 858,
+        "completion_tokens": 236,
+        "total_tokens": 1094,
+        "cost": 0.00013515,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.00013515,
+          "upstream_inference_prompt_cost": 6.435e-05,
+          "upstream_inference_completions_cost": 7.08e-05
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 216,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": 9256,
+    "call_id": null,
+    "role": "utility",
+    "purpose": "Промпт для иллюстрации AIR (живой контекст)",
+    "route_name": "deepseek/deepseek-v4.1-flash-1214",
+    "transport": "http_api",
+    "model": "deepseek/deepseek-v4.1-flash-1214",
+    "status": "ok",
+    "http_status": 200,
+    "error": null,
+    "elapsed_seconds": 6.859,
+    "prompt_tokens": 2758,
+    "completion_tokens": 1701,
+    "cost_usd": 0.00027629,
+    "created_at": "2026-12-25T20:24:11Z",
+    "request": {
+      "messages": [
+        {
+          "role": "system",
+          "content": "You answer questions or complete text succinctly and without preamble, for a fictional story/game. Do not include extraneous markdown."
+        },
+        {
+          "role": "user",
+          "content": "[Фрагмент опущен в публичной копии]"
+        }
+      ],
+      "temperature": 0.7,
+      "max_tokens": 3000,
+      "model": "connector"
+    },
+    "response": {
+      "id": "gen-1798230243-VaBUp5UwxzQaBIG9Yap0",
+      "object": "chat.completion",
+      "created": 1798230243,
+      "model": "deepseek/deepseek-v4.1-flash-1214",
+      "provider": "Relace",
+      "service_tier": "priority",
+      "choices": [
+        {
+          "index": 0,
+          "logprobs": null,
+          "finish_reason": "stop",
+          "native_finish_reason": "stop",
+          "message": {
+            "role": "assistant",
+            "content": "anime illustration, medium-wide interior shot of a dim chamber at dusk, warm hearthlight. A petite platinum-haired girl with twin braids, white bows, violet eyes, black-red academy uniform, pink lace jabot and crimson half-cape stands by an arched window, fingers on a shutter hook. A teal-haired woman in a cream wool tunic dress and dagger belt stands near a map-covered desk. Through ajar shutters, a tall black-haired man in a loose white shirt and dark red sash crouches on the stone cornice. Red canopy bed, axe rack, night garden beyond.",
+            "refusal": null
+          }
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 2758,
+        "completion_tokens": 1701,
+        "total_tokens": 4459,
+        "cost": 0.00027629,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.00027629,
+          "upstream_inference_prompt_cost": 5.516e-05,
+          "upstream_inference_completions_cost": 0.00022113
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 1699,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": 9262,
+    "call_id": null,
+    "role": "utility",
+    "purpose": "Служебный запрос AIR (генерация игры)",
+    "route_name": "deepseek/deepseek-v4.1-flash-1214",
+    "transport": "http_api",
+    "model": "deepseek/deepseek-v4.1-flash-1214",
+    "status": "ok",
+    "http_status": 200,
+    "error": null,
+    "elapsed_seconds": 2.828,
+    "prompt_tokens": 801,
+    "completion_tokens": 137,
+    "cost_usd": 7.790475e-05,
+    "created_at": "2026-12-25T20:26:42Z",
+    "request": {
+      "messages": [
+        {
+          "role": "system",
+          "content": "You answer questions or complete text succinctly and without preamble, for a fictional story/game. Do not include extraneous markdown. If request includes headers/keys or predefined flag strings such as yes or no, keep these in **English**. Generated content e.g. entity names, descriptions, summaries, and freeform text must be purely **Russian**."
+        },
+        {
+          "role": "user",
+          "content": "[Фрагмент опущен в публичной копии]"
+        }
+      ],
+      "temperature": 0.01,
+      "max_tokens": 3000,
+      "model": "connector"
+    },
+    "response": {
+      "id": "gen-1798230398-nzFkqdynoM6f27a0Id5D",
+      "object": "chat.completion",
+      "created": 1798230398,
+      "model": "deepseek/deepseek-v4.1-flash-1214",
+      "provider": "Hyperbolic",
+      "service_tier": null,
+      "choices": [
+        {
+          "index": 0,
+          "logprobs": null,
+          "finish_reason": "stop",
+          "native_finish_reason": "stop",
+          "message": {
+            "role": "assistant",
+            "content": "Эдельгард",
+            "refusal": null
+          }
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 801,
+        "completion_tokens": 137,
+        "total_tokens": 938,
+        "cost": 7.790475e-05,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 7.790475e-05,
+          "upstream_inference_prompt_cost": 4.625775e-05,
+          "upstream_inference_completions_cost": 3.1647e-05
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 131,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": 9263,
+    "call_id": null,
+    "role": "utility",
+    "purpose": "Служебный запрос AIR (генерация игры)",
+    "route_name": "deepseek/deepseek-v4.1-flash-1214",
+    "transport": "http_api",
+    "model": "deepseek/deepseek-v4.1-flash-1214",
+    "status": "ok",
+    "http_status": 200,
+    "error": null,
+    "elapsed_seconds": 2.063,
+    "prompt_tokens": 858,
+    "completion_tokens": 247,
+    "cost_usd": 4.0836e-05,
+    "created_at": "2026-12-25T20:26:44Z",
+    "request": {
+      "messages": [
+        {
+          "role": "system",
+          "content": "You answer questions or complete text succinctly and without preamble, for a fictional story/game. Do not include extraneous markdown. If request includes headers/keys or predefined flag strings such as yes or no, keep these in **English**. Generated content e.g. entity names, descriptions, summaries, and freeform text must be purely **Russian**."
+        },
+        {
+          "role": "user",
+          "content": "[Фрагмент опущен в публичной копии]"
+        }
+      ],
+      "temperature": 0.01,
+      "max_tokens": 3000,
+      "model": "connector"
+    },
+    "response": {
+      "id": "gen-1798230401-kxsYqNP2FdWw1qNZyxuH",
+      "object": "chat.completion",
+      "created": 1798230401,
+      "model": "deepseek/deepseek-v4.1-flash-1214",
+      "provider": "PrimaLabs",
+      "service_tier": null,
+      "choices": [
+        {
+          "index": 0,
+          "logprobs": null,
+          "finish_reason": "stop",
+          "native_finish_reason": "stop",
+          "message": {
+            "role": "assistant",
+            "content": "Attribute: Cunning\nSkill: Внимательность\nPerk: Скользящая тень",
+            "refusal": null
+          }
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 858,
+        "completion_tokens": 247,
+        "total_tokens": 1105,
+        "cost": 4.0836e-05,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 512,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 4.0836e-05,
+          "upstream_inference_prompt_cost": 1.6136e-05,
+          "upstream_inference_completions_cost": 2.47e-05
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 227,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": 9268,
+    "call_id": null,
+    "role": "utility",
+    "purpose": "Промпт для иллюстрации AIR (живой контекст)",
+    "route_name": "deepseek/deepseek-v4.1-flash-1214",
+    "transport": "http_api",
+    "model": "deepseek/deepseek-v4.1-flash-1214",
+    "status": "ok",
+    "http_status": 200,
+    "error": null,
+    "elapsed_seconds": 3.406,
+    "prompt_tokens": 3210,
+    "completion_tokens": 300,
+    "cost_usd": 9.42e-05,
+    "created_at": "2026-12-25T20:27:35Z",
+    "request": {
+      "messages": [
+        {
+          "role": "system",
+          "content": "You answer questions or complete text succinctly and without preamble, for a fictional story/game. Do not include extraneous markdown."
+        },
+        {
+          "role": "user",
+          "content": "[Фрагмент опущен в публичной копии]"
+        }
+      ],
+      "temperature": 0.7,
+      "max_tokens": 3000,
+      "model": "connector"
+    },
+    "response": {
+      "id": "gen-1798230451-hvixYRAT0lZFd0UsR5vz",
+      "object": "chat.completion",
+      "created": 1798230451,
+      "model": "deepseek/deepseek-v4.1-flash-1214",
+      "provider": "PrimaLabs",
+      "service_tier": null,
+      "choices": [
+        {
+          "index": 0,
+          "logprobs": null,
+          "finish_reason": "stop",
+          "native_finish_reason": "stop",
+          "message": {
+            "role": "assistant",
+            "content": "anime illustration, medium-wide interior shot of a dim private chamber at dusk: a petite platinum-haired girl in a black-and-crimson academy uniform stands by a heavy oak door, hand on the latch, while a calm teal-haired woman in a cream wool tunic dress stands centered in candlelight. Behind them, closed arched shutters, a polished desk with maps, a red-canopied bed, and an axe rack sit in warm hearth glow and deep shadow.",
+            "refusal": null
+          }
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 3210,
+        "completion_tokens": 300,
+        "total_tokens": 3510,
+        "cost": 9.42e-05,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 9.42e-05,
+          "upstream_inference_prompt_cost": 6.42e-05,
+          "upstream_inference_completions_cost": 3e-05
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 203,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": 9270,
+    "call_id": null,
+    "role": "utility",
+    "purpose": "Служебный запрос AIR (генерация игры)",
+    "route_name": "deepseek/deepseek-v4.1-flash-1214",
+    "transport": "http_api",
+    "model": "deepseek/deepseek-v4.1-flash-1214",
+    "status": "ok",
+    "http_status": 200,
+    "error": null,
+    "elapsed_seconds": 1.656,
+    "prompt_tokens": 811,
+    "completion_tokens": 59,
+    "cost_usd": 6.5181e-05,
+    "created_at": "2026-12-25T20:29:20Z",
+    "request": {
+      "messages": [
+        {
+          "role": "system",
+          "content": "You answer questions or complete text succinctly and without preamble, for a fictional story/game. Do not include extraneous markdown. If request includes headers/keys or predefined flag strings such as yes or no, keep these in **English**. Generated content e.g. entity names, descriptions, summaries, and freeform text must be purely **Russian**."
+        },
+        {
+          "role": "user",
+          "content": "[Фрагмент опущен в публичной копии]"
+        }
+      ],
+      "temperature": 0.01,
+      "max_tokens": 3000,
+      "model": "connector"
+    },
+    "response": {
+      "id": "gen-1798230558-IirmBqDa3kAbYu8zlb0J",
+      "object": "chat.completion",
+      "created": 1798230558,
+      "model": "deepseek/deepseek-v4.1-flash-1214",
+      "provider": "Morph",
+      "service_tier": null,
+      "choices": [
+        {
+          "index": 0,
+          "logprobs": null,
+          "finish_reason": "stop",
+          "native_finish_reason": "stop",
+          "message": {
+            "role": "assistant",
+            "content": "Эдельгард",
+            "refusal": null
+          }
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 811,
+        "completion_tokens": 59,
+        "total_tokens": 870,
+        "cost": 6.5181e-05,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 6.5181e-05,
+          "upstream_inference_prompt_cost": 4.5416e-05,
+          "upstream_inference_completions_cost": 1.9765e-05
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 59,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": 9271,
+    "call_id": null,
+    "role": "utility",
+    "purpose": "Служебный запрос AIR (генерация игры)",
+    "route_name": "deepseek/deepseek-v4.1-flash-1214",
+    "transport": "http_api",
+    "model": "deepseek/deepseek-v4.1-flash-1214",
+    "status": "ok",
+    "http_status": 200,
+    "error": null,
+    "elapsed_seconds": 2.172,
+    "prompt_tokens": 868,
+    "completion_tokens": 194,
+    "cost_usd": 0.00013721,
+    "created_at": "2026-12-25T20:29:23Z",
+    "request": {
+      "messages": [
+        {
+          "role": "system",
+          "content": "You answer questions or complete text succinctly and without preamble, for a fictional story/game. Do not include extraneous markdown. If request includes headers/keys or predefined flag strings such as yes or no, keep these in **English**. Generated content e.g. entity names, descriptions, summaries, and freeform text must be purely **Russian**."
+        },
+        {
+          "role": "user",
+          "content": "[Фрагмент опущен в публичной копии]"
+        }
+      ],
+      "temperature": 0.01,
+      "max_tokens": 3000,
+      "model": "connector"
+    },
+    "response": {
+      "id": "gen-1798230560-sjZlhJvSWo9SXL5RJ9S8",
+      "object": "chat.completion",
+      "created": 1798230560,
+      "model": "deepseek/deepseek-v4.1-flash-1214",
+      "provider": "Particle AI",
+      "service_tier": "default",
+      "choices": [
+        {
+          "index": 0,
+          "logprobs": null,
+          "finish_reason": "stop",
+          "native_finish_reason": "stop",
+          "message": {
+            "role": "assistant",
+            "content": "Attribute: Cunning\nSkill: Внимательность\nPerk: Скользящая тень",
+            "refusal": null
+          }
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 868,
+        "completion_tokens": 194,
+        "total_tokens": 1062,
+        "cost": 0.00013721,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.00013721,
+          "upstream_inference_prompt_cost": 4.991e-05,
+          "upstream_inference_completions_cost": 8.73e-05
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 173,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": 9276,
+    "call_id": null,
+    "role": "utility",
+    "purpose": "Промпт для иллюстрации AIR (живой контекст)",
+    "route_name": "deepseek/deepseek-v4.1-flash-1214",
+    "transport": "http_api",
+    "model": "deepseek/deepseek-v4.1-flash-1214",
+    "status": "ok",
+    "http_status": 200,
+    "error": null,
+    "elapsed_seconds": 2.016,
+    "prompt_tokens": 3202,
+    "completion_tokens": 249,
+    "cost_usd": 0.000296165,
+    "created_at": "2026-12-25T20:29:57Z",
+    "request": {
+      "messages": [
+        {
+          "role": "system",
+          "content": "You answer questions or complete text succinctly and without preamble, for a fictional story/game. Do not include extraneous markdown."
+        },
+        {
+          "role": "user",
+          "content": "[Фрагмент опущен в публичной копии]"
+        }
+      ],
+      "temperature": 0.7,
+      "max_tokens": 3000,
+      "model": "connector"
+    },
+    "response": {
+      "id": "gen-1798230594-kXJeOo9OgDG04RPFDsWQ",
+      "object": "chat.completion",
+      "created": 1798230594,
+      "model": "deepseek/deepseek-v4.1-flash-1214",
+      "provider": "Particle AI",
+      "service_tier": "default",
+      "choices": [
+        {
+          "index": 0,
+          "logprobs": null,
+          "finish_reason": "stop",
+          "native_finish_reason": "stop",
+          "message": {
+            "role": "assistant",
+            "content": "anime illustration, medium-wide shot inside a dim aristocratic bedchamber at dusk, a petite platinum-haired girl in a black-and-crimson academy uniform stands by a heavy oak door, arms lowered, watching a tall teal-haired woman in a cream wool tunic dress standing calmly in the center; closed shutters, hearth glow, candle wax, maps and axe rack, warm shadows and muted reds.",
+            "refusal": null
+          }
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 3202,
+        "completion_tokens": 249,
+        "total_tokens": 3451,
+        "cost": 0.000296165,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.000296165,
+          "upstream_inference_prompt_cost": 0.000184115,
+          "upstream_inference_completions_cost": 0.00011205
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 165,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": 9278,
+    "call_id": null,
+    "role": "utility",
+    "purpose": "Служебный запрос AIR (генерация игры)",
+    "route_name": "deepseek/deepseek-v4.1-flash-1214",
+    "transport": "http_api",
+    "model": "deepseek/deepseek-v4.1-flash-1214",
+    "status": "ok",
+    "http_status": 200,
+    "error": null,
+    "elapsed_seconds": 1.719,
+    "prompt_tokens": 1651,
+    "completion_tokens": 114,
+    "cost_usd": 0.00019301,
+    "created_at": "2026-12-25T20:32:30Z",
+    "request": {
+      "messages": [
+        {
+          "role": "system",
+          "content": "You answer questions or complete text succinctly and without preamble, for a fictional story/game. Do not include extraneous markdown. If request includes headers/keys or predefined flag strings such as yes or no, keep these in **English**. Generated content e.g. entity names, descriptions, summaries, and freeform text must be purely **Russian**."
+        },
+        {
+          "role": "user",
+          "content": "[Фрагмент опущен в публичной копии]"
+        }
+      ],
+      "temperature": 0.01,
+      "max_tokens": 3000,
+      "model": "connector"
+    },
+    "response": {
+      "id": "gen-1798230748-AHGiJMpfEpydbuuPpbrK",
+      "object": "chat.completion",
+      "created": 1798230748,
+      "model": "deepseek/deepseek-v4.1-flash-1214",
+      "provider": "Ionstream",
+      "service_tier": null,
+      "choices": [
+        {
+          "index": 0,
+          "logprobs": null,
+          "finish_reason": "stop",
+          "native_finish_reason": "stop",
+          "message": {
+            "role": "assistant",
+            "content": "Other: балка над окном",
+            "refusal": null
+          }
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1651,
+        "completion_tokens": 114,
+        "total_tokens": 1765,
+        "cost": 0.00019301,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.00019301,
+          "upstream_inference_prompt_cost": 0.00018161,
+          "upstream_inference_completions_cost": 1.14e-05
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 105,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": 9279,
+    "call_id": null,
+    "role": "utility",
+    "purpose": "Служебный запрос AIR (генерация игры)",
+    "route_name": "deepseek/deepseek-v4.1-flash-1214",
+    "transport": "http_api",
+    "model": "deepseek/deepseek-v4.1-flash-1214",
+    "status": "ok",
+    "http_status": 200,
+    "error": null,
+    "elapsed_seconds": 2.781,
+    "prompt_tokens": 760,
+    "completion_tokens": 400,
+    "cost_usd": 0.0001644,
+    "created_at": "2026-12-25T20:32:33Z",
+    "request": {
+      "messages": [
+        {
+          "role": "system",
+          "content": "You answer questions or complete text succinctly and without preamble, for a fictional story/game. Do not include extraneous markdown. If request includes headers/keys or predefined flag strings such as yes or no, keep these in **English**. Generated content e.g. entity names, descriptions, summaries, and freeform text must be purely **Russian**."
+        },
+        {
+          "role": "user",
+          "content": "[Фрагмент опущен в публичной копии]"
+        }
+      ],
+      "temperature": 0.01,
+      "max_tokens": 3000,
+      "model": "connector"
+    },
+    "response": {
+      "id": "gen-1798230749-NTVi6B3s1Q8pPJhHfD8l",
+      "object": "chat.completion",
+      "created": 1798230749,
+      "model": "deepseek/deepseek-v4.1-flash-1214",
+      "provider": "Sail Research",
+      "service_tier": "asap",
+      "choices": [
+        {
+          "index": 0,
+          "logprobs": null,
+          "finish_reason": "stop",
+          "native_finish_reason": "stop",
+          "message": {
+            "role": "assistant",
+            "content": "Attribute: Dexterity\nSkill: Внимательность\nPerk: Скользящая тень",
+            "refusal": null
+          }
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 760,
+        "completion_tokens": 400,
+        "total_tokens": 1160,
+        "cost": 0.0001644,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.0001644,
+          "upstream_inference_prompt_cost": 6.84e-05,
+          "upstream_inference_completions_cost": 9.6e-05
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 379,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": 9284,
+    "call_id": null,
+    "role": "utility",
+    "purpose": "Промпт для иллюстрации AIR (живой контекст)",
+    "route_name": "deepseek/deepseek-v4.1-flash-1214",
+    "transport": "http_api",
+    "model": "deepseek/deepseek-v4.1-flash-1214",
+    "status": "ok",
+    "http_status": 200,
+    "error": null,
+    "elapsed_seconds": 2.453,
+    "prompt_tokens": 4569,
+    "completion_tokens": 415,
+    "cost_usd": 0.000654045,
+    "created_at": "2026-12-25T20:33:20Z",
+    "request": {
+      "messages": [
+        {
+          "role": "system",
+          "content": "You answer questions or complete text succinctly and without preamble, for a fictional story/game. Do not include extraneous markdown."
+        },
+        {
+          "role": "user",
+          "content": "[Фрагмент опущен в публичной копии]"
+        }
+      ],
+      "temperature": 0.7,
+      "max_tokens": 3000,
+      "model": "connector"
+    },
+    "response": {
+      "id": "gen-1798230797-5OEkXHGke6ul25y0J3RN",
+      "object": "chat.completion",
+      "created": 1798230797,
+      "model": "deepseek/deepseek-v4.1-flash-1214",
+      "provider": "Inworld",
+      "service_tier": "default",
+      "choices": [
+        {
+          "index": 0,
+          "logprobs": null,
+          "finish_reason": "stop",
+          "native_finish_reason": "stop",
+          "message": {
+            "role": "assistant",
+            "content": "anime illustration, medium shot of a dimly lit noble chamber at dusk, a tall slender woman with dark teal wavy hair in a cream wool tunic dress stands by an arched window, turning to face a petite girl with long platinum hair and violet eyes seated near a heavy oak door, wearing a black and crimson academy uniform without her cloak, holding a small wolf-head cufflink, warm hearth glow and evening lamps casting soft shadows over a polished desk with maps and a red-canopied bed.",
+            "refusal": null
+          }
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 4569,
+        "completion_tokens": 415,
+        "total_tokens": 4984,
+        "cost": 0.000654045,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.000654045,
+          "upstream_inference_prompt_cost": 0.000479745,
+          "upstream_inference_completions_cost": 0.0001743
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 313,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": 9286,
+    "call_id": null,
+    "role": "utility",
+    "purpose": "Служебный запрос AIR (генерация игры)",
+    "route_name": "deepseek/deepseek-v4.1-flash-1214",
+    "transport": "http_api",
+    "model": "deepseek/deepseek-v4.1-flash-1214",
+    "status": "ok",
+    "http_status": 200,
+    "error": null,
+    "elapsed_seconds": 1.687,
+    "prompt_tokens": 1651,
+    "completion_tokens": 33,
+    "cost_usd": 3.632e-05,
+    "created_at": "2026-12-25T20:37:07Z",
+    "request": {
+      "messages": [
+        {
+          "role": "system",
+          "content": "You answer questions or complete text succinctly and without preamble, for a fictional story/game. Do not include extraneous markdown. If request includes headers/keys or predefined flag strings such as yes or no, keep these in **English**. Generated content e.g. entity names, descriptions, summaries, and freeform text must be purely **Russian**."
+        },
+        {
+          "role": "user",
+          "content": "[Фрагмент опущен в публичной копии]"
+        }
+      ],
+      "temperature": 0.01,
+      "max_tokens": 3000,
+      "model": "connector"
+    },
+    "response": {
+      "id": "gen-1798231025-mrKoNZr8l6g7WQWxG9OL",
+      "object": "chat.completion",
+      "created": 1798231025,
+      "model": "deepseek/deepseek-v4.1-flash-1214",
+      "provider": "PrimaLabs",
+      "service_tier": null,
+      "choices": [
+        {
+          "index": 0,
+          "logprobs": null,
+          "finish_reason": "stop",
+          "native_finish_reason": "stop",
+          "message": {
+            "role": "assistant",
+            "content": "Байлет",
+            "refusal": null
+          }
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1651,
+        "completion_tokens": 33,
+        "total_tokens": 1684,
+        "cost": 3.632e-05,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 3.632e-05,
+          "upstream_inference_prompt_cost": 3.302e-05,
+          "upstream_inference_completions_cost": 3.3e-06
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 30,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": 9287,
+    "call_id": null,
+    "role": "utility",
+    "purpose": "Служебный запрос AIR (генерация игры)",
+    "route_name": "deepseek/deepseek-v4.1-flash-1214",
+    "transport": "http_api",
+    "model": "deepseek/deepseek-v4.1-flash-1214",
+    "status": "ok",
+    "http_status": 200,
+    "error": null,
+    "elapsed_seconds": 1.609,
+    "prompt_tokens": 883,
+    "completion_tokens": 132,
+    "cost_usd": 6.53772e-05,
+    "created_at": "2026-12-25T20:37:08Z",
+    "request": {
+      "messages": [
+        {
+          "role": "system",
+          "content": "You answer questions or complete text succinctly and without preamble, for a fictional story/game. Do not include extraneous markdown. If request includes headers/keys or predefined flag strings such as yes or no, keep these in **English**. Generated content e.g. entity names, descriptions, summaries, and freeform text must be purely **Russian**."
+        },
+        {
+          "role": "user",
+          "content": "[Фрагмент опущен в публичной копии]"
+        }
+      ],
+      "temperature": 0.01,
+      "max_tokens": 3000,
+      "model": "connector"
+    },
+    "response": {
+      "id": "gen-1798231026-m0vbENNzTfSncnUMISYT",
+      "object": "chat.completion",
+      "created": 1798231026,
+      "model": "deepseek/deepseek-v4.1-flash-1214",
+      "provider": "Sail Research",
+      "service_tier": "asap",
+      "choices": [
+        {
+          "index": 0,
+          "logprobs": null,
+          "finish_reason": "stop",
+          "native_finish_reason": "stop",
+          "message": {
+            "role": "assistant",
+            "content": "Attribute: Charisma\nSkill: Дипломатия\nPerk: None",
+            "refusal": null
+          }
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 883,
+        "completion_tokens": 132,
+        "total_tokens": 1015,
+        "cost": 6.53772e-05,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 512,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 6.53772e-05,
+          "upstream_inference_prompt_cost": 3.36972e-05,
+          "upstream_inference_completions_cost": 3.168e-05
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 115,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": 9292,
+    "call_id": null,
+    "role": "utility",
+    "purpose": "Промпт для иллюстрации AIR (живой контекст)",
+    "route_name": "deepseek/deepseek-v4.1-flash-1214",
+    "transport": "http_api",
+    "model": "deepseek/deepseek-v4.1-flash-1214",
+    "status": "ok",
+    "http_status": 200,
+    "error": null,
+    "elapsed_seconds": 4.219,
+    "prompt_tokens": 2920,
+    "completion_tokens": 808,
+    "cost_usd": 0.00050754,
+    "created_at": "2026-12-25T20:38:23Z",
+    "request": {
+      "messages": [
+        {
+          "role": "system",
+          "content": "You answer questions or complete text succinctly and without preamble, for a fictional story/game. Do not include extraneous markdown."
+        },
+        {
+          "role": "user",
+          "content": "[Фрагмент опущен в публичной копии]"
+        }
+      ],
+      "temperature": 0.7,
+      "max_tokens": 3000,
+      "model": "connector"
+    },
+    "response": {
+      "id": "gen-1798231098-JlfeURZ4tXm4xgVZlv2j",
+      "object": "chat.completion",
+      "created": 1798231098,
+      "model": "deepseek/deepseek-v4.1-flash-1214",
+      "provider": "Nex AGI",
+      "service_tier": null,
+      "choices": [
+        {
+          "index": 0,
+          "logprobs": null,
+          "finish_reason": "stop",
+          "native_finish_reason": "stop",
+          "message": {
+            "role": "assistant",
+            "content": "anime illustration, medium-wide interior shot of a spacious corner chamber at dusk, warm hearth embers and cool evening light. A petite platinum-haired girl in a black-and-red academy jacket with pink lace jabot stands at the open window, hand on the frame, facing a tall black-haired man in a loose white shirt and dark red sash outside. Behind them, a teal-haired woman in a cream wool tunic stands by the locked oak door. Polished desk with maps, red-canopied bed, axe rack, deep shadows.",
+            "refusal": null
+          }
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 2920,
+        "completion_tokens": 808,
+        "total_tokens": 3728,
+        "cost": 0.00050754,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.00050754,
+          "upstream_inference_prompt_cost": 0.0002409,
+          "upstream_inference_completions_cost": 0.00026664
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 699,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": 9294,
+    "call_id": null,
+    "role": "utility",
+    "purpose": "Служебный запрос AIR (генерация игры)",
+    "route_name": "deepseek/deepseek-v4.1-flash-1214",
+    "transport": "http_api",
+    "model": "deepseek/deepseek-v4.1-flash-1214",
+    "status": "ok",
+    "http_status": 200,
+    "error": null,
+    "elapsed_seconds": 1.625,
+    "prompt_tokens": 1651,
+    "completion_tokens": 97,
+    "cost_usd": 0.000152925,
+    "created_at": "2026-12-25T20:39:29Z",
+    "request": {
+      "messages": [
+        {
+          "role": "system",
+          "content": "You answer questions or complete text succinctly and without preamble, for a fictional story/game. Do not include extraneous markdown. If request includes headers/keys or predefined flag strings such as yes or no, keep these in **English**. Generated content e.g. entity names, descriptions, summaries, and freeform text must be purely **Russian**."
+        },
+        {
+          "role": "user",
+          "content": "[Фрагмент опущен в публичной копии]"
+        }
+      ],
+      "temperature": 0.01,
+      "max_tokens": 3000,
+      "model": "connector"
+    },
+    "response": {
+      "id": "gen-1798231167-tQlEVCLNXn0AXrEX7sRK",
+      "object": "chat.completion",
+      "created": 1798231167,
+      "model": "deepseek/deepseek-v4.1-flash-1214",
+      "provider": "SiliconFlow",
+      "service_tier": null,
+      "choices": [
+        {
+          "index": 0,
+          "logprobs": null,
+          "finish_reason": "stop",
+          "native_finish_reason": "stop",
+          "message": {
+            "role": "assistant",
+            "content": "Эдельгард",
+            "refusal": null
+          }
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1651,
+        "completion_tokens": 97,
+        "total_tokens": 1748,
+        "cost": 0.000152925,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.000152925,
+          "upstream_inference_prompt_cost": 0.000123825,
+          "upstream_inference_completions_cost": 2.91e-05
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 93,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": 9295,
+    "call_id": null,
+    "role": "utility",
+    "purpose": "Служебный запрос AIR (генерация игры)",
+    "route_name": "deepseek/deepseek-v4.1-flash-1214",
+    "transport": "http_api",
+    "model": "deepseek/deepseek-v4.1-flash-1214",
+    "status": "ok",
+    "http_status": 200,
+    "error": null,
+    "elapsed_seconds": 1.875,
+    "prompt_tokens": 883,
+    "completion_tokens": 187,
+    "cost_usd": 9.6152e-05,
+    "created_at": "2026-12-25T20:39:31Z",
+    "request": {
+      "messages": [
+        {
+          "role": "system",
+          "content": "You answer questions or complete text succinctly and without preamble, for a fictional story/game. Do not include extraneous markdown. If request includes headers/keys or predefined flag strings such as yes or no, keep these in **English**. Generated content e.g. entity names, descriptions, summaries, and freeform text must be purely **Russian**."
+        },
+        {
+          "role": "user",
+          "content": "[Фрагмент опущен в публичной копии]"
+        }
+      ],
+      "temperature": 0.01,
+      "max_tokens": 3000,
+      "model": "connector"
+    },
+    "response": {
+      "id": "gen-1798231168-W8Jvs2Eg9KScO7f9SOr3",
+      "object": "chat.completion",
+      "created": 1798231168,
+      "model": "deepseek/deepseek-v4.1-flash-1214",
+      "provider": "InferenceNet",
+      "service_tier": null,
+      "choices": [
+        {
+          "index": 0,
+          "logprobs": null,
+          "finish_reason": "stop",
+          "native_finish_reason": "stop",
+          "message": {
+            "role": "assistant",
+            "content": "Attribute: Charisma\nSkill: Дипломатия\nPerk: None",
+            "refusal": null
+          }
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 883,
+        "completion_tokens": 187,
+        "total_tokens": 1070,
+        "cost": 9.6152e-05,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 512,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 9.6152e-05,
+          "upstream_inference_prompt_cost": 5.5012e-05,
+          "upstream_inference_completions_cost": 4.114e-05
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 169,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": 9301,
+    "call_id": null,
+    "role": "utility",
+    "purpose": "Промпт для иллюстрации AIR (живой контекст)",
+    "route_name": "deepseek/deepseek-v4.1-flash-1214",
+    "transport": "http_api",
+    "model": "deepseek/deepseek-v4.1-flash-1214",
+    "status": "ok",
+    "http_status": 200,
+    "error": null,
+    "elapsed_seconds": 13.156,
+    "prompt_tokens": 3164,
+    "completion_tokens": 2530,
+    "cost_usd": 0.00039218,
+    "created_at": "2026-12-25T20:40:36Z",
+    "request": {
+      "messages": [
+        {
+          "role": "system",
+          "content": "You answer questions or complete text succinctly and without preamble, for a fictional story/game. Do not include extraneous markdown."
+        },
+        {
+          "role": "user",
+          "content": "[Фрагмент опущен в публичной копии]"
+        }
+      ],
+      "temperature": 0.7,
+      "max_tokens": 3000,
+      "model": "connector"
+    },
+    "response": {
+      "id": "gen-1798231222-gSQ5P7ZD8BUIezOSdiBr",
+      "object": "chat.completion",
+      "created": 1798231222,
+      "model": "deepseek/deepseek-v4.1-flash-1214",
+      "provider": "Relace",
+      "service_tier": "priority",
+      "choices": [
+        {
+          "index": 0,
+          "logprobs": null,
+          "finish_reason": "stop",
+          "native_finish_reason": "stop",
+          "message": {
+            "role": "assistant",
+            "content": "anime illustration, medium-wide shot in a corner room at dusk: a petite platinum-haired girl with violet eyes and twin braids, in a black gold-trimmed academy jacket over a crimson corset vest and white jabot, stands at an open inner door; a teal-haired woman in a cream wool tunic dress with a dagger waits by the wall; a tall black-haired man in a loose white shirt and dark red sash pauses at the threshold. Dark oak desk, red-canopied bed, axe rack, arched window on night gardens, warm hearth glow.",
+            "refusal": null
+          }
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 3164,
+        "completion_tokens": 2530,
+        "total_tokens": 5694,
+        "cost": 0.00039218,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.00039218,
+          "upstream_inference_prompt_cost": 6.328e-05,
+          "upstream_inference_completions_cost": 0.0003289
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 2462,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": 9302,
+    "call_id": null,
+    "role": "utility",
+    "purpose": "Служебный запрос AIR (генерация игры)",
+    "route_name": "deepseek/deepseek-v4.1-flash-1214",
+    "transport": "http_api",
+    "model": "deepseek/deepseek-v4.1-flash-1214",
+    "status": "ok",
+    "http_status": 200,
+    "error": null,
+    "elapsed_seconds": 1.688,
+    "prompt_tokens": 1505,
+    "completion_tokens": 201,
+    "cost_usd": 5.623e-05,
+    "created_at": "2026-12-25T20:44:34Z",
+    "request": {
+      "messages": [
+        {
+          "role": "system",
+          "content": "You answer questions or complete text succinctly and without preamble, for a fictional story/game. Do not include extraneous markdown. If request includes headers/keys or predefined flag strings such as yes or no, keep these in **English**. Generated content e.g. entity names, descriptions, summaries, and freeform text must be purely **Russian**."
+        },
+        {
+          "role": "user",
+          "content": "[Фрагмент опущен в публичной копии]"
+        }
+      ],
+      "temperature": 0.01,
+      "max_tokens": 3000,
+      "model": "connector"
+    },
+    "response": {
+      "id": "gen-1798231471-hursnBIpAvGLV0GAOVzT",
+      "object": "chat.completion",
+      "created": 1798231471,
+      "model": "deepseek/deepseek-v4.1-flash-1214",
+      "provider": "Relace",
+      "service_tier": "priority",
+      "choices": [
+        {
+          "index": 0,
+          "logprobs": null,
+          "finish_reason": "stop",
+          "native_finish_reason": "stop",
+          "message": {
+            "role": "assistant",
+            "content": "Эдельгард",
+            "refusal": null
+          }
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1505,
+        "completion_tokens": 201,
+        "total_tokens": 1706,
+        "cost": 5.623e-05,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 5.623e-05,
+          "upstream_inference_prompt_cost": 3.01e-05,
+          "upstream_inference_completions_cost": 2.613e-05
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 201,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": 9303,
+    "call_id": null,
+    "role": "utility",
+    "purpose": "Служебный запрос AIR (генерация игры)",
+    "route_name": "deepseek/deepseek-v4.1-flash-1214",
+    "transport": "http_api",
+    "model": "deepseek/deepseek-v4.1-flash-1214",
+    "status": "ok",
+    "http_status": 200,
+    "error": null,
+    "elapsed_seconds": 13.313,
+    "prompt_tokens": 897,
+    "completion_tokens": 2499,
+    "cost_usd": 0.001066875,
+    "created_at": "2026-12-25T20:44:47Z",
+    "request": {
+      "messages": [
+        {
+          "role": "system",
+          "content": "You answer questions or complete text succinctly and without preamble, for a fictional story/game. Do not include extraneous markdown. If request includes headers/keys or predefined flag strings such as yes or no, keep these in **English**. Generated content e.g. entity names, descriptions, summaries, and freeform text must be purely **Russian**."
+        },
+        {
+          "role": "user",
+          "content": "[Фрагмент опущен в публичной копии]"
+        }
+      ],
+      "temperature": 0.01,
+      "max_tokens": 3000,
+      "model": "connector"
+    },
+    "response": {
+      "id": "gen-1798231473-SgSz7mXi5f3FjZeLT7XF",
+      "object": "chat.completion",
+      "created": 1798231473,
+      "model": "deepseek/deepseek-v4.1-flash-1214",
+      "provider": "Krea",
+      "service_tier": null,
+      "choices": [
+        {
+          "index": 0,
+          "logprobs": null,
+          "finish_reason": "stop",
+          "native_finish_reason": "stop",
+          "message": {
+            "role": "assistant",
+            "content": "Attribute: Charisma\nSkill: Дипломатия\nPerk: Скользящая тень",
+            "refusal": null
+          }
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 897,
+        "completion_tokens": 2499,
+        "total_tokens": 3396,
+        "cost": 0.001066875,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.001066875,
+          "upstream_inference_prompt_cost": 6.7275e-05,
+          "upstream_inference_completions_cost": 0.0009996
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 2499,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": 9308,
+    "call_id": null,
+    "role": "utility",
+    "purpose": "Промпт для иллюстрации AIR (живой контекст)",
+    "route_name": "deepseek/deepseek-v4.1-flash-1214",
+    "transport": "http_api",
+    "model": "deepseek/deepseek-v4.1-flash-1214",
+    "status": "ok",
+    "http_status": 200,
+    "error": null,
+    "elapsed_seconds": 2.5,
+    "prompt_tokens": 3498,
+    "completion_tokens": 596,
+    "cost_usd": 0.0008823,
+    "created_at": "2026-12-25T20:46:01Z",
+    "request": {
+      "messages": [
+        {
+          "role": "system",
+          "content": "You answer questions or complete text succinctly and without preamble, for a fictional story/game. Do not include extraneous markdown."
+        },
+        {
+          "role": "user",
+          "content": "[Фрагмент опущен в публичной копии]"
+        }
+      ],
+      "temperature": 0.7,
+      "max_tokens": 3000,
+      "model": "connector"
+    },
+    "response": {
+      "id": "gen-1798231558-1qoydmCEeV3ziJkM5fvJ",
+      "object": "chat.completion",
+      "created": 1798231558,
+      "model": "deepseek/deepseek-v4.1-flash-1214",
+      "provider": "CoreWeave",
+      "service_tier": null,
+      "choices": [
+        {
+          "index": 0,
+          "logprobs": null,
+          "finish_reason": "stop",
+          "native_finish_reason": "stop",
+          "message": {
+            "role": "assistant",
+            "content": "anime illustration, medium-wide interior shot of a dimly lit noblewoman's chamber at dusk: a tall black-haired man in a loose white shirt and dark red sash reclines in an armchair, while a petite platinum-haired girl in a black-and-red officer uniform with twin braids stands before him, and a teal-haired woman in a cream wool tunic leans by the wall. Warm hearth glow, oak desk with maps, red-canopied bed, axe rack, deep shadows.",
+            "refusal": null
+          }
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 3498,
+        "completion_tokens": 596,
+        "total_tokens": 4094,
+        "cost": 0.0008823,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.0008823,
+          "upstream_inference_prompt_cost": 0.0005247,
+          "upstream_inference_completions_cost": 0.0003576
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 496,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": 9310,
+    "call_id": null,
+    "role": "utility",
+    "purpose": "Служебный запрос AIR (генерация игры)",
+    "route_name": "deepseek/deepseek-v4.1-flash-1214",
+    "transport": "http_api",
+    "model": "deepseek/deepseek-v4.1-flash-1214",
+    "status": "ok",
+    "http_status": 200,
+    "error": null,
+    "elapsed_seconds": 1.312,
+    "prompt_tokens": 2065,
+    "completion_tokens": 76,
+    "cost_usd": 0.000148511,
+    "created_at": "2026-12-25T20:52:44Z",
+    "request": {
+      "messages": [
+        {
+          "role": "system",
+          "content": "You answer questions or complete text succinctly and without preamble, for a fictional story/game. Do not include extraneous markdown. If request includes headers/keys or predefined flag strings such as yes or no, keep these in **English**. Generated content e.g. entity names, descriptions, summaries, and freeform text must be purely **Russian**."
+        },
+        {
+          "role": "user",
+          "content": "[Фрагмент опущен в публичной копии]"
+        }
+      ],
+      "temperature": 0.01,
+      "max_tokens": 3000,
+      "model": "connector"
+    },
+    "response": {
+      "id": "gen-1798231962-xnfc7OBIVhg7ZYpC1uH5",
+      "object": "chat.completion",
+      "created": 1798231962,
+      "model": "deepseek/deepseek-v4.1-flash-1214",
+      "provider": "Morph",
+      "service_tier": null,
+      "choices": [
+        {
+          "index": 0,
+          "logprobs": null,
+          "finish_reason": "stop",
+          "native_finish_reason": "stop",
+          "message": {
+            "role": "assistant",
+            "content": "Эдельгард",
+            "refusal": null
+          }
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 2065,
+        "completion_tokens": 76,
+        "total_tokens": 2141,
+        "cost": 0.000148511,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.000148511,
+          "upstream_inference_prompt_cost": 0.000121835,
+          "upstream_inference_completions_cost": 2.6676e-05
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 76,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": 9311,
+    "call_id": null,
+    "role": "utility",
+    "purpose": "Служебный запрос AIR (генерация игры)",
+    "route_name": "deepseek/deepseek-v4.1-flash-1214",
+    "transport": "http_api",
+    "model": "deepseek/deepseek-v4.1-flash-1214",
+    "status": "ok",
+    "http_status": 200,
+    "error": null,
+    "elapsed_seconds": 1.797,
+    "prompt_tokens": 1101,
+    "completion_tokens": 174,
+    "cost_usd": 9.50772e-05,
+    "created_at": "2026-12-25T20:52:46Z",
+    "request": {
+      "messages": [
+        {
+          "role": "system",
+          "content": "You answer questions or complete text succinctly and without preamble, for a fictional story/game. Do not include extraneous markdown. If request includes headers/keys or predefined flag strings such as yes or no, keep these in **English**. Generated content e.g. entity names, descriptions, summaries, and freeform text must be purely **Russian**."
+        },
+        {
+          "role": "user",
+          "content": "[Фрагмент опущен в публичной копии]"
+        }
+      ],
+      "temperature": 0.01,
+      "max_tokens": 3000,
+      "model": "connector"
+    },
+    "response": {
+      "id": "gen-1798231963-30LDx2UhlFs120iyNm7F",
+      "object": "chat.completion",
+      "created": 1798231963,
+      "model": "deepseek/deepseek-v4.1-flash-1214",
+      "provider": "Sail Research",
+      "service_tier": "asap",
+      "choices": [
+        {
+          "index": 0,
+          "logprobs": null,
+          "finish_reason": "stop",
+          "native_finish_reason": "stop",
+          "message": {
+            "role": "assistant",
+            "content": "Attribute: Charisma\nSkill: Дипломатия\nPerk: None",
+            "refusal": null
+          }
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1101,
+        "completion_tokens": 174,
+        "total_tokens": 1275,
+        "cost": 9.50772e-05,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 512,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 9.50772e-05,
+          "upstream_inference_prompt_cost": 5.33172e-05,
+          "upstream_inference_completions_cost": 4.176e-05
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 157,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": 9316,
+    "call_id": null,
+    "role": "utility",
+    "purpose": "Промпт для иллюстрации AIR (живой контекст)",
+    "route_name": "deepseek/deepseek-v4.1-flash-1214",
+    "transport": "http_api",
+    "model": "deepseek/deepseek-v4.1-flash-1214",
+    "status": "ok",
+    "http_status": 200,
+    "error": null,
+    "elapsed_seconds": 5.64,
+    "prompt_tokens": 3259,
+    "completion_tokens": 1196,
+    "cost_usd": 0.0007152726,
+    "created_at": "2026-12-25T20:53:37Z",
+    "request": {
+      "messages": [
+        {
+          "role": "system",
+          "content": "You answer questions or complete text succinctly and without preamble, for a fictional story/game. Do not include extraneous markdown."
+        },
+        {
+          "role": "user",
+          "content": "[Фрагмент опущен в публичной копии]"
+        }
+      ],
+      "temperature": 0.7,
+      "max_tokens": 3000,
+      "model": "connector"
+    },
+    "response": {
+      "id": "gen-1798232011-nnHBFoD0XrbnyCFNo0WZ",
+      "object": "chat.completion",
+      "created": 1798232011,
+      "model": "deepseek/deepseek-v4.1-flash-1214",
+      "provider": "Inworld",
+      "service_tier": "default",
+      "choices": [
+        {
+          "index": 0,
+          "logprobs": null,
+          "finish_reason": "stop",
+          "native_finish_reason": "stop",
+          "message": {
+            "role": "assistant",
+            "content": "anime illustration, medium-wide interior shot of a spacious corner chamber at dusk: a petite platinum-haired girl with twin braids and white bows sits in a chair, hands clasped on the armrest, wearing a black gold-embroidered jacket over a crimson corset vest and white jabot, her cloak folded on the chair back; a calm teal-haired young woman in a cream wool tunic dress stands by the wall. Warm hearth light, arched window with night garden, oak desk maps, red-canopy bed, axe rack, muted amber and crimson tones.",
+            "refusal": null
+          }
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 3259,
+        "completion_tokens": 1196,
+        "total_tokens": 4455,
+        "cost": 0.0007152726,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 1256,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.0007152726,
+          "upstream_inference_prompt_cost": 0.0002129526,
+          "upstream_inference_completions_cost": 0.00050232
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 1084,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": 9318,
+    "call_id": null,
+    "role": "utility",
+    "purpose": "Служебный запрос AIR (генерация игры)",
+    "route_name": "deepseek/deepseek-v4.1-flash-1214",
+    "transport": "http_api",
+    "model": "deepseek/deepseek-v4.1-flash-1214",
+    "status": "ok",
+    "http_status": 200,
+    "error": null,
+    "elapsed_seconds": 1.234,
+    "prompt_tokens": 2049,
+    "completion_tokens": 162,
+    "cost_usd": 0.00032364,
+    "created_at": "2026-12-25T21:01:02Z",
+    "request": {
+      "messages": [
+        {
+          "role": "system",
+          "content": "You answer questions or complete text succinctly and without preamble, for a fictional story/game. Do not include extraneous markdown. If request includes headers/keys or predefined flag strings such as yes or no, keep these in **English**. Generated content e.g. entity names, descriptions, summaries, and freeform text must be purely **Russian**."
+        },
+        {
+          "role": "user",
+          "content": "[Фрагмент опущен в публичной копии]"
+        }
+      ],
+      "temperature": 0.01,
+      "max_tokens": 3000,
+      "model": "connector"
+    },
+    "response": {
+      "id": "gen-1798232460-rFe68pqPXXUJzDjQjkZE",
+      "object": "chat.completion",
+      "created": 1798232460,
+      "model": "deepseek/deepseek-v4.1-flash-1214",
+      "provider": "PrimeIntellect",
+      "service_tier": null,
+      "choices": [
+        {
+          "index": 0,
+          "logprobs": null,
+          "finish_reason": "stop",
+          "native_finish_reason": "stop",
+          "message": {
+            "role": "assistant",
+            "content": "Эдельгард",
+            "refusal": null
+          }
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 2049,
+        "completion_tokens": 162,
+        "total_tokens": 2211,
+        "cost": 0.00032364,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.00032364,
+          "upstream_inference_prompt_cost": 0.00024588,
+          "upstream_inference_completions_cost": 7.776e-05
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 156,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": 9319,
+    "call_id": null,
+    "role": "utility",
+    "purpose": "Служебный запрос AIR (генерация игры)",
+    "route_name": "deepseek/deepseek-v4.1-flash-1214",
+    "transport": "http_api",
+    "model": "deepseek/deepseek-v4.1-flash-1214",
+    "status": "ok",
+    "http_status": 200,
+    "error": null,
+    "elapsed_seconds": 3.5,
+    "prompt_tokens": 1138,
+    "completion_tokens": 556,
+    "cost_usd": 0.000213032,
+    "created_at": "2026-12-25T21:01:06Z",
+    "request": {
+      "messages": [
+        {
+          "role": "system",
+          "content": "You answer questions or complete text succinctly and without preamble, for a fictional story/game. Do not include extraneous markdown. If request includes headers/keys or predefined flag strings such as yes or no, keep these in **English**. Generated content e.g. entity names, descriptions, summaries, and freeform text must be purely **Russian**."
+        },
+        {
+          "role": "user",
+          "content": "[Фрагмент опущен в публичной копии]"
+        }
+      ],
+      "temperature": 0.01,
+      "max_tokens": 3000,
+      "model": "connector"
+    },
+    "response": {
+      "id": "gen-1798232461-HphkW7uZGfBAKVduHlnH",
+      "object": "chat.completion",
+      "created": 1798232461,
+      "model": "deepseek/deepseek-v4.1-flash-1214",
+      "provider": "InferenceNet",
+      "service_tier": null,
+      "choices": [
+        {
+          "index": 0,
+          "logprobs": null,
+          "finish_reason": "stop",
+          "native_finish_reason": "stop",
+          "message": {
+            "role": "assistant",
+            "content": "Attribute: Intelligence\nSkill: Внимательность\nPerk: None",
+            "refusal": null
+          }
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1138,
+        "completion_tokens": 556,
+        "total_tokens": 1694,
+        "cost": 0.000213032,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 512,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.000213032,
+          "upstream_inference_prompt_cost": 9.0712e-05,
+          "upstream_inference_completions_cost": 0.00012232
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 540,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": 9324,
+    "call_id": null,
+    "role": "utility",
+    "purpose": "Промпт для иллюстрации AIR (живой контекст)",
+    "route_name": "deepseek/deepseek-v4.1-flash-1214",
+    "transport": "http_api",
+    "model": "deepseek/deepseek-v4.1-flash-1214",
+    "status": "ok",
+    "http_status": 200,
+    "error": null,
+    "elapsed_seconds": 3.437,
+    "prompt_tokens": 4065,
+    "completion_tokens": 863,
+    "cost_usd": 0.000789285,
+    "created_at": "2026-12-25T21:01:46Z",
+    "request": {
+      "messages": [
+        {
+          "role": "system",
+          "content": "You answer questions or complete text succinctly and without preamble, for a fictional story/game. Do not include extraneous markdown."
+        },
+        {
+          "role": "user",
+          "content": "[Фрагмент опущен в публичной копии]"
+        }
+      ],
+      "temperature": 0.7,
+      "max_tokens": 3000,
+      "model": "connector"
+    },
+    "response": {
+      "id": "gen-1798232502-p5r0oCcHdbUshBt7WfjF",
+      "object": "chat.completion",
+      "created": 1798232502,
+      "model": "deepseek/deepseek-v4.1-flash-1214",
+      "provider": "Perplexity",
+      "service_tier": "auto",
+      "choices": [
+        {
+          "index": 0,
+          "logprobs": null,
+          "finish_reason": "stop",
+          "native_finish_reason": "stop",
+          "message": {
+            "role": "assistant",
+            "content": "anime illustration, medium-wide interior of a dim aristocratic chamber at dusk: a petite platinum-haired girl in a black cropped jacket, red collar, pink lace jabot and gold aiguillette stands at a polished dark oak desk with maps, holding a quill and turning over her shoulder; a calm teal-haired woman in a cream wool tunic dress leans by the wall; a tall black-haired man in an open white billowy shirt and dark red sash stands nearby. Warm hearth glow, arched window onto night gardens, red-canopy bed, axe rack.",
+            "refusal": null
+          }
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 4065,
+        "completion_tokens": 863,
+        "total_tokens": 4928,
+        "cost": 0.000789285,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.000789285,
+          "upstream_inference_prompt_cost": 0.000426825,
+          "upstream_inference_completions_cost": 0.00036246
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 751,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": 9326,
+    "call_id": null,
+    "role": "utility",
+    "purpose": "Служебный запрос AIR (генерация игры)",
+    "route_name": "deepseek/deepseek-v4.1-flash-1214",
+    "transport": "http_api",
+    "model": "deepseek/deepseek-v4.1-flash-1214",
+    "status": "ok",
+    "http_status": 200,
+    "error": null,
+    "elapsed_seconds": 0.906,
+    "prompt_tokens": 1806,
+    "completion_tokens": 37,
+    "cost_usd": 4.093e-05,
+    "created_at": "2026-12-25T21:04:54Z",
+    "request": {
+      "messages": [
+        {
+          "role": "system",
+          "content": "You answer questions or complete text succinctly and without preamble, for a fictional story/game. Do not include extraneous markdown. If request includes headers/keys or predefined flag strings such as yes or no, keep these in **English**. Generated content e.g. entity names, descriptions, summaries, and freeform text must be purely **Russian**."
+        },
+        {
+          "role": "user",
+          "content": "[Фрагмент опущен в публичной копии]"
+        }
+      ],
+      "temperature": 0.01,
+      "max_tokens": 3000,
+      "model": "connector"
+    },
+    "response": {
+      "id": "gen-1798232692-4dQnO1vbLhXD5wUIKcQD",
+      "object": "chat.completion",
+      "created": 1798232692,
+      "model": "deepseek/deepseek-v4.1-flash-1214",
+      "provider": "Relace",
+      "service_tier": "priority",
+      "choices": [
+        {
+          "index": 0,
+          "logprobs": null,
+          "finish_reason": "stop",
+          "native_finish_reason": "stop",
+          "message": {
+            "role": "assistant",
+            "content": "Эдельгард",
+            "refusal": null
+          }
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1806,
+        "completion_tokens": 37,
+        "total_tokens": 1843,
+        "cost": 4.093e-05,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 4.093e-05,
+          "upstream_inference_prompt_cost": 3.612e-05,
+          "upstream_inference_completions_cost": 4.81e-06
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 37,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": 9327,
+    "call_id": null,
+    "role": "utility",
+    "purpose": "Служебный запрос AIR (генерация игры)",
+    "route_name": "deepseek/deepseek-v4.1-flash-1214",
+    "transport": "http_api",
+    "model": "deepseek/deepseek-v4.1-flash-1214",
+    "status": "ok",
+    "http_status": 200,
+    "error": null,
+    "elapsed_seconds": 2.844,
+    "prompt_tokens": 798,
+    "completion_tokens": 261,
+    "cost_usd": 0.00011388,
+    "created_at": "2026-12-25T21:04:57Z",
+    "request": {
+      "messages": [
+        {
+          "role": "system",
+          "content": "You answer questions or complete text succinctly and without preamble, for a fictional story/game. Do not include extraneous markdown. If request includes headers/keys or predefined flag strings such as yes or no, keep these in **English**. Generated content e.g. entity names, descriptions, summaries, and freeform text must be purely **Russian**."
+        },
+        {
+          "role": "user",
+          "content": "[Фрагмент опущен в публичной копии]"
+        }
+      ],
+      "temperature": 0.01,
+      "max_tokens": 3000,
+      "model": "connector"
+    },
+    "response": {
+      "id": "gen-1798232693-IbpuPGX4q6o16sfbBGoL",
+      "object": "chat.completion",
+      "created": 1798232693,
+      "model": "deepseek/deepseek-v4.1-flash-1214",
+      "provider": "Ionstream",
+      "service_tier": null,
+      "choices": [
+        {
+          "index": 0,
+          "logprobs": null,
+          "finish_reason": "stop",
+          "native_finish_reason": "stop",
+          "message": {
+            "role": "assistant",
+            "content": "Attribute: Cunning\nSkill: Внимательность\nPerk: Скользящая тень",
+            "refusal": null
+          }
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 798,
+        "completion_tokens": 261,
+        "total_tokens": 1059,
+        "cost": 0.00011388,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.00011388,
+          "upstream_inference_prompt_cost": 8.778e-05,
+          "upstream_inference_completions_cost": 2.61e-05
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 239,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": 9332,
+    "call_id": null,
+    "role": "utility",
+    "purpose": "Промпт для иллюстрации AIR (живой контекст)",
+    "route_name": "deepseek/deepseek-v4.1-flash-1214",
+    "transport": "http_api",
+    "model": "deepseek/deepseek-v4.1-flash-1214",
+    "status": "ok",
+    "http_status": 200,
+    "error": null,
+    "elapsed_seconds": 4.782,
+    "prompt_tokens": 3147,
+    "completion_tokens": 1646,
+    "cost_usd": 0.00116772,
+    "created_at": "2026-12-25T21:06:04Z",
+    "request": {
+      "messages": [
+        {
+          "role": "system",
+          "content": "You answer questions or complete text succinctly and without preamble, for a fictional story/game. Do not include extraneous markdown."
+        },
+        {
+          "role": "user",
+          "content": "[Фрагмент опущен в публичной копии]"
+        }
+      ],
+      "temperature": 0.7,
+      "max_tokens": 3000,
+      "model": "connector"
+    },
+    "response": {
+      "id": "gen-1798232758-rXNK11Zh3XK5MTD1Auhd",
+      "object": "chat.completion",
+      "created": 1798232758,
+      "model": "deepseek/deepseek-v4.1-flash-1214",
+      "provider": "PrimeIntellect",
+      "service_tier": null,
+      "choices": [
+        {
+          "index": 0,
+          "logprobs": null,
+          "finish_reason": "stop",
+          "native_finish_reason": "stop",
+          "message": {
+            "role": "assistant",
+            "content": "anime illustration, wide interior shot of a spacious second-floor chamber at dusk, dying hearth glow and night garden beyond an arched window; a petite platinum-haired girl with two braids, white bows, pale violet eyes, black gold-embroidered jacket, crimson corset vest, white jabot and red-black patterned stockings stands arms crossed by the window, while a tall teal-haired woman in a cream wool tunic dress with a dagger at her belt waits near the heavy oak door; polished desk, red-canopied bed, axe rack, muted crimson, black, cream and amber palette.",
+            "refusal": null
+          }
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 3147,
+        "completion_tokens": 1646,
+        "total_tokens": 4793,
+        "cost": 0.00116772,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.00116772,
+          "upstream_inference_prompt_cost": 0.00037764,
+          "upstream_inference_completions_cost": 0.00079008
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 1523,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": 9357,
+    "call_id": null,
+    "role": "utility",
+    "purpose": "Служебный запрос AIR (генерация игры)",
+    "route_name": "deepseek/deepseek-v4.1-flash-1214",
+    "transport": "http_api",
+    "model": "deepseek/deepseek-v4.1-flash-1214",
+    "status": "ok",
+    "http_status": 200,
+    "error": null,
+    "elapsed_seconds": 1.14,
+    "prompt_tokens": 857,
+    "completion_tokens": 92,
+    "cost_usd": 9.921e-05,
+    "created_at": "2026-12-25T22:37:49Z",
+    "request": {
+      "messages": [
+        {
+          "role": "system",
+          "content": "You answer questions or complete text succinctly and without preamble, for a fictional story/game. Do not include extraneous markdown. If request includes headers/keys or predefined flag strings such as yes or no, keep these in **English**. Generated content e.g. entity names, descriptions, summaries, and freeform text must be purely **Russian**."
+        },
+        {
+          "role": "user",
+          "content": "[Фрагмент опущен в публичной копии]"
+        }
+      ],
+      "temperature": 0.01,
+      "max_tokens": 3000,
+      "model": "connector"
+    },
+    "response": {
+      "id": "gen-1798238267-hB1e1hKJTnKEUuKm2sqV",
+      "object": "chat.completion",
+      "created": 1798238267,
+      "model": "deepseek/deepseek-v4.1-flash-1214",
+      "provider": "Sail Research",
+      "service_tier": "asap",
+      "choices": [
+        {
+          "index": 0,
+          "logprobs": null,
+          "finish_reason": "stop",
+          "native_finish_reason": "stop",
+          "message": {
+            "role": "assistant",
+            "content": "Байлет",
+            "refusal": null
+          }
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 857,
+        "completion_tokens": 92,
+        "total_tokens": 949,
+        "cost": 9.921e-05,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 9.921e-05,
+          "upstream_inference_prompt_cost": 7.713e-05,
+          "upstream_inference_completions_cost": 2.208e-05
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 88,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": 9358,
+    "call_id": null,
+    "role": "utility",
+    "purpose": "Служебный запрос AIR (генерация игры)",
+    "route_name": "deepseek/deepseek-v4.1-flash-1214",
+    "transport": "http_api",
+    "model": "deepseek/deepseek-v4.1-flash-1214",
+    "status": "ok",
+    "http_status": 200,
+    "error": null,
+    "elapsed_seconds": 1.828,
+    "prompt_tokens": 847,
+    "completion_tokens": 261,
+    "cost_usd": 5.087e-05,
+    "created_at": "2026-12-25T22:37:51Z",
+    "request": {
+      "messages": [
+        {
+          "role": "system",
+          "content": "You answer questions or complete text succinctly and without preamble, for a fictional story/game. Do not include extraneous markdown. If request includes headers/keys or predefined flag strings such as yes or no, keep these in **English**. Generated content e.g. entity names, descriptions, summaries, and freeform text must be purely **Russian**."
+        },
+        {
+          "role": "user",
+          "content": "[Фрагмент опущен в публичной копии]"
+        }
+      ],
+      "temperature": 0.01,
+      "max_tokens": 3000,
+      "model": "connector"
+    },
+    "response": {
+      "id": "gen-1798238268-76Kl7BB5KJejV5ZJhoFX",
+      "object": "chat.completion",
+      "created": 1798238268,
+      "model": "deepseek/deepseek-v4.1-flash-1214",
+      "provider": "Relace",
+      "service_tier": "priority",
+      "choices": [
+        {
+          "index": 0,
+          "logprobs": null,
+          "finish_reason": "stop",
+          "native_finish_reason": "stop",
+          "message": {
+            "role": "assistant",
+            "content": "Attribute: Cunning\nSkill: Внимательность\nPerk: Скользящая тень",
+            "refusal": null
+          }
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 847,
+        "completion_tokens": 261,
+        "total_tokens": 1108,
+        "cost": 5.087e-05,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 5.087e-05,
+          "upstream_inference_prompt_cost": 1.694e-05,
+          "upstream_inference_completions_cost": 3.393e-05
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 261,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": 9363,
+    "call_id": null,
+    "role": "utility",
+    "purpose": "Промпт для иллюстрации AIR (живой контекст)",
+    "route_name": "deepseek/deepseek-v4.1-flash-1214",
+    "transport": "http_api",
+    "model": "deepseek/deepseek-v4.1-flash-1214",
+    "status": "ok",
+    "http_status": 200,
+    "error": null,
+    "elapsed_seconds": 5.11,
+    "prompt_tokens": 3017,
+    "completion_tokens": 492,
+    "cost_usd": 0.00028788375,
+    "created_at": "2026-12-25T22:38:17Z",
+    "request": {
+      "messages": [
+        {
+          "role": "system",
+          "content": "You answer questions or complete text succinctly and without preamble, for a fictional story/game. Do not include extraneous markdown."
+        },
+        {
+          "role": "user",
+          "content": "[Фрагмент опущен в публичной копии]"
+        }
+      ],
+      "temperature": 0.7,
+      "max_tokens": 3000,
+      "model": "connector"
+    },
+    "response": {
+      "id": "gen-1798238291-uVZqCD47nGi32rTnRsif",
+      "object": "chat.completion",
+      "created": 1798238291,
+      "model": "deepseek/deepseek-v4.1-flash-1214",
+      "provider": "Hyperbolic",
+      "service_tier": null,
+      "choices": [
+        {
+          "index": 0,
+          "logprobs": null,
+          "finish_reason": "stop",
+          "native_finish_reason": "stop",
+          "message": {
+            "role": "assistant",
+            "content": "anime illustration, medium-wide interior shot of a high vaulted stone chamber at evening, warm hearth and lamp glow. A tall black-haired man in a loose white shirt and dark red sash stands near the open doorway, a teal-haired woman in a cream wool tunic dress with a dagger at her belt just behind him. On a sofa, a petite light-haired girl in a modest dark dress sits with knees tucked, looking up; a sheathed sword and wooden beast figurine rest on a green blanket beside her, a cup on the table. Soft amber and cool stone colors.",
+            "refusal": null
+          }
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 3017,
+        "completion_tokens": 492,
+        "total_tokens": 3509,
+        "cost": 0.00028788375,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.00028788375,
+          "upstream_inference_prompt_cost": 0.00017423175,
+          "upstream_inference_completions_cost": 0.000113652
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 372,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": 9367,
+    "call_id": null,
+    "role": "utility",
+    "purpose": "Служебный запрос AIR (генерация игры)",
+    "route_name": "deepseek/deepseek-v4.1-flash-1214",
+    "transport": "http_api",
+    "model": "deepseek/deepseek-v4.1-flash-1214",
+    "status": "ok",
+    "http_status": 200,
+    "error": null,
+    "elapsed_seconds": 0.781,
+    "prompt_tokens": 1407,
+    "completion_tokens": 28,
+    "cost_usd": 3.178e-05,
+    "created_at": "2026-12-25T22:42:31Z",
+    "request": {
+      "messages": [
+        {
+          "role": "system",
+          "content": "You answer questions or complete text succinctly and without preamble, for a fictional story/game. Do not include extraneous markdown. If request includes headers/keys or predefined flag strings such as yes or no, keep these in **English**. Generated content e.g. entity names, descriptions, summaries, and freeform text must be purely **Russian**."
+        },
+        {
+          "role": "user",
+          "content": "[Фрагмент опущен в публичной копии]"
+        }
+      ],
+      "temperature": 0.01,
+      "max_tokens": 3000,
+      "model": "connector"
+    },
+    "response": {
+      "id": "gen-1798238549-iOCM69aiZcpjW4JdM81P",
+      "object": "chat.completion",
+      "created": 1798238549,
+      "model": "deepseek/deepseek-v4.1-flash-1214",
+      "provider": "Relace",
+      "service_tier": "priority",
+      "choices": [
+        {
+          "index": 0,
+          "logprobs": null,
+          "finish_reason": "stop",
+          "native_finish_reason": "stop",
+          "message": {
+            "role": "assistant",
+            "content": "Байлет",
+            "refusal": null
+          }
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1407,
+        "completion_tokens": 28,
+        "total_tokens": 1435,
+        "cost": 3.178e-05,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 3.178e-05,
+          "upstream_inference_prompt_cost": 2.814e-05,
+          "upstream_inference_completions_cost": 3.64e-06
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 28,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": 9368,
+    "call_id": null,
+    "role": "utility",
+    "purpose": "Служебный запрос AIR (генерация игры)",
+    "route_name": "deepseek/deepseek-v4.1-flash-1214",
+    "transport": "http_api",
+    "model": "deepseek/deepseek-v4.1-flash-1214",
+    "status": "ok",
+    "http_status": 200,
+    "error": null,
+    "elapsed_seconds": 2.343,
+    "prompt_tokens": 788,
+    "completion_tokens": 321,
+    "cost_usd": 0.00022325,
+    "created_at": "2026-12-25T22:42:33Z",
+    "request": {
+      "messages": [
+        {
+          "role": "system",
+          "content": "You answer questions or complete text succinctly and without preamble, for a fictional story/game. Do not include extraneous markdown. If request includes headers/keys or predefined flag strings such as yes or no, keep these in **English**. Generated content e.g. entity names, descriptions, summaries, and freeform text must be purely **Russian**."
+        },
+        {
+          "role": "user",
+          "content": "[Фрагмент опущен в публичной копии]"
+        }
+      ],
+      "temperature": 0.01,
+      "max_tokens": 3000,
+      "model": "connector"
+    },
+    "response": {
+      "id": "gen-1798238549-QAMQT5M6i2TPeRj4Vz8o",
+      "object": "chat.completion",
+      "created": 1798238549,
+      "model": "deepseek/deepseek-v4.1-flash-1214",
+      "provider": "Doubleword",
+      "service_tier": null,
+      "choices": [
+        {
+          "index": 0,
+          "logprobs": null,
+          "finish_reason": "stop",
+          "native_finish_reason": "stop",
+          "message": {
+            "role": "assistant",
+            "content": "Attribute: Charisma\nSkill: Дипломатия\nPerk: None",
+            "refusal": null
+          }
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 788,
+        "completion_tokens": 321,
+        "total_tokens": 1109,
+        "cost": 0.00022325,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.00022325,
+          "upstream_inference_prompt_cost": 7.88e-05,
+          "upstream_inference_completions_cost": 0.00014445
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 305,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": 9373,
+    "call_id": null,
+    "role": "utility",
+    "purpose": "Промпт для иллюстрации AIR (живой контекст)",
+    "route_name": "deepseek/deepseek-v4.1-flash-1214",
+    "transport": "http_api",
+    "model": "deepseek/deepseek-v4.1-flash-1214",
+    "status": "ok",
+    "http_status": 200,
+    "error": null,
+    "elapsed_seconds": 2.921,
+    "prompt_tokens": 3518,
+    "completion_tokens": 529,
+    "cost_usd": 0.000393241,
+    "created_at": "2026-12-25T22:43:37Z",
+    "request": {
+      "messages": [
+        {
+          "role": "system",
+          "content": "You answer questions or complete text succinctly and without preamble, for a fictional story/game. Do not include extraneous markdown."
+        },
+        {
+          "role": "user",
+          "content": "[Фрагмент опущен в публичной копии]"
+        }
+      ],
+      "temperature": 0.7,
+      "max_tokens": 3000,
+      "model": "connector"
+    },
+    "response": {
+      "id": "gen-1798238613-6Ofan5Mcw4JP8eBeH3tS",
+      "object": "chat.completion",
+      "created": 1798238613,
+      "model": "deepseek/deepseek-v4.1-flash-1214",
+      "provider": "Morph",
+      "service_tier": null,
+      "choices": [
+        {
+          "index": 0,
+          "logprobs": null,
+          "finish_reason": "stop",
+          "native_finish_reason": "stop",
+          "message": {
+            "role": "assistant",
+            "content": "anime illustration, medium-wide shot in a vaulted stone chamber at dusk lit by warm hearth and lamps: a tall slender black-haired man in an open white shirt and dark red sash stands tense while a stoic teal-haired woman in a cream wool tunic reaches up to touch the scar on his cheek; behind them a petite light-haired young woman in a modest dark dress rises from a sofa, offering a sheathed sword hilt-first over a green blanket, warm amber and cool stone colors.",
+            "refusal": null
+          }
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 3518,
+        "completion_tokens": 529,
+        "total_tokens": 4047,
+        "cost": 0.000393241,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.000393241,
+          "upstream_inference_prompt_cost": 0.000207562,
+          "upstream_inference_completions_cost": 0.000185679
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 428,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": 9375,
+    "call_id": null,
+    "role": "utility",
+    "purpose": "Служебный запрос AIR (генерация игры)",
+    "route_name": "deepseek/deepseek-v4.1-flash-1214",
+    "transport": "http_api",
+    "model": "deepseek/deepseek-v4.1-flash-1214",
+    "status": "ok",
+    "http_status": 200,
+    "error": null,
+    "elapsed_seconds": 2.547,
+    "prompt_tokens": 1649,
+    "completion_tokens": 247,
+    "cost_usd": 0.00015228675,
+    "created_at": "2026-12-25T22:54:13Z",
+    "request": {
+      "messages": [
+        {
+          "role": "system",
+          "content": "You answer questions or complete text succinctly and without preamble, for a fictional story/game. Do not include extraneous markdown. If request includes headers/keys or predefined flag strings such as yes or no, keep these in **English**. Generated content e.g. entity names, descriptions, summaries, and freeform text must be purely **Russian**."
+        },
+        {
+          "role": "user",
+          "content": "[Фрагмент опущен в публичной копии]"
+        }
+      ],
+      "temperature": 0.01,
+      "max_tokens": 3000,
+      "model": "connector"
+    },
+    "response": {
+      "id": "gen-1798239249-x6o6mRyWI6dvXipqHxeQ",
+      "object": "chat.completion",
+      "created": 1798239249,
+      "model": "deepseek/deepseek-v4.1-flash-1214",
+      "provider": "Hyperbolic",
+      "service_tier": null,
+      "choices": [
+        {
+          "index": 0,
+          "logprobs": null,
+          "finish_reason": "stop",
+          "native_finish_reason": "stop",
+          "message": {
+            "role": "assistant",
+            "content": "Самодельный алтарь Фортуны",
+            "refusal": null
+          }
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1649,
+        "completion_tokens": 247,
+        "total_tokens": 1896,
+        "cost": 0.00015228675,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.00015228675,
+          "upstream_inference_prompt_cost": 9.522975e-05,
+          "upstream_inference_completions_cost": 5.7057e-05
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 235,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": 9376,
+    "call_id": null,
+    "role": "utility",
+    "purpose": "Служебный запрос AIR (генерация игры)",
+    "route_name": "deepseek/deepseek-v4.1-flash-1214",
+    "transport": "http_api",
+    "model": "deepseek/deepseek-v4.1-flash-1214",
+    "status": "ok",
+    "http_status": 200,
+    "error": null,
+    "elapsed_seconds": 1.703,
+    "prompt_tokens": 875,
+    "completion_tokens": 211,
+    "cost_usd": 0.000180495,
+    "created_at": "2026-12-25T22:54:15Z",
+    "request": {
+      "messages": [
+        {
+          "role": "system",
+          "content": "You answer questions or complete text succinctly and without preamble, for a fictional story/game. Do not include extraneous markdown. If request includes headers/keys or predefined flag strings such as yes or no, keep these in **English**. Generated content e.g. entity names, descriptions, summaries, and freeform text must be purely **Russian**."
+        },
+        {
+          "role": "user",
+          "content": "[Фрагмент опущен в публичной копии]"
+        }
+      ],
+      "temperature": 0.01,
+      "max_tokens": 3000,
+      "model": "connector"
+    },
+    "response": {
+      "id": "gen-1798239252-e3CKUYF0rkiHL8lXVxmJ",
+      "object": "chat.completion",
+      "created": 1798239252,
+      "model": "deepseek/deepseek-v4.1-flash-1214",
+      "provider": "Inworld",
+      "service_tier": "default",
+      "choices": [
+        {
+          "index": 0,
+          "logprobs": null,
+          "finish_reason": "stop",
+          "native_finish_reason": "stop",
+          "message": {
+            "role": "assistant",
+            "content": "Attribute: Charisma\nSkill: Дипломатия\nPerk: None",
+            "refusal": null
+          }
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 875,
+        "completion_tokens": 211,
+        "total_tokens": 1086,
+        "cost": 0.000180495,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.000180495,
+          "upstream_inference_prompt_cost": 9.1875e-05,
+          "upstream_inference_completions_cost": 8.862e-05
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 195,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": 9381,
+    "call_id": null,
+    "role": "utility",
+    "purpose": "Промпт для иллюстрации AIR (живой контекст)",
+    "route_name": "deepseek/deepseek-v4.1-flash-1214",
+    "transport": "http_api",
+    "model": "deepseek/deepseek-v4.1-flash-1214",
+    "status": "ok",
+    "http_status": 200,
+    "error": null,
+    "elapsed_seconds": 5.547,
+    "prompt_tokens": 3445,
+    "completion_tokens": 1674,
+    "cost_usd": 0.001064805,
+    "created_at": "2026-12-25T22:54:51Z",
+    "request": {
+      "messages": [
+        {
+          "role": "system",
+          "content": "You answer questions or complete text succinctly and without preamble, for a fictional story/game. Do not include extraneous markdown."
+        },
+        {
+          "role": "user",
+          "content": "[Фрагмент опущен в публичной копии]"
+        }
+      ],
+      "temperature": 0.7,
+      "max_tokens": 3000,
+      "model": "connector"
+    },
+    "response": {
+      "id": "gen-1798239285-neIoHqpLXf2T85BNG4Vb",
+      "object": "chat.completion",
+      "created": 1798239285,
+      "model": "deepseek/deepseek-v4.1-flash-1214",
+      "provider": "Alchemy",
+      "service_tier": null,
+      "choices": [
+        {
+          "index": 0,
+          "logprobs": null,
+          "finish_reason": "stop",
+          "native_finish_reason": "stop",
+          "message": {
+            "role": "assistant",
+            "content": "anime illustration, medium-wide view of a stone chamber under high ribbed vaults at dusk, warm hearth glow. A tall lean black-haired man in an open white shirt and dark red sash stands beside a sofa, a seated young woman with dark teal hair, blue-green eyes, cream wool tunic dress and dagger, holding a steaming cup. A short slender ash-blonde woman in a modest dress and shawl stands by the hearth with an iron kettle, looking toward him. Maps on desk, weapon racks in shadow, amber and cream tones.",
+            "refusal": null
+          }
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 3445,
+        "completion_tokens": 1674,
+        "total_tokens": 5119,
+        "cost": 0.001064805,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.001064805,
+          "upstream_inference_prompt_cost": 0.000361725,
+          "upstream_inference_completions_cost": 0.00070308
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 1560,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": 9383,
+    "call_id": null,
+    "role": "utility",
+    "purpose": "Служебный запрос AIR (генерация игры)",
+    "route_name": "deepseek/deepseek-v4.1-flash-1214",
+    "transport": "http_api",
+    "model": "deepseek/deepseek-v4.1-flash-1214",
+    "status": "ok",
+    "http_status": 200,
+    "error": null,
+    "elapsed_seconds": 1.25,
+    "prompt_tokens": 1711,
+    "completion_tokens": 153,
+    "cost_usd": 0.000243915,
+    "created_at": "2026-12-25T23:01:54Z",
+    "request": {
+      "messages": [
+        {
+          "role": "system",
+          "content": "You answer questions or complete text succinctly and without preamble, for a fictional story/game. Do not include extraneous markdown. If request includes headers/keys or predefined flag strings such as yes or no, keep these in **English**. Generated content e.g. entity names, descriptions, summaries, and freeform text must be purely **Russian**."
+        },
+        {
+          "role": "user",
+          "content": "[Фрагмент опущен в публичной копии]"
+        }
+      ],
+      "temperature": 0.01,
+      "max_tokens": 3000,
+      "model": "connector"
+    },
+    "response": {
+      "id": "gen-1798239712-UgSzgs77O1kXQTFLC89M",
+      "object": "chat.completion",
+      "created": 1798239712,
+      "model": "deepseek/deepseek-v4.1-flash-1214",
+      "provider": "Alchemy",
+      "service_tier": null,
+      "choices": [
+        {
+          "index": 0,
+          "logprobs": null,
+          "finish_reason": "stop",
+          "native_finish_reason": "stop",
+          "message": {
+            "role": "assistant",
+            "content": "Массивная дубовая кровать",
+            "refusal": null
+          }
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1711,
+        "completion_tokens": 153,
+        "total_tokens": 1864,
+        "cost": 0.000243915,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.000243915,
+          "upstream_inference_prompt_cost": 0.000179655,
+          "upstream_inference_completions_cost": 6.426e-05
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 143,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": 9384,
+    "call_id": null,
+    "role": "utility",
+    "purpose": "Служебный запрос AIR (генерация игры)",
+    "route_name": "deepseek/deepseek-v4.1-flash-1214",
+    "transport": "http_api",
+    "model": "deepseek/deepseek-v4.1-flash-1214",
+    "status": "ok",
+    "http_status": 200,
+    "error": null,
+    "elapsed_seconds": 1.656,
+    "prompt_tokens": 853,
+    "completion_tokens": 193,
+    "cost_usd": 0.000160948,
+    "created_at": "2026-12-25T23:01:56Z",
+    "request": {
+      "messages": [
+        {
+          "role": "system",
+          "content": "You answer questions or complete text succinctly and without preamble, for a fictional story/game. Do not include extraneous markdown. If request includes headers/keys or predefined flag strings such as yes or no, keep these in **English**. Generated content e.g. entity names, descriptions, summaries, and freeform text must be purely **Russian**."
+        },
+        {
+          "role": "user",
+          "content": "[Фрагмент опущен в публичной копии]"
+        }
+      ],
+      "temperature": 0.01,
+      "max_tokens": 3000,
+      "model": "connector"
+    },
+    "response": {
+      "id": "gen-1798239713-hUtYHjonTaQNHeVQfvTe",
+      "object": "chat.completion",
+      "created": 1798239713,
+      "model": "deepseek/deepseek-v4.1-flash-1214",
+      "provider": "Reka",
+      "service_tier": null,
+      "choices": [
+        {
+          "index": 0,
+          "logprobs": null,
+          "finish_reason": "stop",
+          "native_finish_reason": "stop",
+          "message": {
+            "role": "assistant",
+            "content": "Attribute: Charisma\nSkill: Дипломатия\nPerk: None",
+            "refusal": null
+          }
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 853,
+        "completion_tokens": 193,
+        "total_tokens": 1046,
+        "cost": 0.000160948,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 16,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.000160948,
+          "upstream_inference_prompt_cost": 8.3748e-05,
+          "upstream_inference_completions_cost": 7.72e-05
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 175,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": 9389,
+    "call_id": null,
+    "role": "utility",
+    "purpose": "Промпт для иллюстрации AIR (живой контекст)",
+    "route_name": "deepseek/deepseek-v4.1-flash-1214",
+    "transport": "http_api",
+    "model": "deepseek/deepseek-v4.1-flash-1214",
+    "status": "ok",
+    "http_status": 200,
+    "error": null,
+    "elapsed_seconds": 4.344,
+    "prompt_tokens": 3413,
+    "completion_tokens": 655,
+    "cost_usd": 0.00013376,
+    "created_at": "2026-12-25T23:02:38Z",
+    "request": {
+      "messages": [
+        {
+          "role": "system",
+          "content": "You answer questions or complete text succinctly and without preamble, for a fictional story/game. Do not include extraneous markdown."
+        },
+        {
+          "role": "user",
+          "content": "[Фрагмент опущен в публичной копии]"
+        }
+      ],
+      "temperature": 0.7,
+      "max_tokens": 3000,
+      "model": "connector"
+    },
+    "response": {
+      "id": "gen-1798239753-pExm1Kk54VoyWWTUJpBQ",
+      "object": "chat.completion",
+      "created": 1798239753,
+      "model": "deepseek/deepseek-v4.1-flash-1214",
+      "provider": "PrimaLabs",
+      "service_tier": null,
+      "choices": [
+        {
+          "index": 0,
+          "logprobs": null,
+          "finish_reason": "stop",
+          "native_finish_reason": "stop",
+          "message": {
+            "role": "assistant",
+            "content": "anime illustration, medium-wide interior shot of a vaulted stone chamber at dusk, warm hearth glow and lamps. A tall lean black-haired man in an open white shirt and dark red sash reclines on a neatly made bed, agate bracelet on wrist. Beside him a stoic teal-haired woman in a cream wool tunic dress holds a teacup, watching him. Near the fireplace a petite light-haired girl in a modest dress and shawl tends a kettle over coals. Cool stone shadows, amber firelight.",
+            "refusal": null
+          }
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 3413,
+        "completion_tokens": 655,
+        "total_tokens": 4068,
+        "cost": 0.00013376,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.00013376,
+          "upstream_inference_prompt_cost": 6.826e-05,
+          "upstream_inference_completions_cost": 6.55e-05
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 548,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": 9391,
+    "call_id": null,
+    "role": "utility",
+    "purpose": "Служебный запрос AIR (генерация игры)",
+    "route_name": "deepseek/deepseek-v4.1-flash-1214",
+    "transport": "http_api",
+    "model": "deepseek/deepseek-v4.1-flash-1214",
+    "status": "ok",
+    "http_status": 200,
+    "error": null,
+    "elapsed_seconds": 1.859,
+    "prompt_tokens": 1512,
+    "completion_tokens": 142,
+    "cost_usd": 0.000189924,
+    "created_at": "2026-12-25T23:03:51Z",
+    "request": {
+      "messages": [
+        {
+          "role": "system",
+          "content": "You answer questions or complete text succinctly and without preamble, for a fictional story/game. Do not include extraneous markdown. If request includes headers/keys or predefined flag strings such as yes or no, keep these in **English**. Generated content e.g. entity names, descriptions, summaries, and freeform text must be purely **Russian**."
+        },
+        {
+          "role": "user",
+          "content": "[Фрагмент опущен в публичной копии]"
+        }
+      ],
+      "temperature": 0.01,
+      "max_tokens": 3000,
+      "model": "connector"
+    },
+    "response": {
+      "id": "gen-1798239828-acmHGEI6WPeqrb4eBvyU",
+      "object": "chat.completion",
+      "created": 1798239828,
+      "model": "deepseek/deepseek-v4.1-flash-1214",
+      "provider": "DeepInfra",
+      "service_tier": "default",
+      "choices": [
+        {
+          "index": 0,
+          "logprobs": null,
+          "finish_reason": "stop",
+          "native_finish_reason": "stop",
+          "message": {
+            "role": "assistant",
+            "content": "No target",
+            "refusal": null
+          }
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1512,
+        "completion_tokens": 142,
+        "total_tokens": 1654,
+        "cost": 0.000189924,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.000189924,
+          "upstream_inference_prompt_cost": 0.000148176,
+          "upstream_inference_completions_cost": 4.1748e-05
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 138,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": 9392,
+    "call_id": null,
+    "role": "utility",
+    "purpose": "Служебный запрос AIR (генерация игры)",
+    "route_name": "deepseek/deepseek-v4.1-flash-1214",
+    "transport": "http_api",
+    "model": "deepseek/deepseek-v4.1-flash-1214",
+    "status": "ok",
+    "http_status": 200,
+    "error": null,
+    "elapsed_seconds": 2.516,
+    "prompt_tokens": 723,
+    "completion_tokens": 259,
+    "cost_usd": 4.813e-05,
+    "created_at": "2026-12-25T23:03:54Z",
+    "request": {
+      "messages": [
+        {
+          "role": "system",
+          "content": "You answer questions or complete text succinctly and without preamble, for a fictional story/game. Do not include extraneous markdown. If request includes headers/keys or predefined flag strings such as yes or no, keep these in **English**. Generated content e.g. entity names, descriptions, summaries, and freeform text must be purely **Russian**."
+        },
+        {
+          "role": "user",
+          "content": "[Фрагмент опущен в публичной копии]"
+        }
+      ],
+      "temperature": 0.01,
+      "max_tokens": 3000,
+      "model": "connector"
+    },
+    "response": {
+      "id": "gen-1798239830-Ma3Aa5QJ1D7qe2AbdiKw",
+      "object": "chat.completion",
+      "created": 1798239830,
+      "model": "deepseek/deepseek-v4.1-flash-1214",
+      "provider": "Relace",
+      "service_tier": "priority",
+      "choices": [
+        {
+          "index": 0,
+          "logprobs": null,
+          "finish_reason": "stop",
+          "native_finish_reason": "stop",
+          "message": {
+            "role": "assistant",
+            "content": "Attribute: Charisma\nSkill: Дипломатия\nPerk: None",
+            "refusal": null
+          }
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 723,
+        "completion_tokens": 259,
+        "total_tokens": 982,
+        "cost": 4.813e-05,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 4.813e-05,
+          "upstream_inference_prompt_cost": 1.446e-05,
+          "upstream_inference_completions_cost": 3.367e-05
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 259,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": 9398,
+    "call_id": null,
+    "role": "utility",
+    "purpose": "Промпт для иллюстрации AIR (живой контекст)",
+    "route_name": "deepseek/deepseek-v4.1-flash-1214",
+    "transport": "http_api",
+    "model": "deepseek/deepseek-v4.1-flash-1214",
+    "status": "ok",
+    "http_status": 200,
+    "error": null,
+    "elapsed_seconds": 10.156,
+    "prompt_tokens": 3612,
+    "completion_tokens": 752,
+    "cost_usd": 0.0003972,
+    "created_at": "2026-12-25T23:04:20Z",
+    "request": {
+      "messages": [
+        {
+          "role": "system",
+          "content": "You answer questions or complete text succinctly and without preamble, for a fictional story/game. Do not include extraneous markdown."
+        },
+        {
+          "role": "user",
+          "content": "[Фрагмент опущен в публичной копии]"
+        }
+      ],
+      "temperature": 0.7,
+      "max_tokens": 3000,
+      "model": "connector"
+    },
+    "response": {
+      "id": "gen-1798239849-ISMnBVd3fMokXHkvqFNt",
+      "object": "chat.completion",
+      "created": 1798239849,
+      "model": "deepseek/deepseek-v4.1-flash-1214",
+      "provider": "Together",
+      "service_tier": null,
+      "choices": [
+        {
+          "index": 0,
+          "logprobs": null,
+          "finish_reason": "stop",
+          "native_finish_reason": "stop",
+          "message": {
+            "role": "assistant",
+            "content": "anime illustration, medium-wide shot inside a high-vaulted stone chamber at dusk, warm hearth glow and oil lamps. At the hearth, a petite young woman with long light-blond hair in a modest dark home dress and light shawl holds a teapot beside a bowl of hot broth. On the sofa edge, a stoic teal-haired woman in a cream wool tunic dress and braided belt turns her head. Nearby, a tall black-haired man in an open white shirt and dark red sash wears an agate bracelet. Warm amber and cool stone colors.",
+            "refusal": null
+          }
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 3612,
+        "completion_tokens": 752,
+        "total_tokens": 4364,
+        "cost": 0.0003972,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.0003972,
+          "upstream_inference_prompt_cost": 0.00021672,
+          "upstream_inference_completions_cost": 0.00018048
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 632,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": 9399,
+    "call_id": null,
+    "role": "utility",
+    "purpose": "Служебный запрос AIR (генерация игры)",
+    "route_name": "deepseek/deepseek-v4.1-flash-1214",
+    "transport": "http_api",
+    "model": "deepseek/deepseek-v4.1-flash-1214",
+    "status": "ok",
+    "http_status": 200,
+    "error": null,
+    "elapsed_seconds": 3.297,
+    "prompt_tokens": 1269,
+    "completion_tokens": 230,
+    "cost_usd": 0.0001764675,
+    "created_at": "2026-12-25T23:08:36Z",
+    "request": {
+      "messages": [
+        {
+          "role": "system",
+          "content": "You answer questions or complete text succinctly and without preamble, for a fictional story/game. Do not include extraneous markdown. If request includes headers/keys or predefined flag strings such as yes or no, keep these in **English**. Generated content e.g. entity names, descriptions, summaries, and freeform text must be purely **Russian**."
+        },
+        {
+          "role": "user",
+          "content": "[Фрагмент опущен в публичной копии]"
+        }
+      ],
+      "temperature": 0.01,
+      "max_tokens": 3000,
+      "model": "connector"
+    },
+    "response": {
+      "id": "gen-1798240112-M09XFlsR1zShpSeRVXEj",
+      "object": "chat.completion",
+      "created": 1798240112,
+      "model": "deepseek/deepseek-v4.1-flash-1214",
+      "provider": "Particle AI",
+      "service_tier": "default",
+      "choices": [
+        {
+          "index": 0,
+          "logprobs": null,
+          "finish_reason": "stop",
+          "native_finish_reason": "stop",
+          "message": {
+            "role": "assistant",
+            "content": "Эйри",
+            "refusal": null
+          }
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1269,
+        "completion_tokens": 230,
+        "total_tokens": 1499,
+        "cost": 0.0001764675,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.0001764675,
+          "upstream_inference_prompt_cost": 7.29675e-05,
+          "upstream_inference_completions_cost": 0.0001035
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 226,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": 9400,
+    "call_id": null,
+    "role": "utility",
+    "purpose": "Служебный запрос AIR (генерация игры)",
+    "route_name": "deepseek/deepseek-v4.1-flash-1214",
+    "transport": "http_api",
+    "model": "deepseek/deepseek-v4.1-flash-1214",
+    "status": "ok",
+    "http_status": 200,
+    "error": null,
+    "elapsed_seconds": 2.656,
+    "prompt_tokens": 884,
+    "completion_tokens": 232,
+    "cost_usd": 0.0001359,
+    "created_at": "2026-12-25T23:08:39Z",
+    "request": {
+      "messages": [
+        {
+          "role": "system",
+          "content": "You answer questions or complete text succinctly and without preamble, for a fictional story/game. Do not include extraneous markdown. If request includes headers/keys or predefined flag strings such as yes or no, keep these in **English**. Generated content e.g. entity names, descriptions, summaries, and freeform text must be purely **Russian**."
+        },
+        {
+          "role": "user",
+          "content": "[Фрагмент опущен в публичной копии]"
+        }
+      ],
+      "temperature": 0.01,
+      "max_tokens": 3000,
+      "model": "connector"
+    },
+    "response": {
+      "id": "gen-1798240115-UyeOccl7Fhidw6StcCq8",
+      "object": "chat.completion",
+      "created": 1798240115,
+      "model": "deepseek/deepseek-v4.1-flash-1214",
+      "provider": "Pareto Inference",
+      "service_tier": null,
+      "choices": [
+        {
+          "index": 0,
+          "logprobs": null,
+          "finish_reason": "stop",
+          "native_finish_reason": "stop",
+          "message": {
+            "role": "assistant",
+            "content": "Attribute: Charisma\nSkill: Дипломатия\nPerk: None",
+            "refusal": null
+          }
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 884,
+        "completion_tokens": 232,
+        "total_tokens": 1116,
+        "cost": 0.0001359,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.0001359,
+          "upstream_inference_prompt_cost": 6.63e-05,
+          "upstream_inference_completions_cost": 6.96e-05
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 214,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": 9405,
+    "call_id": null,
+    "role": "utility",
+    "purpose": "Промпт для иллюстрации AIR (живой контекст)",
+    "route_name": "deepseek/deepseek-v4.1-flash-1214",
+    "transport": "http_api",
+    "model": "deepseek/deepseek-v4.1-flash-1214",
+    "status": "ok",
+    "http_status": 200,
+    "error": null,
+    "elapsed_seconds": 2.75,
+    "prompt_tokens": 3203,
+    "completion_tokens": 816,
+    "cost_usd": 0.00077604,
+    "created_at": "2026-12-25T23:09:21Z",
+    "request": {
+      "messages": [
+        {
+          "role": "system",
+          "content": "You answer questions or complete text succinctly and without preamble, for a fictional story/game. Do not include extraneous markdown."
+        },
+        {
+          "role": "user",
+          "content": "[Фрагмент опущен в публичной копии]"
+        }
+      ],
+      "temperature": 0.7,
+      "max_tokens": 3000,
+      "model": "connector"
+    },
+    "response": {
+      "id": "gen-1798240157-RAPSxjozsdVszWzU7tje",
+      "object": "chat.completion",
+      "created": 1798240157,
+      "model": "deepseek/deepseek-v4.1-flash-1214",
+      "provider": "PrimeIntellect",
+      "service_tier": null,
+      "choices": [
+        {
+          "index": 0,
+          "logprobs": null,
+          "finish_reason": "stop",
+          "native_finish_reason": "stop",
+          "message": {
+            "role": "assistant",
+            "content": "anime illustration, medium-wide interior shot of a vaulted stone chamber at dusk, warm hearth and lamp glow. A tall slender black-haired man in a loose white shirt and dark red sash lies on a neatly made bed in the background. Near a sofa, a slender dark-teal-haired young woman in a cream wool tunic dress stands looking toward the bed. At the fireplace shelf, a petite light-haired young woman in a modest dress and shawl sets down a bowl. Soft amber and cool stone colors.",
+            "refusal": null
+          }
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 3203,
+        "completion_tokens": 816,
+        "total_tokens": 4019,
+        "cost": 0.00077604,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.00077604,
+          "upstream_inference_prompt_cost": 0.00038436,
+          "upstream_inference_completions_cost": 0.00039168
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 711,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": 9407,
+    "call_id": null,
+    "role": "utility",
+    "purpose": "Служебный запрос AIR (генерация игры)",
+    "route_name": "deepseek/deepseek-v4.1-flash-1214",
+    "transport": "http_api",
+    "model": "deepseek/deepseek-v4.1-flash-1214",
+    "status": "ok",
+    "http_status": 200,
+    "error": null,
+    "elapsed_seconds": 1.578,
+    "prompt_tokens": 1500,
+    "completion_tokens": 114,
+    "cost_usd": 0.00016137,
+    "created_at": "2026-12-25T23:13:02Z",
+    "request": {
+      "messages": [
+        {
+          "role": "system",
+          "content": "You answer questions or complete text succinctly and without preamble, for a fictional story/game. Do not include extraneous markdown. If request includes headers/keys or predefined flag strings such as yes or no, keep these in **English**. Generated content e.g. entity names, descriptions, summaries, and freeform text must be purely **Russian**."
+        },
+        {
+          "role": "user",
+          "content": "[Фрагмент опущен в публичной копии]"
+        }
+      ],
+      "temperature": 0.01,
+      "max_tokens": 3000,
+      "model": "connector"
+    },
+    "response": {
+      "id": "gen-1798240380-oqEOuj2xytwJZLYvVn4r",
+      "object": "chat.completion",
+      "created": 1798240380,
+      "model": "deepseek/deepseek-v4.1-flash-1214",
+      "provider": "Nex AGI",
+      "service_tier": null,
+      "choices": [
+        {
+          "index": 0,
+          "logprobs": null,
+          "finish_reason": "stop",
+          "native_finish_reason": "stop",
+          "message": {
+            "role": "assistant",
+            "content": "No target",
+            "refusal": null
+          }
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1500,
+        "completion_tokens": 114,
+        "total_tokens": 1614,
+        "cost": 0.00016137,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.00016137,
+          "upstream_inference_prompt_cost": 0.00012375,
+          "upstream_inference_completions_cost": 3.762e-05
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 110,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": 9408,
+    "call_id": null,
+    "role": "utility",
+    "purpose": "Служебный запрос AIR (генерация игры)",
+    "route_name": "deepseek/deepseek-v4.1-flash-1214",
+    "transport": "http_api",
+    "model": "deepseek/deepseek-v4.1-flash-1214",
+    "status": "ok",
+    "http_status": 200,
+    "error": null,
+    "elapsed_seconds": 3.25,
+    "prompt_tokens": 812,
+    "completion_tokens": 553,
+    "cost_usd": 0.0002058,
+    "created_at": "2026-12-25T23:13:06Z",
+    "request": {
+      "messages": [
+        {
+          "role": "system",
+          "content": "You answer questions or complete text succinctly and without preamble, for a fictional story/game. Do not include extraneous markdown. If request includes headers/keys or predefined flag strings such as yes or no, keep these in **English**. Generated content e.g. entity names, descriptions, summaries, and freeform text must be purely **Russian**."
+        },
+        {
+          "role": "user",
+          "content": "[Фрагмент опущен в публичной копии]"
+        }
+      ],
+      "temperature": 0.01,
+      "max_tokens": 3000,
+      "model": "connector"
+    },
+    "response": {
+      "id": "gen-1798240381-8xaKsWyqMGKEBhpSq2GZ",
+      "object": "chat.completion",
+      "created": 1798240381,
+      "model": "deepseek/deepseek-v4.1-flash-1214",
+      "provider": "Sail Research",
+      "service_tier": "asap",
+      "choices": [
+        {
+          "index": 0,
+          "logprobs": null,
+          "finish_reason": "stop",
+          "native_finish_reason": "stop",
+          "message": {
+            "role": "assistant",
+            "content": "Attribute: Charisma\nSkill: Дипломатия\nPerk: None",
+            "refusal": null
+          }
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 812,
+        "completion_tokens": 553,
+        "total_tokens": 1365,
+        "cost": 0.0002058,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.0002058,
+          "upstream_inference_prompt_cost": 7.308e-05,
+          "upstream_inference_completions_cost": 0.00013272
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 536,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": 9414,
+    "call_id": null,
+    "role": "utility",
+    "purpose": "Промпт для иллюстрации AIR (живой контекст)",
+    "route_name": "deepseek/deepseek-v4.1-flash-1214",
+    "transport": "http_api",
+    "model": "deepseek/deepseek-v4.1-flash-1214",
+    "status": "ok",
+    "http_status": 200,
+    "error": null,
+    "elapsed_seconds": 5.0,
+    "prompt_tokens": 3053,
+    "completion_tokens": 1241,
+    "cost_usd": 0.00018516,
+    "created_at": "2026-12-25T23:13:41Z",
+    "request": {
+      "messages": [
+        {
+          "role": "system",
+          "content": "You answer questions or complete text succinctly and without preamble, for a fictional story/game. Do not include extraneous markdown."
+        },
+        {
+          "role": "user",
+          "content": "[Фрагмент опущен в публичной копии]"
+        }
+      ],
+      "temperature": 0.7,
+      "max_tokens": 3000,
+      "model": "connector"
+    },
+    "response": {
+      "id": "gen-1798240415-EO6Ri2maYwJO12dgrs0i",
+      "object": "chat.completion",
+      "created": 1798240415,
+      "model": "deepseek/deepseek-v4.1-flash-1214",
+      "provider": "PrimaLabs",
+      "service_tier": null,
+      "choices": [
+        {
+          "index": 0,
+          "logprobs": null,
+          "finish_reason": "stop",
+          "native_finish_reason": "stop",
+          "message": {
+            "role": "assistant",
+            "content": "anime illustration, medium-wide interior of a stone chamber under high ribbed vaults at dusk, warm hearth glow and dim lamps. A tall lean black-haired man in a dark fitted sleeveless doublet over a white shirt fastens the doublet. A slender teal-haired woman in a cream wool tunic dress with braided belt and dagger stands by the half-open door, shoulder against it, leaving the passage open. A petite light-haired green-eyed girl in a modest dress and shawl holds a teapot by the hearth, face cold and hurt.",
+            "refusal": null
+          }
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 3053,
+        "completion_tokens": 1241,
+        "total_tokens": 4294,
+        "cost": 0.00018516,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.00018516,
+          "upstream_inference_prompt_cost": 6.106e-05,
+          "upstream_inference_completions_cost": 0.0001241
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 1126,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": 9415,
+    "call_id": null,
+    "role": "utility",
+    "purpose": "Служебный запрос AIR (генерация игры)",
+    "route_name": "deepseek/deepseek-v4.1-flash-1214",
+    "transport": "http_api",
+    "model": "deepseek/deepseek-v4.1-flash-1214",
+    "status": "ok",
+    "http_status": 200,
+    "error": null,
+    "elapsed_seconds": 1.406,
+    "prompt_tokens": 1377,
+    "completion_tokens": 152,
+    "cost_usd": 0.0002061,
+    "created_at": "2026-12-25T23:17:23Z",
+    "request": {
+      "messages": [
+        {
+          "role": "system",
+          "content": "You answer questions or complete text succinctly and without preamble, for a fictional story/game. Do not include extraneous markdown. If request includes headers/keys or predefined flag strings such as yes or no, keep these in **English**. Generated content e.g. entity names, descriptions, summaries, and freeform text must be purely **Russian**."
+        },
+        {
+          "role": "user",
+          "content": "[Фрагмент опущен в публичной копии]"
+        }
+      ],
+      "temperature": 0.01,
+      "max_tokens": 3000,
+      "model": "connector"
+    },
+    "response": {
+      "id": "gen-1798240641-UhDId4yHPMVHE5DUuFQX",
+      "object": "chat.completion",
+      "created": 1798240641,
+      "model": "deepseek/deepseek-v4.1-flash-1214",
+      "provider": "Doubleword",
+      "service_tier": null,
+      "choices": [
+        {
+          "index": 0,
+          "logprobs": null,
+          "finish_reason": "stop",
+          "native_finish_reason": "stop",
+          "message": {
+            "role": "assistant",
+            "content": "Эйри",
+            "refusal": null
+          }
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1377,
+        "completion_tokens": 152,
+        "total_tokens": 1529,
+        "cost": 0.0002061,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.0002061,
+          "upstream_inference_prompt_cost": 0.0001377,
+          "upstream_inference_completions_cost": 6.84e-05
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 148,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": 9416,
+    "call_id": null,
+    "role": "utility",
+    "purpose": "Служебный запрос AIR (генерация игры)",
+    "route_name": "deepseek/deepseek-v4.1-flash-1214",
+    "transport": "http_api",
+    "model": "deepseek/deepseek-v4.1-flash-1214",
+    "status": "ok",
+    "http_status": 200,
+    "error": null,
+    "elapsed_seconds": 2.343,
+    "prompt_tokens": 840,
+    "completion_tokens": 263,
+    "cost_usd": 0.0001419,
+    "created_at": "2026-12-25T23:17:26Z",
+    "request": {
+      "messages": [
+        {
+          "role": "system",
+          "content": "You answer questions or complete text succinctly and without preamble, for a fictional story/game. Do not include extraneous markdown. If request includes headers/keys or predefined flag strings such as yes or no, keep these in **English**. Generated content e.g. entity names, descriptions, summaries, and freeform text must be purely **Russian**."
+        },
+        {
+          "role": "user",
+          "content": "[Фрагмент опущен в публичной копии]"
+        }
+      ],
+      "temperature": 0.01,
+      "max_tokens": 3000,
+      "model": "connector"
+    },
+    "response": {
+      "id": "gen-1798240642-tlNjqARp0reOysxOclhO",
+      "object": "chat.completion",
+      "created": 1798240642,
+      "model": "deepseek/deepseek-v4.1-flash-1214",
+      "provider": "SiliconFlow",
+      "service_tier": null,
+      "choices": [
+        {
+          "index": 0,
+          "logprobs": null,
+          "finish_reason": "stop",
+          "native_finish_reason": "stop",
+          "message": {
+            "role": "assistant",
+            "content": "Attribute: Charisma\nSkill: Дипломатия\nPerk: None",
+            "refusal": null
+          }
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 840,
+        "completion_tokens": 263,
+        "total_tokens": 1103,
+        "cost": 0.0001419,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.0001419,
+          "upstream_inference_prompt_cost": 6.3e-05,
+          "upstream_inference_completions_cost": 7.89e-05
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 247,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": 9422,
+    "call_id": null,
+    "role": "utility",
+    "purpose": "Промпт для иллюстрации AIR (живой контекст)",
+    "route_name": "deepseek/deepseek-v4.1-flash-1214",
+    "transport": "http_api",
+    "model": "deepseek/deepseek-v4.1-flash-1214",
+    "status": "ok",
+    "http_status": 200,
+    "error": null,
+    "elapsed_seconds": 4.937,
+    "prompt_tokens": 3217,
+    "completion_tokens": 1069,
+    "cost_usd": 0.00089916,
+    "created_at": "2026-12-25T23:18:02Z",
+    "request": {
+      "messages": [
+        {
+          "role": "system",
+          "content": "You answer questions or complete text succinctly and without preamble, for a fictional story/game. Do not include extraneous markdown."
+        },
+        {
+          "role": "user",
+          "content": "[Фрагмент опущен в публичной копии]"
+        }
+      ],
+      "temperature": 0.7,
+      "max_tokens": 3000,
+      "model": "connector"
+    },
+    "response": {
+      "id": "gen-1798240676-wEf0GwqCI9uBV746blGS",
+      "object": "chat.completion",
+      "created": 1798240676,
+      "model": "deepseek/deepseek-v4.1-flash-1214",
+      "provider": "PrimeIntellect",
+      "service_tier": null,
+      "choices": [
+        {
+          "index": 0,
+          "logprobs": null,
+          "finish_reason": "stop",
+          "native_finish_reason": "stop",
+          "message": {
+            "role": "assistant",
+            "content": "anime illustration, medium-wide shot inside a vaulted stone chamber at dusk, warm hearth glow. A tall lean black-haired man with violet eyes stands unarmored near the center; a stoic teal-haired woman in a cream wool tunic dress with braided belt and dagger waits by the open doorway; a petite ash-blonde green-eyed girl in a modest home dress and shawl turns away at the hearth, gripping a teapot. Warm amber light, cool stone shadows.",
+            "refusal": null
+          }
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 3217,
+        "completion_tokens": 1069,
+        "total_tokens": 4286,
+        "cost": 0.00089916,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.00089916,
+          "upstream_inference_prompt_cost": 0.00038604,
+          "upstream_inference_completions_cost": 0.00051312
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 968,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": 9423,
+    "call_id": null,
+    "role": "utility",
+    "purpose": "Служебный запрос AIR (генерация игры)",
+    "route_name": "deepseek/deepseek-v4.1-flash-1214",
+    "transport": "http_api",
+    "model": "deepseek/deepseek-v4.1-flash-1214",
+    "status": "ok",
+    "http_status": 200,
+    "error": null,
+    "elapsed_seconds": 1.171,
+    "prompt_tokens": 1465,
+    "completion_tokens": 90,
+    "cost_usd": 4.1e-05,
+    "created_at": "2026-12-25T23:22:58Z",
+    "request": {
+      "messages": [
+        {
+          "role": "system",
+          "content": "You answer questions or complete text succinctly and without preamble, for a fictional story/game. Do not include extraneous markdown. If request includes headers/keys or predefined flag strings such as yes or no, keep these in **English**. Generated content e.g. entity names, descriptions, summaries, and freeform text must be purely **Russian**."
+        },
+        {
+          "role": "user",
+          "content": "[Фрагмент опущен в публичной копии]"
+        }
+      ],
+      "temperature": 0.01,
+      "max_tokens": 3000,
+      "model": "connector"
+    },
+    "response": {
+      "id": "gen-1798240976-DXCsZ8bT3s7fYpXuDOJJ",
+      "object": "chat.completion",
+      "created": 1798240976,
+      "model": "deepseek/deepseek-v4.1-flash-1214",
+      "provider": "Relace",
+      "service_tier": "priority",
+      "choices": [
+        {
+          "index": 0,
+          "logprobs": null,
+          "finish_reason": "stop",
+          "native_finish_reason": "stop",
+          "message": {
+            "role": "assistant",
+            "content": "Байлет",
+            "refusal": null
+          }
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1465,
+        "completion_tokens": 90,
+        "total_tokens": 1555,
+        "cost": 4.1e-05,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 4.1e-05,
+          "upstream_inference_prompt_cost": 2.93e-05,
+          "upstream_inference_completions_cost": 1.17e-05
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 90,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": 9424,
+    "call_id": null,
+    "role": "utility",
+    "purpose": "Служебный запрос AIR (генерация игры)",
+    "route_name": "deepseek/deepseek-v4.1-flash-1214",
+    "transport": "http_api",
+    "model": "deepseek/deepseek-v4.1-flash-1214",
+    "status": "ok",
+    "http_status": 200,
+    "error": null,
+    "elapsed_seconds": 8.828,
+    "prompt_tokens": 847,
+    "completion_tokens": 1703,
+    "cost_usd": 0.000214318,
+    "created_at": "2026-12-25T23:23:07Z",
+    "request": {
+      "messages": [
+        {
+          "role": "system",
+          "content": "You answer questions or complete text succinctly and without preamble, for a fictional story/game. Do not include extraneous markdown. If request includes headers/keys or predefined flag strings such as yes or no, keep these in **English**. Generated content e.g. entity names, descriptions, summaries, and freeform text must be purely **Russian**."
+        },
+        {
+          "role": "user",
+          "content": "[Фрагмент опущен в публичной копии]"
+        }
+      ],
+      "temperature": 0.01,
+      "max_tokens": 3000,
+      "model": "connector"
+    },
+    "response": {
+      "id": "gen-1798240977-aCt57JsvpEbyHmZThE9z",
+      "object": "chat.completion",
+      "created": 1798240977,
+      "model": "deepseek/deepseek-v4.1-flash-1214",
+      "provider": "Ionstream",
+      "service_tier": null,
+      "choices": [
+        {
+          "index": 0,
+          "logprobs": null,
+          "finish_reason": "stop",
+          "native_finish_reason": "stop",
+          "message": {
+            "role": "assistant",
+            "content": "Attribute: Strength\nSkill: Выживание\nPerk: None",
+            "refusal": null
+          }
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 847,
+        "completion_tokens": 1703,
+        "total_tokens": 2550,
+        "cost": 0.000214318,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 512,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.000214318,
+          "upstream_inference_prompt_cost": 4.4018e-05,
+          "upstream_inference_completions_cost": 0.0001703
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 1687,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": 9429,
+    "call_id": null,
+    "role": "utility",
+    "purpose": "Промпт для иллюстрации AIR (живой контекст)",
+    "route_name": "deepseek/deepseek-v4.1-flash-1214",
+    "transport": "http_api",
+    "model": "deepseek/deepseek-v4.1-flash-1214",
+    "status": "ok",
+    "http_status": 200,
+    "error": null,
+    "elapsed_seconds": 3.641,
+    "prompt_tokens": 3049,
+    "completion_tokens": 651,
+    "cost_usd": 0.00057008,
+    "created_at": "2026-12-25T23:23:50Z",
+    "request": {
+      "messages": [
+        {
+          "role": "system",
+          "content": "You answer questions or complete text succinctly and without preamble, for a fictional story/game. Do not include extraneous markdown."
+        },
+        {
+          "role": "user",
+          "content": "[Фрагмент опущен в публичной копии]"
+        }
+      ],
+      "temperature": 0.7,
+      "max_tokens": 3000,
+      "model": "connector"
+    },
+    "response": {
+      "id": "gen-1798241025-yG3x6qEtPQMrcbmqfLmX",
+      "object": "chat.completion",
+      "created": 1798241025,
+      "model": "deepseek/deepseek-v4.1-flash-1214",
+      "provider": "InferenceNet",
+      "service_tier": null,
+      "choices": [
+        {
+          "index": 0,
+          "logprobs": null,
+          "finish_reason": "stop",
+          "native_finish_reason": "stop",
+          "message": {
+            "role": "assistant",
+            "content": "anime illustration, medium-wide shot inside a vaulted stone chamber at night: a short fragile young woman with long light-blonde hair in a modest dark home dress leans out an open window, hands gripping the jamb, while beside her a tall athletic woman with dark teal hair in a cream wool tunic dress stands tense, one hand on the frame. Both gaze into a starry night over a dark courtyard; warm hearth light and deep blue shadows, pale stone, drifting curtain.",
+            "refusal": null
+          }
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 3049,
+        "completion_tokens": 651,
+        "total_tokens": 3700,
+        "cost": 0.00057008,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.00057008,
+          "upstream_inference_prompt_cost": 0.00042686,
+          "upstream_inference_completions_cost": 0.00014322
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 550,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      }
+    }
+  }
+]

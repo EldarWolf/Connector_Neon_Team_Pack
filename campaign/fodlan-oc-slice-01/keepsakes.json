@@ -1,0 +1,93 @@
+{
+  "campaign_id": "fodlan-oc-slice-01",
+  "protagonist_id": "aiden",
+  "items": [
+    {
+      "id": "ks_blackened_chain",
+      "name": "Воронёная цепь",
+      "kind": "keepsake",
+      "aliases": ["цепь на запястье"],
+      "holder_id": "aiden",
+      "visibility": "carried_hidden",
+      "appearance": "Воронёная цепь на запястье под рукавом мундира.",
+      "seen_by": ["aiden", "hubert"],
+      "secret_text": "Услышав староадрестийскую песню, Хьюберт связал знание языка и цепь с древней Адрестийской империей. Это его предположение об Айдене.",
+      "secret_known_by": ["hubert"],
+      "source_events": [1432],
+      "source_beliefs": {"hubert": "hub_002"},
+      "source_turns": [38055],
+      "origin_date": ""
+    },
+    {
+      "id": "ks_agate_bracelet",
+      "name": "Агатовый браслет",
+      "kind": "keepsake",
+      "aliases": ["браслет Хильды", "браслет с агатами"],
+      "holder_id": "aiden",
+      "visibility": "worn_visible",
+      "appearance": "Резной браслет с агатами на левом запястье.",
+      "meaning": "Хильда подарила этот браслет Айдену.",
+      "seen_by": ["aiden", "hilda"],
+      "meaning_known_by": ["aiden", "hilda"],
+      "source_events": [1543, 1559, 1653],
+      "origin_date": ""
+    },
+    {
+      "id": "ks_constance_key",
+      "name": "Ключ Констанции",
+      "kind": "key",
+      "aliases": ["ключ у Констанции", "ключ-дубликат Констанции", "ключ от покоев Айдена у Констанции"],
+      "holder_id": "constance",
+      "visibility": "carried_hidden",
+      "appearance": "Ключ.",
+      "meaning": "У Констанции дубликат ключа от покоев Айдена.",
+      "seen_by": ["aiden", "constance"],
+      "meaning_known_by": ["aiden", "constance"],
+      "source_events": [1523],
+      "source_beliefs": {"constance": "c_4"},
+      "origin_date": ""
+    },
+    {
+      "id": "ks_gloucester_copy",
+      "name": "Копия манускриптов",
+      "kind": "document",
+      "aliases": ["копия рукописей", "копия рукописи Манфорда", "рукописи Манфорда Глостера"],
+      "holder_id": "lorenz",
+      "visibility": "carried_hidden",
+      "appearance": "Копия рукописей.",
+      "meaning": "Айден подарил копию Лоренцу, рассказав ему о его оклеветанном предке Манфорде Глостере, создателе стиля «копьелом».",
+      "seen_by": ["lorenz", "aiden"],
+      "meaning_known_by": ["lorenz", "aiden"],
+      "source_events": [1567],
+      "origin_date": ""
+    },
+    {
+      "id": "ks_embroidered_napkin",
+      "name": "Вышитая салфетка",
+      "kind": "keepsake",
+      "aliases": ["салфетка Мерседес", "салфетка с цветком"],
+      "holder_id": "mercedes",
+      "visibility": "carried_hidden",
+      "appearance": "Салфетка с вышитым цветком.",
+      "meaning": "Аннетта случайно прожгла ткань. Мерседес вышила поверх подпалины цветок и показала его Айдену, вспомнив его рассказ о починке отцовского плаща. Аннетта видела салфетку ещё до починки.",
+      "seen_by": ["annette", "mercedes", "aiden"],
+      "meaning_known_by": ["mercedes", "aiden"],
+      "source_events": [653, 1579],
+      "origin_date": ""
+    },
+    {
+      "id": "ks_flayn_flute",
+      "name": "Флейта Флейн",
+      "kind": "keepsake",
+      "aliases": ["флейта"],
+      "holder_id": "flayn",
+      "visibility": "carried_hidden",
+      "meaning": "Флейн пообещала принести флейту к западному ручью к пяти часам 1 июня, чтобы Айден послушал мелодию. Сам показ флейты не подтверждён.",
+      "seen_by": [],
+      "meaning_known_by": ["flayn", "aiden"],
+      "source_events": [1638, 1639],
+      "source_turns": [38131],
+      "origin_date": ""
+    }
+  ]
+}
